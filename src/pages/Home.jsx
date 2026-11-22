@@ -13,7 +13,7 @@ import {
 import ThemeToggle from "../components/ThemeToggle";
 import { courses } from "./CoursePage";
 
-const courseHubs = ["arabic", "quran", "islamicStudies", "english"].map((key) => courses[key]);
+const courseHubs = ["arabic", "quran", "islamicStudies", "english", "urdu"].map((key) => courses[key]);
 
 const translations = {
   en: {
@@ -591,7 +591,7 @@ const Home = () => {
             <h2 className="text-3xl font-semibold text-zinc-100 sm:text-4xl">
               {isArabic ? "الدورات التعليمية" : "Explore Course Areas"}
             </h2>
-            <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
               {courseHubs.map((course) => (
                 <Link
                   key={course.path}

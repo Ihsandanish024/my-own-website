@@ -14,7 +14,7 @@ export const courses = {
     curriculum: ["Spoken and written Arabic foundations", "Vocabulary, pronunciation, and sentence building", "Guided reading, writing, and conversation practice"],
     outcomes: ["Communicate with greater confidence", "Read and understand Arabic at your level", "Continue into a focused Arabic course"],
     audience: "Beginners and continuing learners of all ages who want a clear, supportive path to learning Arabic.",
-    related: ["gulfArabic", "fushaArabic", "arabicGrammar", "arabicPoetry"],
+    related: ["gulfArabic", "fushaArabic", "standardArabic", "arabicGrammar", "arabicPoetry"],
   },
   gulfArabic: {
     path: "/arabic-courses/gulf-arabic",
@@ -39,6 +39,18 @@ export const courses = {
     audience: "Students who want a strong foundation in formal Arabic for education, reading, communication, or further study.",
     parentPath: "/arabic-courses",
     related: ["arabic", "gulfArabic", "arabicGrammar"],
+  },
+  standardArabic: {
+    path: "/arabic-courses/standard-arabic",
+    group: "Arabic Courses",
+    title: "Standard Arabic Course",
+    description: "Learn Standard Arabic through structured lessons in reading, vocabulary, pronunciation, grammar, listening, writing, and clear conversation.",
+    intro: "Build a reliable foundation in Standard Arabic for reading, communication, study, and further Islamic or literary learning. Lessons combine clear explanations with practical speaking, listening, and written practice.",
+    curriculum: ["Core Standard Arabic vocabulary and pronunciation", "Reading and sentence construction", "Essential grammar and written expression", "Listening and guided conversation practice"],
+    outcomes: ["Understand level-appropriate Standard Arabic", "Build accurate sentences and stronger vocabulary", "Communicate more clearly in formal Arabic"],
+    audience: "Beginners and continuing learners who want a structured foundation in Standard Arabic.",
+    parentPath: "/arabic-courses",
+    related: ["arabic", "fushaArabic", "arabicGrammar"],
   },
   arabicGrammar: {
     path: "/arabic-courses/arabic-grammar",
@@ -88,7 +100,19 @@ export const courses = {
     curriculum: ["Guided reading of selected Hadith", "Foundational Fiqh terminology and concepts", "Structured topic study and review"],
     outcomes: ["Build a foundation for continued Islamic studies", "Understand key terms and ideas in each subject", "Connect study with thoughtful practical reflection"],
     audience: "Learners looking for an organized introduction to Hadith or foundational Islamic jurisprudence.",
-    related: ["hadith", "fiqh"],
+    related: ["hadith", "fiqh", "nikahGuidance"],
+  },
+  nikahGuidance: {
+    path: "/islamic-studies/nikah-guidance",
+    group: "Islamic Studies",
+    title: "Nikah Guidance Course",
+    description: "Learn the Islamic foundations and practical etiquette of Nikah, marriage responsibilities, family rights, and preparation for a faithful relationship.",
+    intro: "Study Nikah through clear, respectful, and structured guidance covering Islamic principles, preparation, rights and responsibilities, communication, and practical family questions.",
+    curriculum: ["Purpose and foundational principles of Nikah", "Rights and responsibilities of spouses", "Marriage preparation and family communication", "Practical and responsible guidance for common situations"],
+    outcomes: ["Understand foundational Islamic teachings on marriage", "Recognize key rights and responsibilities", "Approach marriage preparation with clarity and care"],
+    audience: "Individuals and families seeking respectful, structured guidance before or after marriage.",
+    parentPath: "/islamic-studies",
+    related: ["islamicStudies", "fiqh"],
   },
   qaida: {
     path: "/quran-studies/qaida",
@@ -149,6 +173,29 @@ export const courses = {
     audience: "Learners looking for a guided foundation in Islamic jurisprudence and essential topics of practice.",
     parentPath: "/islamic-studies",
     related: ["hadith"],
+  },
+  urdu: {
+    path: "/urdu-courses",
+    group: "Urdu Courses",
+    title: "Urdu Language and Poetry Courses",
+    description: "Explore guided Urdu learning and poetry study through reading, vocabulary, expression, literary appreciation, and writing practice.",
+    intro: "Choose a structured Urdu learning path for language study or literary expression. Lessons help learners understand vocabulary, poetry, imagery, and writing in Urdu.",
+    curriculum: ["Urdu reading and vocabulary foundations", "Understanding poetry and literary expression", "Guided interpretation and discussion", "Writing and creative practice"],
+    outcomes: ["Read Urdu with greater confidence", "Understand poetic language and imagery", "Express ideas clearly through Urdu writing"],
+    audience: "Learners interested in Urdu language, literature, poetry, and creative expression.",
+    related: ["urduPoetry"],
+  },
+  urduPoetry: {
+    path: "/urdu-courses/urdu-poetry",
+    group: "Urdu Courses",
+    title: "Urdu Poetry Learning Course",
+    description: "Learn to read and understand Urdu poetry through guided ghazal and nazm study, literary vocabulary, meaning, imagery, and creative expression.",
+    intro: "Discover the beauty and meaning of Urdu poetry through selected ghazals and nazms. Guided lessons build literary vocabulary, interpretation, recitation confidence, and writing skills.",
+    curriculum: ["Reading selected ghazals and nazms", "Understanding imagery, metaphor, and themes", "Literary vocabulary and interpretation", "Recitation and guided creative writing"],
+    outcomes: ["Understand Urdu poems with greater depth", "Recognize common poetic imagery and forms", "Recite and write Urdu verse with confidence"],
+    audience: "Learners interested in Urdu poetry, ghazal, nazm, literature, or creative writing.",
+    parentPath: "/urdu-courses",
+    related: ["urdu", "arabicPoetry"],
   },
   englishGrammar: {
     path: "/english-courses/grammar",
@@ -217,6 +264,15 @@ const arabicCourseContent = {
     outcomes: ["قراءة النصوص العربية المناسبة للمستوى وفهمها", "تكوين جمل صحيحة", "التعبير عن الأفكار بفصحى واضحة"],
     audience: "للطلاب الراغبين في تأسيس قوي في العربية الفصحى للتعليم أو القراءة أو التواصل أو مواصلة الدراسة.",
   },
+  standardArabic: {
+    group: "دورات اللغة العربية",
+    title: "دورة العربية الفصحى القياسية",
+    description: "تعلم العربية القياسية من خلال دروس منظمة في القراءة والمفردات والنطق والقواعد والاستماع والكتابة والمحادثة الواضحة.",
+    intro: "ابنِ أساساً موثوقاً في العربية القياسية للقراءة والتواصل والدراسة وتعلم النصوص الإسلامية والأدبية. تجمع الدروس الشرح الواضح بالتدريب العملي في التحدث والاستماع والكتابة.",
+    curriculum: ["مفردات ونطق العربية القياسية الأساسية", "القراءة وبناء الجمل", "القواعد الأساسية والتعبير المكتوب", "التدريب على الاستماع والمحادثة الموجهة"],
+    outcomes: ["فهم العربية القياسية المناسبة للمستوى", "بناء جمل دقيقة وتقوية المفردات", "التواصل بوضوح أكبر بالعربية الفصحى"],
+    audience: "للمبتدئين والمتعلمين الراغبين في تأسيس منظم في العربية القياسية.",
+  },
   arabicGrammar: {
     group: "دورات اللغة العربية",
     title: "دروس قواعد اللغة العربية",
@@ -280,6 +336,15 @@ const arabicCourseContent = {
     outcomes: ["تأسيس لمواصلة دراسة العلوم الإسلامية", "فهم المصطلحات والأفكار الأساسية في كل مادة", "ربط الدراسة بالتأمل العملي الواعي"],
     audience: "للمتعلمين الراغبين في مدخل منظم إلى الحديث أو أساسيات الفقه الإسلامي.",
   },
+  nikahGuidance: {
+    group: "الدراسات الإسلامية",
+    title: "دورة إرشاد الزواج والنيكاح",
+    description: "تعرف إلى الأسس الإسلامية وآداب النكاح ومسؤوليات الزواج وحقوق الأسرة والاستعداد لعلاقة زوجية قائمة على الإيمان.",
+    intro: "ادرس النكاح بإرشاد واضح ومحترم ومنظم يشمل المبادئ الإسلامية والاستعداد وحقوق الزوجين ومسؤولياتهما والتواصل والأسئلة الأسرية العملية.",
+    curriculum: ["الغرض والمبادئ الأساسية للنكاح", "حقوق الزوجين ومسؤولياتهما", "الاستعداد للزواج والتواصل الأسري", "إرشاد عملي ومسؤول للمواقف الشائعة"],
+    outcomes: ["فهم التعاليم الإسلامية الأساسية في الزواج", "التعرف إلى الحقوق والمسؤوليات الأساسية", "الاستعداد للزواج بوضوح وعناية"],
+    audience: "للأفراد والعائلات الراغبين في إرشاد منظم ومحترم قبل الزواج أو بعده.",
+  },
   hadith: {
     group: "الدراسات الإسلامية",
     title: "دراسة الحديث النبوي والتعلم الموجه",
@@ -297,6 +362,24 @@ const arabicCourseContent = {
     curriculum: ["مصطلحات الفقه وأصوله الأساسية", "أساسيات الطهارة والصلاة", "دراسة منظمة لموضوعات مختارة", "أسئلة موجهة ومراجعة"],
     outcomes: ["فهم المفاهيم الأساسية في الفقه", "التعرف إلى المصطلحات المستخدمة في الدراسة", "اتباع منهج منظم لتعلم المسائل العملية"],
     audience: "للمتعلمين الراغبين في تأسيس موجه في الفقه الإسلامي والموضوعات العملية الأساسية.",
+  },
+  urdu: {
+    group: "دورات الأردية",
+    title: "دورات اللغة والأدب والشعر الأردية",
+    description: "استكشف تعلم اللغة الأردية ودراسة الشعر من خلال القراءة والمفردات والتعبير والتذوق الأدبي والتدريب على الكتابة.",
+    intro: "اختر مساراً منظماً لتعلم الأردية أو التعبير الأدبي. تساعد الدروس المتعلمين على فهم المفردات والشعر والصور والكتابة بالأردية.",
+    curriculum: ["أساسيات القراءة والمفردات الأردية", "فهم الشعر والتعبير الأدبي", "التحليل والمناقشة الموجهة", "الكتابة والتدريب الإبداعي"],
+    outcomes: ["قراءة الأردية بثقة أكبر", "فهم لغة الشعر والصور الأدبية", "التعبير بوضوح بالكتابة الأردية"],
+    audience: "للمهتمين باللغة والأدب والشعر والكتابة الإبداعية بالأردية.",
+  },
+  urduPoetry: {
+    group: "دورات الأردية",
+    title: "دورة تعلم الشعر الأردية",
+    description: "تعلم قراءة وفهم الشعر الأردية من خلال دراسة الغزل والنظم والمفردات الأدبية والمعاني والصور والتعبير الإبداعي.",
+    intro: "اكتشف جمال ومعاني الشعر الأردية من خلال غزليات ونظم مختارة. تبني الدروس المفردات الأدبية والتحليل والثقة في التلاوة والكتابة.",
+    curriculum: ["قراءة غزليات ونظم مختارة", "فهم الاستعارة والصور والموضوعات", "المفردات الأدبية والتحليل", "التلاوة والكتابة الإبداعية الموجهة"],
+    outcomes: ["فهم الشعر الأردية بعمق أكبر", "تمييز الصور والأشكال الشعرية الشائعة", "تلاوة وكتابة الشعر الأردية بثقة"],
+    audience: "للمهتمين بالشعر والغزل والنظم والأدب والكتابة الإبداعية بالأردية.",
   },
   english: {
     group: "دورات اللغة الإنجليزية",
@@ -329,12 +412,12 @@ const arabicCourseContent = {
 
 const interfaceText = {
   en: {
-    home: "Home", arabic: "Arabic", quran: "Quran", islamic: "Islamic Studies", english: "English", contact: "Contact",
+    home: "Home", arabic: "Arabic", quran: "Quran", islamic: "Islamic Studies", english: "English", urdu: "Urdu", contact: "Contact",
     ask: "Ask about lessons", study: "What you will study", outcomes: "Learning outcomes", audience: "Who this course is for",
     related: "Explore related courses", footer: "All rights reserved.", contactCourse: "Contact about this course", toggle: "العربية", languageLabel: "Switch to Arabic",
   },
   ar: {
-    home: "الرئيسية", arabic: "العربية", quran: "القرآن", islamic: "الدراسات الإسلامية", english: "الإنجليزية", contact: "تواصل",
+    home: "الرئيسية", arabic: "العربية", quran: "القرآن", islamic: "الدراسات الإسلامية", english: "الإنجليزية", urdu: "الأردية", contact: "تواصل",
     ask: "استفسر عن الدروس", study: "ماذا ستتعلم", outcomes: "مخرجات التعلم", audience: "لمن هذه الدورة؟",
     related: "اكتشف الدورات ذات الصلة", footer: "جميع الحقوق محفوظة.", contactCourse: "تواصل للاستفسار عن الدورة", toggle: "English", languageLabel: "التبديل إلى الإنجليزية",
   },
@@ -388,6 +471,7 @@ const CoursePage = ({ course }) => {
             <Link to="/quran-studies" className="hover:text-amber-300">{labels.quran}</Link>
             <Link to="/islamic-studies" className="hover:text-amber-300">{labels.islamic}</Link>
             <Link to="/english-courses" className="hover:text-amber-300">{labels.english}</Link>
+            <Link to="/urdu-courses" className="hover:text-amber-300">{labels.urdu}</Link>
             <Link to="/contact" className="hover:text-amber-300">{labels.contact}</Link>
           </nav>
           <button
