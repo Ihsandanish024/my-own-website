@@ -17,77 +17,107 @@ export const courses = {
     related: ["gulfArabic", "fushaArabic", "standardArabic", "arabicGrammar", "arabicPoetry"],
   },
   gulfArabic: {
-    path: "/arabic-courses/gulf-arabic",
+    path: "/spoken-gulf-arabic-course",
     group: "Arabic Courses",
-    title: "Spoken Gulf Arabic (Khaleeji) Lessons",
-    description: "Learn practical spoken Gulf Arabic (Khaleeji) with guided practice in everyday vocabulary, pronunciation, listening, and real-life conversation.",
-    intro: "Develop the confidence to understand and use spoken Gulf Arabic in everyday situations. Lessons focus on practical Khaleeji expressions, pronunciation, listening, and conversation rather than only textbook phrases.",
+    metaTitle: "Spoken Gulf Arabic Course Online | Learn Khaleeji Dialect",
+    title: "Spoken Gulf Arabic Course for All Levels",
+    description: "Learn spoken Gulf Arabic (Khaleeji dialect) online with Ihsan Ullah Fareed. Practical conversation classes for beginners, expats, and professionals in Saudi Arabia & the UAE.",
+    intro: "Master everyday spoken Gulf Arabic for work, business meetings, and daily life in the GCC—taught step by step from beginner phrases to fluent conversation with Ihsan Ullah Fareed.",
     curriculum: ["Everyday greetings and useful expressions", "Common vocabulary and sentence patterns", "Pronunciation and listening practice", "Role-play for real-life conversations"],
     outcomes: ["Handle common daily conversations", "Understand frequently used Gulf expressions", "Speak with clearer pronunciation and more confidence"],
     audience: "Learners preparing to communicate with Gulf Arabic speakers, including beginners and students who already know Arabic basics.",
     parentPath: "/arabic-courses",
-    related: ["arabic", "fushaArabic", "arabicGrammar"],
+    related: ["standardArabic", "arabicGrammar", "arabicPoetry"],
+    faqs: [
+      { question: "What is the difference between Gulf Arabic and Modern Standard Arabic?", answer: "Modern Standard Arabic is used across formal, written, and educational contexts. Gulf Arabic is a spoken regional dialect used in everyday conversation across the GCC." },
+      { question: "How fast can I speak conversational Khaleeji Arabic?", answer: "Progress depends on your starting level and practice time. Regular guided speaking practice helps beginners start using useful phrases and everyday sentences at a steady pace." },
+    ],
   },
   fushaArabic: {
-    path: "/arabic-courses/fusha-arabic",
+    path: "/modern-standard-arabic-course",
     group: "Arabic Courses",
-    title: "Modern Standard Arabic (Fusha) Course",
-    description: "Study Modern Standard Arabic (Fusha) with structured lessons in reading, vocabulary, sentence formation, speaking, and comprehension.",
-    intro: "Learn Modern Standard Arabic with a balanced approach to reading, speaking, listening, and writing. Lessons build from core vocabulary and sentence patterns toward clearer comprehension and expression.",
-    curriculum: ["Arabic letters, sounds, and vocabulary development", "Sentence structure and useful grammar", "Reading comprehension and guided writing", "Speaking practice in Modern Standard Arabic"],
+    metaTitle: "Modern Standard Arabic (Fusha) Course | Online Arabic Classes",
+    title: "Modern Standard Arabic (Al-Fusha) Course",
+    description: "Study Modern Standard Arabic (Fusha) online with Ihsan Ullah Fareed. Build strong reading, writing, listening, and formal speaking skills from scratch.",
+    intro: "Build a solid foundation in Modern Standard Arabic (Al-Fusha) to read books, understand news and classical texts, and communicate clearly across the Arab world.",
+    curriculum: ["Arabic letters, sounds, and vocabulary development", "Sentence structure and useful grammar", "Reading comprehension and guided writing", "Listening and formal speaking practice"],
     outcomes: ["Read and understand level-appropriate Arabic texts", "Form accurate sentences", "Express ideas in clear Modern Standard Arabic"],
-    audience: "Students who want a strong foundation in formal Arabic for education, reading, communication, or further study.",
+    audience: "Complete beginners and continuing students who want formal Arabic for education, reading, work, or further study.",
     parentPath: "/arabic-courses",
-    related: ["arabic", "gulfArabic", "arabicGrammar"],
+    related: ["standardArabic", "gulfArabic", "arabicGrammar"],
+    faqs: [
+      { question: "Should I learn Modern Standard Arabic or a spoken dialect first?", answer: "It depends on your goal. Fusha supports reading, formal communication, and study across the Arab world, while a dialect is more directly useful for regional everyday conversation." },
+      { question: "Can complete beginners join this Fusha course?", answer: "Yes. Complete beginners can start with foundational Arabic letters, sounds, vocabulary, and guided sentence practice." },
+    ],
   },
   standardArabic: {
-    path: "/arabic-courses/standard-arabic",
+    path: "/standard-arabic-course",
     group: "Arabic Courses",
-    title: "Standard Arabic Course",
-    description: "Learn Standard Arabic through structured lessons in reading, vocabulary, pronunciation, grammar, listening, writing, and clear conversation.",
-    intro: "Build a reliable foundation in Standard Arabic for reading, communication, study, and further Islamic or literary learning. Lessons combine clear explanations with practical speaking, listening, and written practice.",
+    metaTitle: "Standard Arabic Course Online | Modern Standard Arabic (Fusha)",
+    title: "Standard Arabic Course (Al-Fusha) for All Levels",
+    description: "Join our online Standard Arabic course with Ihsan Ullah Fareed. Master Modern Standard Arabic (Fusha) reading, writing, vocabulary, and formal conversation step by step.",
+    intro: "Learn Standard Arabic (Al-Fusha) from the ground up with structured lessons in reading, writing, grammar, and formal speaking—ideal for students, professionals, and readers of Arabic literature.",
     curriculum: ["Core Standard Arabic vocabulary and pronunciation", "Reading and sentence construction", "Essential grammar and written expression", "Listening and guided conversation practice"],
     outcomes: ["Understand level-appropriate Standard Arabic", "Build accurate sentences and stronger vocabulary", "Communicate more clearly in formal Arabic"],
     audience: "Beginners and continuing learners who want a structured foundation in Standard Arabic.",
     parentPath: "/arabic-courses",
-    related: ["arabic", "fushaArabic", "arabicGrammar"],
+    related: ["gulfArabic", "arabicGrammar", "arabicPoetry"],
+    faqs: [
+      { question: "What is the difference between Standard Arabic and spoken dialects?", answer: "Standard Arabic is the formal shared form used across written, educational, media, and religious contexts. Spoken dialects differ by region and everyday situation." },
+      { question: "How long does it take to read and understand Standard Arabic?", answer: "Basic reading can begin relatively quickly, while confident comprehension grows through steady vocabulary, grammar, and reading practice over time." },
+    ],
   },
   arabicGrammar: {
-    path: "/arabic-courses/arabic-grammar",
+    path: "/arabic-grammar-course",
     group: "Arabic Courses",
-    title: "Arabic Grammar Lessons",
-    description: "Understand Arabic grammar through clear explanations and guided practice in sentence structure, essential rules, and accurate expression.",
-    intro: "Make Arabic grammar easier to understand by connecting rules to real reading, writing, and speaking examples. Lessons progress step by step and include guided practice suited to the learner’s level.",
+    metaTitle: "Arabic Grammar Course (Nahw & Sarf) | Online Lessons",
+    title: "Comprehensive Arabic Grammar Course (Nahw & Sarf)",
+    description: "Understand Quranic and classical Arabic sentence structure with our online Arabic Grammar course (Nahw & Sarf) taught by Ihsan Ullah Fareed.",
+    intro: "Unlock the logic of the Arabic language through structured lessons in Arabic grammar (Nahw and Sarf), tailored for students of the Quran, Hadith, and literature.",
     curriculum: ["Parts of speech and sentence patterns", "Essential nahw and sarf concepts", "Grammar in reading and written examples", "Practice correcting and building sentences"],
     outcomes: ["Recognize key Arabic sentence structures", "Apply grammar rules with greater accuracy", "Improve reading and writing comprehension"],
     audience: "Arabic learners who want to strengthen their foundations or make more accurate use of Arabic grammar.",
     parentPath: "/arabic-courses",
-    related: ["arabic", "fushaArabic", "gulfArabic"],
+    related: ["standardArabic", "gulfArabic", "arabicPoetry"],
+    faqs: [
+      { question: "What is the difference between Nahw and Sarf in Arabic grammar?", answer: "Nahw studies sentence structure and grammatical relationships, while Sarf focuses on word formation and changes in verb and noun patterns." },
+      { question: "Do I need to read Arabic script before starting grammar classes?", answer: "Basic familiarity with reading Arabic letters is helpful. Complete beginners can discuss foundational reading support before advancing into grammar." },
+    ],
   },
   arabicPoetry: {
-    path: "/arabic-courses/arabic-poetry",
+    path: "/arabic-poetry-course",
     group: "Arabic Courses",
-    title: "Arabic Poetry and Literature Course",
-    description: "Explore Arabic poetry and literature through guided reading, literary vocabulary, interpretation, poetic expression, and writing practice.",
-    intro: "Discover how Arabic poetry communicates meaning, imagery, and emotion. Guided lessons develop literary understanding alongside opportunities to discuss and create Arabic poetry.",
-    curriculum: ["Reading selected Arabic poems", "Understanding imagery, vocabulary, and themes", "Introduction to poetic expression and style", "Writing and discussing original Arabic verses"],
-    outcomes: ["Read and discuss poetry with deeper understanding", "Develop literary vocabulary and interpretation", "Practice expressing ideas through Arabic verse"],
-    audience: "Students interested in Arabic literature, poetry, creative expression, or strengthening their written Arabic.",
+    metaTitle: "Arabic Poetry Learning Course | Classical & Modern Arabic Verse",
+    title: "Arabic Poetry Learning Course: Meter, Rhyme & Classical Verse",
+    description: "Explore classical and modern Arabic poetry online with Ihsan Ullah Fareed. Learn Arabic poetic meters (Al-Arud), literary devices, vocabulary, and recitation.",
+    intro: "Discover the beauty and rhythm of classical and modern Arabic poetry—learn how to read, analyze, and appreciate Arabic verse, poetic meters (Al-Arud), and rich literary expressions.",
+    curriculum: ["Reading classical and modern Arabic poems", "Arabic poetic meters and rhyme", "Literary devices, imagery, and vocabulary", "Recitation, interpretation, and verse writing"],
+    outcomes: ["Understand Arabic poetic structure", "Recognize literary devices and imagery", "Read and recite selected Arabic verse"],
+    audience: "Learners interested in Arabic literature, poetry, recitation, or creative writing.",
     parentPath: "/arabic-courses",
-    related: ["arabic", "arabicGrammar", "fushaArabic"],
+    related: ["arabicGrammar", "standardArabic", "urduPoetry"],
+    faqs: [
+      { question: "Do I need advanced Arabic grammar before studying Arabic poetry?", answer: "An intermediate reading foundation is useful, but lessons can introduce key vocabulary and grammatical concepts as needed for selected poems." },
+      { question: "Which classical Arab poets and styles are covered in the course?", answer: "Selections may include major classical and modern poetic traditions, with examples chosen for each learner's level and goals." },
+    ],
   },
   quran: {
-    path: "/quran-studies",
+    path: "/quran-reading-memorization-course",
     group: "Quran Studies",
     titleAr: "دراسات القرآن",
     descriptionAr: "تعلم القاعدة وقراءة القرآن بالتجويد والحفظ من خلال دروس منظمة تناسب مختلف الأعمار والمستويات.",
-    title: "Quran Studies for Children and Adults",
-    description: "Explore structured Quran learning with Qaida foundations, Nazra recitation, Tajweed practice, and Hifz memorization for learners of all ages.",
-    intro: "Follow a Quran learning path that matches your current level, from learning the Arabic letters to recitation and memorization. Lessons are paced to support steady practice and progress.",
-    curriculum: ["Arabic letter and reading foundations", "Quran recitation and fluency", "Tajweed rules through guided practice", "Memorization and revision routines"],
-    outcomes: ["Build a strong foundation for Quran reading", "Improve recitation with structured practice", "Develop a sustainable memorization and revision habit"],
+    metaTitle: "Online Quran Reading & Memorization Course | Tajweed & Hifz",
+    title: "Quran Reading with Tajweed & Memorization (Hifz) Course",
+    description: "Learn accurate Quran reading with Tajweed and structured Quran memorization (Hifz) online with Ihsan Ullah Fareed. One-on-one classes for kids and adults.",
+    intro: "Develop accurate pronunciation and fluency through personalized Quran reading with Tajweed and step-by-step Quran memorization (Hifz) plans for children and adults.",
+    curriculum: ["Arabic letter and Noorani Qaida foundations", "Quran recitation and Tajweed practice", "New lesson memorization and recitation", "Daily, weekly, and cumulative revision"],
+    outcomes: ["Read Quran with greater accuracy", "Apply essential Tajweed rules", "Build a sustainable Hifz and revision routine"],
     audience: "Children and adults beginning Quran reading, improving recitation, or working toward memorization.",
     related: ["qaida", "nazra", "hifz"],
+    faqs: [
+      { question: "How are online Hifz and revision sessions structured?", answer: "Lessons combine focused memorization of new passages with regular revision, accurate recitation, and a plan adapted to the student's age and pace." },
+      { question: "Do you teach beginners starting from Noorani Qaida?", answer: "Yes. Beginners can start with Arabic letters, articulation, joining letters, and gradual preparation for Quran recitation." },
+    ],
   },
   islamicStudies: {
     path: "/islamic-studies",
@@ -103,16 +133,21 @@ export const courses = {
     related: ["hadith", "fiqh", "nikahGuidance"],
   },
   nikahGuidance: {
-    path: "/islamic-studies/nikah-guidance",
+    path: "/nikah-guidance-course",
     group: "Islamic Studies",
-    title: "Nikah Guidance Course",
-    description: "Learn the Islamic foundations and practical etiquette of Nikah, marriage responsibilities, family rights, and preparation for a faithful relationship.",
-    intro: "Study Nikah through clear, respectful, and structured guidance covering Islamic principles, preparation, rights and responsibilities, communication, and practical family questions.",
-    curriculum: ["Purpose and foundational principles of Nikah", "Rights and responsibilities of spouses", "Marriage preparation and family communication", "Practical and responsible guidance for common situations"],
-    outcomes: ["Understand foundational Islamic teachings on marriage", "Recognize key rights and responsibilities", "Approach marriage preparation with clarity and care"],
-    audience: "Individuals and families seeking respectful, structured guidance before or after marriage.",
+    metaTitle: "Islamic Nikah Guidance Course | Pre-Marriage Preparation Online",
+    title: "Islamic Nikah Guidance & Pre-Marriage Preparation Course",
+    description: "Prepare for a blessed marriage with our online Nikah Guidance course taught by Ihsan Ullah Fareed. Learn Islamic rights, responsibilities, communication, and Sunnah practices.",
+    intro: "Build a strong, peaceful marriage grounded in Islamic values through our practical Nikah guidance course, covering the Sunnah of Nikah, mutual rights and duties, financial clarity, and healthy communication.",
+    curriculum: ["Sunnah and foundational principles of Nikah", "Mutual rights and responsibilities", "Communication and marital preparation", "Financial clarity and family guidance"],
+    outcomes: ["Understand essential Islamic marriage principles", "Prepare through informed and respectful discussion", "Build habits for healthy marital communication"],
+    audience: "Individuals and families seeking structured Islamic guidance before or after marriage.",
     parentPath: "/islamic-studies",
-    related: ["islamicStudies", "fiqh"],
+    related: ["fiqh", "hadith", "islamicStudies"],
+    faqs: [
+      { question: "Who should take an Islamic Nikah guidance course?", answer: "Engaged individuals, newly married couples, and families seeking structured Islamic preparation and guidance can benefit from the course." },
+      { question: "What topics are covered in pre-marital Islamic sessions?", answer: "Sessions may cover the Sunnah of marriage, mutual rights and duties, communication, financial expectations, family relationships, and practical preparation." },
+    ],
   },
   qaida: {
     path: "/quran-studies/qaida",
@@ -151,28 +186,38 @@ export const courses = {
     related: ["quran", "qaida", "nazra"],
   },
   hadith: {
-    path: "/islamic-studies/hadith",
+    path: "/hadith-studies-course",
     group: "Islamic Studies",
-    title: "Hadith Studies and Guided Learning",
-    description: "Study selected Hadith with guided reading, key terminology, contextual understanding, and reflection on practical lessons.",
-    intro: "Approach Hadith study through careful reading and guided explanation. Lessons introduce selected narrations, clarify important terms, and consider their context and lessons for everyday life.",
-    curriculum: ["Reading selected Hadith texts", "Understanding key Arabic terms", "Discussing context and meaning", "Reflecting on practical lessons and conduct"],
-    outcomes: ["Understand the central meaning of studied narrations", "Build familiarity with Hadith vocabulary", "Connect learning with practical reflection"],
-    audience: "Students seeking a structured introduction to Hadith or guided study of selected texts.",
+    metaTitle: "Online Hadith Studies Course | Authentic Prophetic Traditions",
+    title: "Hadith Studies Course: Understanding Prophetic Traditions",
+    description: "Study authentic Hadith collections, chains of narration, and practical meanings online with Ihsan Ullah Fareed. Structured Islamic studies for learners worldwide.",
+    intro: "Explore the teachings of the Prophet (peace be upon him) through a guided Hadith studies course covering classical texts, context, and authentic scholarly explanations.",
+    curriculum: ["Selected authentic Hadith texts", "Basic terminology and chains of narration", "Context, meaning, and practical lessons", "Structured reading in English, Urdu, or Arabic"],
+    outcomes: ["Understand the meaning of selected Hadith", "Build foundational Hadith terminology", "Develop responsible context and application"],
+    audience: "Learners seeking a structured introduction to Hadith and authentic Prophetic traditions.",
     parentPath: "/islamic-studies",
-    related: ["fiqh"],
+    related: ["fiqh", "quran", "nikahGuidance"],
+    faqs: [
+      { question: "Which Hadith books are covered in this course?", answer: "Course selections can include major authentic collections and foundational Hadith texts, adapted to the learner's level and interests." },
+      { question: "Are Hadith classes taught in English, Urdu, or Arabic?", answer: "Instruction can be arranged in English, Urdu, or Arabic according to learner needs and text-selection goals." },
+    ],
   },
   fiqh: {
-    path: "/islamic-studies/fiqh",
+    path: "/islamic-fiqh-course",
     group: "Islamic Studies",
-    title: "Fiqh and Islamic Jurisprudence Studies",
-    description: "Learn foundational Fiqh through structured study of essential concepts, acts of worship, terminology, and practical questions.",
-    intro: "Study foundational Fiqh in a clear, organized way, focusing on essential concepts and the understanding needed to learn about acts of worship and everyday practice.",
-    curriculum: ["Core Fiqh terminology and principles", "Foundations of purification and prayer", "Structured study of selected topics", "Guided questions and review"],
-    outcomes: ["Understand foundational Fiqh concepts", "Recognize key terms used in study", "Develop a structured approach to learning practical topics"],
-    audience: "Learners looking for a guided foundation in Islamic jurisprudence and essential topics of practice.",
+    metaTitle: "Online Islamic Fiqh Course | Practical Daily Jurisprudence",
+    title: "Islamic Fiqh Course: Practical Rules of Worship & Daily Life",
+    description: "Learn essential Islamic Fiqh (jurisprudence) covering purification, prayer, fasting, Zakat, and everyday dealings online with Ihsan Ullah Fareed.",
+    intro: "Gain clear, reliable knowledge of everyday religious practice through our structured Islamic Fiqh course, covering purification, Salah, fasting, Zakat, and daily transactions.",
+    curriculum: ["Purification and prayer", "Fasting and Zakat foundations", "Islamic rulings for everyday dealings", "Guided questions, review, and practical application"],
+    outcomes: ["Understand essential Fiqh concepts", "Recognize reliable practical rules", "Apply foundational knowledge in daily life"],
+    audience: "Learners seeking a structured introduction to Islamic jurisprudence and practical worship.",
     parentPath: "/islamic-studies",
-    related: ["hadith"],
+    related: ["hadith", "nikahGuidance", "quran"],
+    faqs: [
+      { question: "What topics are included in beginner Fiqh lessons?", answer: "Beginner lessons commonly cover purification, prayer, fasting, Zakat foundations, and practical topics such as transactions and family-related rulings." },
+      { question: "How does studying Fiqh help in daily Muslim life?", answer: "Fiqh helps learners understand practical obligations and recommended practices, ask informed questions, and make worship more consistent and confident." },
+    ],
   },
   urdu: {
     path: "/urdu-courses",
@@ -186,16 +231,21 @@ export const courses = {
     related: ["urduPoetry"],
   },
   urduPoetry: {
-    path: "/urdu-courses/urdu-poetry",
+    path: "/urdu-poetry-course",
     group: "Urdu Courses",
-    title: "Urdu Poetry Learning Course",
-    description: "Learn to read and understand Urdu poetry through guided ghazal and nazm study, literary vocabulary, meaning, imagery, and creative expression.",
-    intro: "Discover the beauty and meaning of Urdu poetry through selected ghazals and nazms. Guided lessons build literary vocabulary, interpretation, recitation confidence, and writing skills.",
-    curriculum: ["Reading selected ghazals and nazms", "Understanding imagery, metaphor, and themes", "Literary vocabulary and interpretation", "Recitation and guided creative writing"],
-    outcomes: ["Understand Urdu poems with greater depth", "Recognize common poetic imagery and forms", "Recite and write Urdu verse with confidence"],
-    audience: "Learners interested in Urdu poetry, ghazal, nazm, literature, or creative writing.",
+    metaTitle: "Urdu Poetry Learning Course | Ghazal, Nazm & Behr (Meter)",
+    title: "Urdu Poetry Learning Course: Write & Understand Ghazal and Nazm",
+    description: "Learn Urdu poetry writing, meter (Behr), rhyme (Qafiya & Radif), and classical appreciation online with Ihsan Ullah Fareed. Open to beginners and aspiring poets.",
+    intro: "Master the art of Urdu poetry (Shayari)—from understanding classical Ghazals and Nazms to composing your own couplets using proper poetic meter (Behr), Qafiya, and Radif.",
+    curriculum: ["Ghazal and Nazm reading", "Behr, Qafiya, and Radif foundations", "Imagery, metaphor, and classical appreciation", "Recitation and guided couplet writing"],
+    outcomes: ["Understand major Urdu poetic forms", "Recognize meter, rhyme, and literary imagery", "Write original verse with growing confidence"],
+    audience: "Beginners and aspiring poets interested in Urdu Ghazal, Nazm, literature, or creative writing.",
     parentPath: "/urdu-courses",
     related: ["urdu", "arabicPoetry"],
+    faqs: [
+      { question: "Can beginners learn how to write Urdu poetry in proper meter (Behr)?", answer: "Yes. Beginners can start with selected couplets, syllable patterns, and simple writing exercises before progressing to complete Ghazals." },
+      { question: "What is the difference between Ghazal and Nazm in Urdu literature?", answer: "A Ghazal consists of independent rhyming couplets connected through form, theme, and refrain, while a Nazm is a more continuous poetic composition with a unified theme." },
+    ],
   },
   englishGrammar: {
     path: "/english-courses/grammar",
@@ -223,16 +273,21 @@ export const courses = {
     related: ["englishGrammar", "englishConversation"],
   },
   englishConversation: {
-    path: "/english-courses/conversation",
+    path: "/spoken-english-course",
     group: "English Courses",
-    title: "Spoken English Conversation Course",
-    description: "Build spoken English confidence through guided conversation, useful vocabulary, pronunciation practice, and everyday speaking situations.",
-    intro: "Practice speaking English in a supportive, structured setting. Lessons use everyday topics and guided conversation to build fluency, listening confidence, and useful vocabulary.",
-    curriculum: ["Introductions and everyday conversation", "Useful vocabulary and natural expressions", "Listening and pronunciation practice", "Guided discussions and role-play"],
-    outcomes: ["Speak more comfortably in common situations", "Expand practical vocabulary", "Improve listening and conversational responses"],
-    audience: "English learners who want more confidence speaking in daily, study, or work-related situations.",
+    metaTitle: "Spoken English Course Online | Grammar & Fluency Classes",
+    title: "Spoken English & Communication Course for All Levels",
+    description: "Improve your spoken English fluency, grammar, and confidence online with Ihsan Ullah Fareed. Interactive English lessons for students and working professionals.",
+    intro: "Speak clearly and confidently in interviews, workplaces, and everyday conversations with a practical spoken English course focused on real communication and essential grammar.",
+    curriculum: ["Everyday and professional conversation", "Essential grammar for accurate speech", "Listening and pronunciation practice", "Interview, workplace, and role-play practice"],
+    outcomes: ["Speak more comfortably in real situations", "Improve fluency and sentence accuracy", "Communicate confidently in work and study"],
+    audience: "Students, job seekers, professionals, and learners who want practical spoken English.",
     parentPath: "/english-courses",
     related: ["englishGrammar"],
+    faqs: [
+      { question: "How do you help shy beginners start speaking English fluently?", answer: "Lessons begin with manageable phrases and guided speaking practice, then increase in difficulty through supportive repetition, feedback, and practical role-play." },
+      { question: "Are lessons customized for school students or job seekers?", answer: "Yes. Study plans can focus on school communication, interview preparation, workplace English, or everyday confidence." },
+    ],
   },
 };
 
@@ -447,8 +502,68 @@ const CoursePage = ({ course }) => {
       canonical.rel = "canonical";
       document.head.append(canonical);
     }
-    canonical.href = `${window.location.origin}${course.path}`;
-    document.title = `${content.title} | Ihsan Ullah Fareed`;
+    const pageUrl = `${window.location.origin}${course.path}`;
+    canonical.href = pageUrl;
+    const pageTitle = content.metaTitle ?? `${content.title} | Ihsan Ullah Fareed`;
+    document.title = pageTitle;
+
+    const setMeta = (attribute, key, value) => {
+      let tag = document.head.querySelector(`meta[${attribute}="${key}"]`);
+      const previousValue = tag?.getAttribute("content");
+      if (!tag) {
+        tag = document.createElement("meta");
+        tag.setAttribute(attribute, key);
+        document.head.append(tag);
+      }
+      tag.setAttribute("content", value);
+      return { tag, previousValue };
+    };
+
+    const ogTitle = setMeta("property", "og:title", pageTitle);
+    const ogDescription = setMeta("property", "og:description", content.description);
+    const ogUrl = setMeta("property", "og:url", pageUrl);
+    const ogType = setMeta("property", "og:type", "website");
+    const twitterCard = setMeta("name", "twitter:card", "summary");
+    const twitterTitle = setMeta("name", "twitter:title", pageTitle);
+    const twitterDescription = setMeta("name", "twitter:description", content.description);
+
+    const structuredData = document.createElement("script");
+    structuredData.type = "application/ld+json";
+    structuredData.text = JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "Course",
+      name: content.title,
+      description: content.description,
+      url: pageUrl,
+      provider: {
+        "@type": "Organization",
+        name: "Ihsan Ullah Fareed",
+        url: window.location.origin,
+      },
+    });
+    document.head.append(structuredData);
+
+    const faqData = content.faqs?.length
+      ? (() => {
+          const faqStructuredData = document.createElement("script");
+          faqStructuredData.type = "application/ld+json";
+          faqStructuredData.dataset.courseFaq = "true";
+          faqStructuredData.text = JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: content.faqs.map((faq) => ({
+              "@type": "Question",
+              name: faq.question,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: faq.answer,
+              },
+            })),
+          });
+          document.head.append(faqStructuredData);
+          return faqStructuredData;
+        })()
+      : null;
 
     return () => {
       document.title = previousTitle;
@@ -456,6 +571,13 @@ const CoursePage = ({ course }) => {
       else metaDescription.content = previousDescription;
       if (previousCanonical === undefined) canonical.remove();
       else canonical.href = previousCanonical;
+      structuredData.remove();
+      faqData?.remove();
+
+      [ogTitle, ogDescription, ogUrl, ogType, twitterCard, twitterTitle, twitterDescription].forEach(({ tag, previousValue }) => {
+        if (previousValue === undefined) tag.remove();
+        else tag.setAttribute("content", previousValue);
+      });
     };
   }, [content, course]);
 
@@ -526,6 +648,22 @@ const CoursePage = ({ course }) => {
             </article>
           </div>
         </section>
+
+        {content.faqs?.length ? (
+          <section className="border-t border-zinc-800/70 px-6 py-14 md:px-10">
+            <div className="mx-auto max-w-5xl">
+              <h2 className="text-2xl font-semibold">Frequently Asked Questions</h2>
+              <div className="mt-6 space-y-4">
+                {content.faqs.map((faq) => (
+                  <article key={faq.question} className="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5">
+                    <h3 className="font-semibold text-zinc-100">{faq.question}</h3>
+                    <p className="mt-3 leading-7 text-zinc-400">{faq.answer}</p>
+                  </article>
+                ))}
+              </div>
+            </div>
+          </section>
+        ) : null}
 
         <section className="border-t border-zinc-800/70 px-6 py-14 md:px-10">
           <div className="mx-auto max-w-5xl">

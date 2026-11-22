@@ -5,20 +5,19 @@ import Sitemap from 'vite-plugin-sitemap'
 
 const courseRoutes = [
   '/arabic-courses',
-  '/arabic-courses/gulf-arabic',
-  '/arabic-courses/fusha-arabic',
-  '/arabic-courses/arabic-grammar',
-  '/arabic-courses/arabic-poetry',
-  '/quran-studies',
-  '/quran-studies/qaida',
-  '/quran-studies/nazra',
-  '/quran-studies/hifz',
+  '/spoken-gulf-arabic-course',
+  '/standard-arabic-course',
+  '/arabic-grammar-course',
+  '/arabic-poetry-course',
+  '/quran-reading-memorization-course',
   '/islamic-studies',
-  '/islamic-studies/hadith',
-  '/islamic-studies/fiqh',
+  '/hadith-studies-course',
+  '/islamic-fiqh-course',
+  '/nikah-guidance-course',
   '/english-courses',
-  '/english-courses/grammar',
-  '/english-courses/conversation',
+  '/spoken-english-course',
+  '/urdu-courses',
+  '/urdu-poetry-course',
 ]
 
 // https://vite.dev/config/

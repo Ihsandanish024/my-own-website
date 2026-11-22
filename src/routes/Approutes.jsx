@@ -1,4 +1,4 @@
-import { Routes, Route } from "react-router-dom";
+import { Routes, Route, Navigate } from "react-router-dom";
 import Home from "../pages/Home";
 import About from "../pages/About";
 import Contact from "../pages/Contact";
@@ -41,24 +41,35 @@ function Approutes() {
       <Route path="/blogs/:id" element={<BlogDetail />} />
       <Route path="/portfolio" element={<Portfolio />} />
       <Route path="/arabic-courses" element={<ArabicCoursesPage />} />
-      <Route path="/arabic-courses/gulf-arabic" element={<GulfArabicPage />} />
-      <Route path="/arabic-courses/fusha-arabic" element={<FushaArabicPage />} />
-      <Route path="/arabic-courses/arabic-grammar" element={<ArabicGrammarPage />} />
-      <Route path="/arabic-courses/arabic-poetry" element={<ArabicPoetryPage />} />
-      <Route path="/arabic-courses/standard-arabic" element={<StandardArabicPage />} />
-      <Route path="/quran-studies" element={<QuranStudiesPage />} />
-      <Route path="/quran-studies/qaida" element={<QaidaPage />} />
-      <Route path="/quran-studies/nazra" element={<NazraPage />} />
-      <Route path="/quran-studies/hifz" element={<HifzPage />} />
+      <Route path="/spoken-gulf-arabic-course" element={<GulfArabicPage />} />
+      <Route path="/modern-standard-arabic-course" element={<Navigate to="/standard-arabic-course" replace />} />
+      <Route path="/standard-arabic-course" element={<StandardArabicPage />} />
+      <Route path="/arabic-grammar-course" element={<ArabicGrammarPage />} />
+      <Route path="/arabic-poetry-course" element={<ArabicPoetryPage />} />
+      <Route path="/quran-reading-memorization-course" element={<QuranStudiesPage />} />
+      <Route path="/quran-studies/qaida" element={<Navigate to="/quran-reading-memorization-course" replace />} />
+      <Route path="/quran-studies/nazra" element={<Navigate to="/quran-reading-memorization-course" replace />} />
+      <Route path="/quran-studies/hifz" element={<Navigate to="/quran-reading-memorization-course" replace />} />
       <Route path="/islamic-studies" element={<IslamicStudiesPage />} />
-      <Route path="/islamic-studies/hadith" element={<HadithPage />} />
-      <Route path="/islamic-studies/fiqh" element={<FiqhPage />} />
-      <Route path="/islamic-studies/nikah-guidance" element={<NikahGuidancePage />} />
+      <Route path="/hadith-studies-course" element={<HadithPage />} />
+      <Route path="/islamic-fiqh-course" element={<FiqhPage />} />
+      <Route path="/nikah-guidance-course" element={<NikahGuidancePage />} />
       <Route path="/english-courses" element={<EnglishCoursesPage />} />
-      <Route path="/english-courses/grammar" element={<EnglishGrammarPage />} />
-      <Route path="/english-courses/conversation" element={<EnglishConversationPage />} />
+      <Route path="/english-courses/grammar" element={<Navigate to="/spoken-english-course" replace />} />
+      <Route path="/spoken-english-course" element={<EnglishConversationPage />} />
       <Route path="/urdu-courses" element={<UrduCoursesPage />} />
-      <Route path="/urdu-courses/urdu-poetry" element={<UrduPoetryPage />} />
+      <Route path="/urdu-poetry-course" element={<UrduPoetryPage />} />
+      <Route path="/arabic-courses/gulf-arabic" element={<Navigate to="/spoken-gulf-arabic-course" replace />} />
+      <Route path="/arabic-courses/fusha-arabic" element={<Navigate to="/standard-arabic-course" replace />} />
+      <Route path="/arabic-courses/standard-arabic" element={<Navigate to="/standard-arabic-course" replace />} />
+      <Route path="/arabic-courses/arabic-grammar" element={<Navigate to="/arabic-grammar-course" replace />} />
+      <Route path="/arabic-courses/arabic-poetry" element={<Navigate to="/arabic-poetry-course" replace />} />
+      <Route path="/quran-studies" element={<Navigate to="/quran-reading-memorization-course" replace />} />
+      <Route path="/islamic-studies/hadith" element={<Navigate to="/hadith-studies-course" replace />} />
+      <Route path="/islamic-studies/fiqh" element={<Navigate to="/islamic-fiqh-course" replace />} />
+      <Route path="/islamic-studies/nikah-guidance" element={<Navigate to="/nikah-guidance-course" replace />} />
+      <Route path="/english-courses/conversation" element={<Navigate to="/spoken-english-course" replace />} />
+      <Route path="/urdu-courses/urdu-poetry" element={<Navigate to="/urdu-poetry-course" replace />} />
       <Route path="/admin/login" element={<AdminLogin />} />
       <Route
         path="/admin"
