@@ -11,9 +11,11 @@ const BlogDetail = () => {
     getSingleBlog(id).then(setBlog);
   }, [id]);
 
+  const isUrdu = blog?.language === "ur";
   const isArabic =
     blog &&
-    (blog.language === "ar" || /[\u0600-\u06FF]/.test(blog.title + blog.content));
+    (blog.language === "ar" || (!isUrdu && /[\u0600-\u06FF]/.test(blog.title + blog.content)));
+  const isRtl = isUrdu || isArabic;
 
   if (!blog) {
     return (
@@ -24,7 +26,7 @@ const BlogDetail = () => {
   }
 
   return (
-    <div dir={isArabic ? "rtl" : "ltr"} lang={isArabic ? "ar" : "en"} className="min-h-screen bg-zinc-950 text-zinc-100">
+    <div dir={isRtl ? "rtl" : "ltr"} lang={isUrdu ? "ur" : isArabic ? "ar" : "en"} className={`min-h-screen bg-zinc-950 text-zinc-100 ${isUrdu ? "urdu-content" : ""}`}>
       {/* Header */}
       <header className="sticky top-0 z-40 border-b border-zinc-800/60 bg-zinc-950/90 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 md:px-10">

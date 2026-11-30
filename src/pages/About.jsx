@@ -232,18 +232,90 @@ Knowledge becomes meaningful when it is understood, practiced, and shared. My go
     languageToggle: "English",
     languageLabel: "التبديل إلى الإنجليزية",
   },
+  ur: {
+    nav: {
+      home: "صفحۂ اول",
+      portfolio: "پورٹ فولیو",
+      blogs: "مقالات",
+      contact: "رابطہ",
+    },
+    headerTitle: "تعارف",
+    HomepageLink: "اول",
+    headerSubtitle:
+      "عربی زبان کی تدریس، قرآن کی تعلیم، قواعد اور ادبی اظہار کے متعلق میری علمی زندگی، مہارت اور تدریسی تجربے کا مختصر تعارف۔",
+    back: "← واپس",
+    introLabel: "تعارف",
+    introHeading: "میں کون ہوں",
+    introText: `تعلیم و تربیت کے میدان میں **احسان اللہ فرید**، عربی اور اسلامی علوم کے ماہر استاد ہوں۔ مجھے عربی زبان، قرآن، قواعد اور ادبی اظہار کی تدریس کا پانچ سالوں سے زائد تجربہ حاصل ہے۔
+
+تعلیمی پس منظر
+
+- عربی زبان و اسلامیات میں ماسٹرز کی تعلیم
+- عربی بولنے اور لکھنے پر مکمل عبور
+- جامعہ الرشید، کراچی سے علمی وابستگی
+
+تدریسی تجربہ
+
+- عربی زبان کی چار سالہ تدریس
+- اسلامیات کی چھ سالہ تدریس
+- اتفاق اکیڈمی میں لیکچرار اور تعلیمی رہنماء
+- مختلف تعلیمی پس منظر کے طلبہ کو تدریس کا تجربہ
+
+تدریسی اختصاص
+
+- بول چال کی خلیجی عربی
+- عصری فصحی عربی
+- عربی قواعد
+- قاعدہ، ناظرہ اور حفظِ قرآن
+- عربی شاعری
+- عربی زبان میں مواد نویسی
+
+تدریس کا نظریہ
+
+علم تبھی جامع اور بامقصد بنتا ہے جب اسے سمجھا، عمل میں لایا اور دوسروں تک منتقل کیا جائے۔ میرا مقصد اصیل علمی تعلیم کو مؤثر تدریسی طریقوں کے ساتھ جوڑنا ہے، تاکہ طلبہ علمی کمال اور شخصی ترقی حاصل کر سکیں۔`,
+    educationLabel: "تعلیم",
+    educationHeading: "تعلیمی پس منظر",
+    education1Title: "اسلامیات",
+    education1Subtitle: "جامعۃ الرشید، کراچی",
+    education2Title: "عربی زبان و ادب",
+    education2Subtitle: "جامعۃ الرشید، کراچی",
+    skillsLabel: "مہارتیں",
+    skillsHeading: "بنیادی صلاحیتیں",
+    skill1: "عربی زبان کا شاعر",
+    skill2: "عربی زبان کا استاد",
+    skill3: "قرآن اور قواعد کا رہنما",
+    activitiesLabel: "سرگرمیاں",
+    activitiesHeading: "پیشہ ورانہ مشغولیات",
+    activity1: "تعلیمی کانفرنسوں میں شرکت",
+    activity2: "تحقیقی منصوبے",
+    activity3: "اجتماعی اور تعلیمی پروگرام",
+    videosLabel: "اسباب اور سرگرمیاں",
+    videosHeading: "اسباق، خطابات اور سرگرمیاں",
+    videosIntro:
+      "مذہبی تعلیم، زبان کی تدریس اور عوامی خطاب سے متعلق لیکچرز، تدریسی نشستیں اور سماجی پیشکشوں کا منتخب مجموعہ۔",
+    ctaLabel: "تعلیم کا آغاز؟",
+    ctaHeading: "عربی سیکھنے کا سفر شروع کریں",
+    ctaText:
+      "ذاتی نوعیت کے عربی اسباق، قرآن کی کلاسز، قواعد کی رہنمائی، شاعری اور مواد نویسی کے لیے رابطہ کریں۔",
+    ctaButton: "رابطہ کریں",
+    footerCopyright: "© 2026 احسان اللہ فرید۔ جملہ حقوق محفوظ ہیں۔",
+    languageToggle: "English",
+    languageLabel: "Website language",
+  },
 };
 
 const About = () => {
   const [language, setLanguage] = useState("en");
   const isArabic = language === "ar";
+  const isUrdu = language === "ur";
+  const isRtl = isArabic || isUrdu;
   const t = translations[language];
-  const sectionAlign = isArabic ? "text-right" : "text-left";
-  const layoutDirection = isArabic ? "sm:flex-row-reverse" : "sm:flex-row";
-  const tileTextAlign = isArabic ? "text-right" : "text-left";
+  const sectionAlign = isRtl ? "text-right" : "text-left";
+  const layoutDirection = isRtl ? "sm:flex-row-reverse" : "sm:flex-row";
+  const tileTextAlign = isRtl ? "text-right" : "text-left";
 
   return (
-    <div dir={isArabic ? "rtl" : "ltr"} lang={language} className="min-h-screen overflow-x-hidden bg-zinc-950 text-zinc-100">
+    <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen overflow-x-hidden bg-zinc-950 text-zinc-100 ${isUrdu ? "urdu-content" : ""}`}>
       <header className="sticky top-0 z-40 border-b border-zinc-800/60 bg-zinc-950/95 backdrop-blur-none md:bg-zinc-950/90 md:backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 md:px-10">
           <Link to="/" className="inline-flex items-center gap-3 text-xl font-semibold tracking-tight text-white">
@@ -260,14 +332,16 @@ const About = () => {
               <Link to="/blogs" className="text-sm text-zinc-300 transition hover:text-white">{t.nav.blogs}</Link>
               <Link to="/contact" className="text-sm text-zinc-300 transition hover:text-white">{t.nav.contact}</Link>
             </nav>
-            <button
-              type="button"
-              onClick={() => setLanguage(isArabic ? "en" : "ar")}
+            <select
+              value={language}
+              onChange={(event) => setLanguage(event.target.value)}
               aria-label={t.languageLabel}
-              className="rounded-full border border-zinc-700 bg-zinc-900/80 px-4 py-2 text-sm font-semibold text-zinc-100 transition hover:border-amber-300 hover:text-white"
+              className="rounded-full border border-zinc-700 bg-zinc-900/80 px-3 py-2 text-sm font-semibold text-zinc-100 transition hover:border-amber-300"
             >
-              {t.languageToggle}
-            </button>
+              <option value="en">English</option>
+              <option value="ar">العربية</option>
+              <option value="ur">اردو</option>
+            </select>
           </div>
         </div>
       </header>

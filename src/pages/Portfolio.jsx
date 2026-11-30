@@ -189,18 +189,91 @@ const translations = {
       contact: "تواصل",
     },
   },
+  ur: {
+    pageTitle: "پورٹ فولیو",
+    pageShortcut: "تعلیمی پورٹ فولیو · جدید سیکھنے کا تجربہ",
+    heroTitle: "عربی تعلیم، قرآن اور ادبی رہنمائی کا جامع تعارف",
+    heroText:
+      "یہ پورٹ فولیو ہر عمر کے طلبہ کے لیے عربی تدریس، قرآن کی تعلیم، قواعد، شاعری اور عربی مواد نویسی کی خدمات کو پیش کرتا ہے۔",
+    blogButton: "مقالات پڑھیں",
+    highlightLabel: "نمایاں خصوصیت",
+    highlightTitle: "واضح تعلیم، مؤثر انداز",
+    highlightText:
+      "تمام اسباق متوازن اسلوب، عملی مشق اور طلبہ کی سطح کے مطابق رہنمائی پر مبنی ہیں۔",
+    featuresLabel: "تعلیمی خصوصیات",
+    features: [
+      "تمام سطحوں کے لیے واضح عربی سیکھنے کے راستے۔",
+      "مکالمہ، قواعد اور قرآن کی منظم تعلیم۔",
+      "شاعری، تحریر اور مواد نویسی کی رہنمائی۔",
+    ],
+    servicesLabel: "خدمات",
+    servicesHeading: "میں کیا پیش کرتا ہوں",
+    servicesText:
+      "عربی تدریس، قرآن، قواعد، شاعری اور تحریر کی خدمات ہر عمر کے طلبہ کے لیے دستیاب ہیں۔",
+    services: [
+      {
+        title: "بول چال کی خلیجی عربی",
+        description: "روزمرہ مکالمہ اور حقیقی زندگی کی بات چیت کے لیے عملی اسباق۔",
+      },
+      {
+        title: "عصری فصحی عربی",
+        description: "قرأت، گفتگو اور فہم کے لیے منظم تعلیم۔",
+      },
+      {
+        title: "عربی قواعد",
+        description: "جملہ سازی، قواعد اور درستگی کے لیے واضح توضیح۔",
+      },
+      {
+        title: "قاعدہ اور قرآن",
+        description: "قرآن کی قرأت، تجوید اور حفظ کے منظم پروگرام۔",
+      },
+    ],
+    portfolioLabel: "پورٹ فولیو",
+    portfolioHeading: "منتخب خدمات",
+    portfolioItems: [
+      {
+        title: "عربی زبان کی بنیاد",
+        description: "خلیجی عربی، فصحی عربی اور قواعد کی منظم سیکھنے کی راہیں۔",
+      },
+      {
+        title: "قرآن سیکھنے کا راستہ",
+        description: "قاعدہ، ناظرہ، تجوید اور حفظ کی باقاعدہ رہنمائی۔",
+      },
+      {
+        title: "شاعری اور تحریری رہنمائی",
+        description: "عربی شاعری، مواد نویسی اور مؤثر اظہار کی تخلیقی رہنمائی۔",
+      },
+    ],
+    ctaLabel: "آئیے مل کر سیکھیں",
+    ctaHeading: "اعتماد کے ساتھ اپنا عربی تعلیمی سفر شروع کریں",
+    ctaText:
+      "عربی تدریس، قرآن، قواعد، شاعری اور تحریری صلاحیتوں کی رہنمائی حاصل کریں۔",
+    contactButton: "رابطہ کریں",
+    blogArticleButton: "مقالات دیکھیں",
+    footerText: "© 2026 نور القلم۔ جملہ حقوق محفوظ ہیں۔",
+    languageToggle: "English",
+    languageLabel: "Website language",
+    nav: {
+      home: "صفحۂ اول",
+      blogs: "مقالات",
+      about: "تعارف",
+      contact: "رابطہ",
+    },
+  },
 };
 
 const Portfolio = () => {
   const [language, setLanguage] = useState("en");
   const isArabic = language === "ar";
+  const isUrdu = language === "ur";
+  const isRtl = isArabic || isUrdu;
   const t = translations[language];
-  const sectionAlign = isArabic ? "text-right" : "text-left";
-  const layoutDirection = isArabic ? "lg:flex-row-reverse" : "lg:flex-row";
-  const tileTextAlign = isArabic ? "text-right" : "text-left";
+  const sectionAlign = isRtl ? "text-right" : "text-left";
+  const layoutDirection = isRtl ? "lg:flex-row-reverse" : "lg:flex-row";
+  const tileTextAlign = isRtl ? "text-right" : "text-left";
 
   return (
-    <div dir={isArabic ? "rtl" : "ltr"} lang={language} className="min-h-screen bg-zinc-950 text-zinc-100">
+    <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen bg-zinc-950 text-zinc-100 ${isUrdu ? "urdu-content" : ""}`}>
       <header className="sticky top-0 z-40 border-b border-zinc-800/60 bg-zinc-950/90 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 md:px-10">
           <Link to="/" className="inline-flex items-center gap-3 text-xl font-semibold tracking-tight text-white">
@@ -218,14 +291,16 @@ const Portfolio = () => {
                 </Link>
               ))}
             </nav>
-            <button
-              type="button"
-              onClick={() => setLanguage(isArabic ? "en" : "ar")}
+            <select
+              value={language}
+              onChange={(event) => setLanguage(event.target.value)}
               aria-label={t.languageLabel}
-              className="rounded-full border border-zinc-700 bg-zinc-900/80 px-4 py-2 text-sm font-semibold text-zinc-100 transition hover:border-amber-300 hover:text-white"
+              className="rounded-full border border-zinc-700 bg-zinc-900/80 px-3 py-2 text-sm font-semibold text-zinc-100 transition hover:border-amber-300"
             >
-              {t.languageToggle}
-            </button>
+              <option value="en">English</option>
+              <option value="ar">العربية</option>
+              <option value="ur">اردو</option>
+            </select>
           </div>
         </div>
       </header>

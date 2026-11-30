@@ -476,11 +476,18 @@ const interfaceText = {
     ask: "استفسر عن الدروس", study: "ماذا ستتعلم", outcomes: "مخرجات التعلم", audience: "لمن هذه الدورة؟",
     related: "اكتشف الدورات ذات الصلة", footer: "جميع الحقوق محفوظة.", contactCourse: "تواصل للاستفسار عن الدورة", toggle: "English", languageLabel: "التبديل إلى الإنجليزية",
   },
+  ur: {
+    home: "صفحۂ اول", arabic: "عربی", quran: "قرآن", islamic: "اسلامی علوم", english: "انگریزی", urdu: "اردو", contact: "رابطہ",
+    ask: "اس سبق کے بارے میں پوچھیں", study: "آپ کیا سیکھیں گے", outcomes: "تعلیمی نتائج", audience: "یہ کورس کس کے لیے ہے",
+    related: "متعلقہ کورسز دیکھیں", footer: "جملہ حقوق محفوظ ہیں۔", contactCourse: "کورس کے بارے میں رابطہ کریں", toggle: "English", languageLabel: "Website language",
+  },
 };
 
 const CoursePage = ({ course }) => {
   const [language, setLanguage] = useState("en");
   const isArabic = language === "ar";
+  const isUrdu = language === "ur";
+  const isRtl = isArabic || isUrdu;
   const content = isArabic ? arabicCourseContent[Object.keys(courses).find((key) => courses[key] === course)] : course;
   const labels = interfaceText[language];
 
@@ -584,7 +591,7 @@ const CoursePage = ({ course }) => {
   const relatedCourses = course.related.map((key) => courses[key]);
 
   return (
-    <div dir={isArabic ? "rtl" : "ltr"} lang={language} className="min-h-screen bg-zinc-950 text-zinc-100">
+    <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen bg-zinc-950 text-zinc-100 ${isUrdu ? "urdu-content" : ""}`}>
       <header className="border-b border-zinc-800/70 px-6 py-5 md:px-10">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4">
           <nav aria-label="Main navigation" className="flex flex-wrap items-center gap-x-7 gap-y-3 text-sm text-zinc-300">
@@ -596,14 +603,16 @@ const CoursePage = ({ course }) => {
             <Link to="/urdu-courses" className="hover:text-amber-300">{labels.urdu}</Link>
             <Link to="/contact" className="hover:text-amber-300">{labels.contact}</Link>
           </nav>
-          <button
-            type="button"
-            onClick={() => setLanguage(isArabic ? "en" : "ar")}
+          <select
+            value={language}
+            onChange={(event) => setLanguage(event.target.value)}
             aria-label={labels.languageLabel}
-            className="rounded-full border border-zinc-700 bg-zinc-900/80 px-4 py-2 text-sm font-semibold text-zinc-100 transition hover:border-amber-300 hover:text-white"
+            className="rounded-full border border-zinc-700 bg-zinc-900/80 px-3 py-2 text-sm font-semibold text-zinc-100 transition hover:border-amber-300"
           >
-            {labels.toggle}
-          </button>
+            <option value="en">English</option>
+            <option value="ar">العربية</option>
+            <option value="ur">اردو</option>
+          </select>
         </div>
       </header>
 

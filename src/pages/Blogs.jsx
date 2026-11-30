@@ -1,10 +1,15 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import BlogList from "../components/blog/BlogList";
 import { ChevronRight } from "lucide-react";
 
 const Blogs = () => {
+  const [language, setLanguage] = useState("en");
+  const isUrdu = language === "ur";
+  const isRtl = language === "ar" || isUrdu;
+
   return (
-    <div className="min-h-screen bg-zinc-950 text-zinc-100">
+    <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen bg-zinc-950 text-zinc-100 ${isUrdu ? "urdu-content" : ""}`}>
       {/* Header */}
       <header className="sticky top-0 z-40 border-b border-zinc-800/60 bg-zinc-950/90 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 md:px-10">
@@ -16,11 +21,21 @@ const Blogs = () => {
           </Link>
 
           <nav className="hidden items-center gap-8 md:flex">
-            <Link to="/" className="text-sm text-zinc-300 transition hover:text-white">Home</Link>
-            <Link to="/portfolio" className="text-sm text-zinc-300 transition hover:text-white">Portfolio</Link>
-            <Link to="/about" className="text-sm text-zinc-300 transition hover:text-white">About</Link>
-            <Link to="/contact" className="text-sm text-zinc-300 transition hover:text-white">Contact</Link>
+            <Link to="/" className="text-sm text-zinc-300 transition hover:text-white">{language === "ur" ? "صفحۂ اول" : language === "ar" ? "الرئيسية" : "Home"}</Link>
+            <Link to="/portfolio" className="text-sm text-zinc-300 transition hover:text-white">{language === "ur" ? "پورٹ فولیو" : language === "ar" ? "السيرة الذاتية" : "Portfolio"}</Link>
+            <Link to="/about" className="text-sm text-zinc-300 transition hover:text-white">{language === "ur" ? "تعارف" : language === "ar" ? "من أنا" : "About"}</Link>
+            <Link to="/contact" className="text-sm text-zinc-300 transition hover:text-white">{language === "ur" ? "رابطہ" : language === "ar" ? "تواصل" : "Contact"}</Link>
           </nav>
+          <select
+            value={language}
+            onChange={(event) => setLanguage(event.target.value)}
+            aria-label="Website language"
+            className="rounded-full border border-zinc-700 bg-zinc-900/80 px-3 py-2 text-sm font-semibold text-zinc-100"
+          >
+            <option value="en">English</option>
+            <option value="ar">العربية</option>
+            <option value="ur">اردو</option>
+          </select>
         </div>
       </header>
 
@@ -35,11 +50,19 @@ const Blogs = () => {
             </span>
 
             <h1 className="mt-8 max-w-3xl text-4xl font-semibold tracking-tight text-zinc-50 sm:text-5xl lg:text-6xl">
-              Articles on Arabic language, Quran, grammar, and poetry.
+              {language === "ur"
+                ? "عربی زبان، قرآن، قواعد اور شاعری سے متعلق مضامین"
+                : language === "ar"
+                  ? "مقالات في اللغة العربية والقرآن والقواعد والشعر"
+                  : "Articles on Arabic language, Quran, grammar, and poetry."}
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-8 text-zinc-400 sm:text-lg">
-              Explore insights, lessons, and guides on improving your Arabic skills, Quran study, grammar, and Arabic literary expression.
+              {language === "ur"
+                ? "عربی زبان کی صلاحیت، قرآن، قواعد اور ادبی اظہار کو بہتر بنانے کے لیے مضامین اور رہنمائی حاصل کریں۔"
+                : language === "ar"
+                  ? "استكشف دروسًا وأدلة لتحسين مهاراتك في العربية ودراسة القرآن والقواعد والتعبير الأدبي."
+                  : "Explore insights, lessons, and guides on improving your Arabic skills, Quran study, grammar, and Arabic literary expression."}
             </p>
 
             <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:flex-wrap">

@@ -62,6 +62,32 @@ const translations = {
     contactText: "راسلني عبر البريد الإلكتروني أو WhatsApp باسمك وموقعك وطريقة التوصيل المفضلة.",
     backLabel: "عودة إلى الرئيسية",
   },
+  ur: {
+    languageToggle: "English",
+    languageLabel: "Website language",
+    headerTitle: "سہ‌زبانہ محاورات کا مرجع: عربی، انگریزی، پشتو",
+    introTitle: "کتاب کا تعارف",
+    introText:
+      "یہ منفرد مجموعہ عربی، انگریزی اور پشتو زبانوں کے محاوراتی تراکیب پیش کرتا ہے۔ قارئین تینوں زبانوں میں ہم معنی محاورات آسانی سے دیکھ سکتے ہیں؛ اس لیے یہ طلبہ، اساتذہ، مترجمین، محققین اور زبان کے شائقین کے لیے مفید کتاب ہے۔",
+    sideTitle: "بین الثقافتی لسانی مطالعہ",
+    sideText: "کلاسیکی اور عصری شاعری کے ساتھ تاریخی ادبی آثار سے بھی استشہاد کیا گیا ہے۔",
+    whyTitle: "یہ کتاب کیوں اہم ہے",
+    whyText:
+      "یہ کتاب تین زبانوں میں محاوراتی زبان کی مشترک اور منفرد خصوصیات کو بیان کرتی ہے اور شاعری و ادب کی مدد سے معنی و استعمال واضح کرتی ہے۔",
+    audienceTitle: "اہلِ مطالعہ",
+    audienceText: "طلبہ، اساتذہ، مترجمین، محققین اور زبان سے محبت رکھنے والے افراد۔",
+    evidenceTitle: "شواہد پر مبنی",
+    evidenceText: "بہت سے محاورات کے لیے کلاسیکی و عصری شاعری اور ادبی اقتباسات پیش کیے گئے ہیں۔",
+    organizedTitle: "کتاب کی ترتیب",
+    entriesTitle: "سہ‌زبانہ اندراجات",
+    entriesText: "ہر اندراج میں آسان تقابلی مطالعے کے لیے عربی، انگریزی اور پشتو ہم معنی دیے گئے ہیں۔",
+    notesTitle: "سیاقی نوٹس",
+    notesText: "نوٹس محاورے کا معنی، لہجہ اور استعمال کے مناسب موقع کی وضاحت کرتے ہیں۔",
+    bookImagesLabel: "کتاب کی تصاویر",
+    contactTitle: "طلب اور رابطہ",
+    contactText: "اپنا نام، مقام اور ترسیل کا پسندیدہ طریقہ لکھ کر ای میل یا واٹس ایپ کریں۔",
+    backLabel: "صفحۂ اول",
+  },
 };
 
 const bookImages = [
@@ -112,10 +138,12 @@ const bookImages = [
 const Book = () => {
   const [language, setLanguage] = useState("en");
   const isArabic = language === "ar";
+  const isUrdu = language === "ur";
+  const isRtl = isArabic || isUrdu;
   const t = translations[language];
 
   return (
-    <div dir={isArabic ? "rtl" : "ltr"} lang={language} className="min-h-screen bg-zinc-950 text-zinc-100">
+    <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen bg-zinc-950 text-zinc-100 ${isUrdu ? "urdu-content" : ""}`}>
       <div className="mx-auto max-w-6xl px-6 py-16 md:px-10 lg:px-12">
         <div className="mb-10 flex items-center justify-between gap-4 rounded-4xl border border-zinc-800 bg-zinc-900/80 p-6 shadow-2xl shadow-black/20">
           <div>
@@ -123,14 +151,16 @@ const Book = () => {
             <h1 className="mt-4 text-4xl font-semibold text-zinc-100 sm:text-5xl">{t.headerTitle}</h1>
             <p className="mt-6 max-w-3xl text-base leading-8 text-zinc-400">{t.introText}</p>
           </div>
-          <button
-            type="button"
-            onClick={() => setLanguage(isArabic ? "en" : "ar")}
+          <select
+            value={language}
+            onChange={(event) => setLanguage(event.target.value)}
             aria-label={t.languageLabel}
-            className="rounded-full border border-zinc-700 bg-zinc-900/80 px-4 py-2 text-sm font-semibold text-zinc-100 transition hover:border-amber-300 hover:text-white"
+            className="rounded-full border border-zinc-700 bg-zinc-900/80 px-3 py-2 text-sm font-semibold text-zinc-100 transition hover:border-amber-300"
           >
-            {t.languageToggle}
-          </button>
+            <option value="en">English</option>
+            <option value="ar">العربية</option>
+            <option value="ur">اردو</option>
+          </select>
         </div>
 
         <div className="grid gap-8 lg:grid-cols-[0.9fr_0.9fr]">

@@ -14,6 +14,28 @@ import ThemeToggle from "../components/ThemeToggle";
 import { courses } from "./CoursePage";
 
 const courseHubs = ["arabic", "quran", "islamicStudies", "english", "urdu"].map((key) => courses[key]);
+const urduCourseLabels = {
+  "/arabic-courses": {
+    title: "عربی زبان کے کورسز",
+    description: "بول چال کی خلیجی عربی، فصحی عربی، قواعد، شاعری اور تحریر کے منظم اسباق۔",
+  },
+  "/quran-reading-memorization-course": {
+    title: "قرآن کی تعلیم",
+    description: "قاعدہ، ناظرہ، تجوید اور حفظِ قرآن کی باقاعدہ رہنمائی۔",
+  },
+  "/islamic-studies": {
+    title: "اسلامی علوم",
+    description: "حدیث، فقہ، نکاح کی رہنمائی اور بنیادی اسلامی علوم کا مطالعہ۔",
+  },
+  "/english-courses": {
+    title: "انگریزی کورسز",
+    description: "بول چال، قواعد اور مؤثر انگریزی تحریر کی منظم تعلیم۔",
+  },
+  "/urdu-courses": {
+    title: "اردو کورسز",
+    description: "اردو زبان، قواعد اور شاعری کے آسان اور منظم اسباق۔",
+  },
+};
 
 const translations = {
   en: {
@@ -220,6 +242,99 @@ const translations = {
     },
     languageButton: "English",
   },
+  ur: {
+    navItems: [
+      { label: "صفحۂ اول", to: "/" },
+      { label: "پورٹ فولیو", to: "/portfolio" },
+      { label: "مقالات", to: "/blogs" },
+      { label: "تعارف", to: "/about" },
+      { label: "رابطہ", to: "/contact" },
+    ],
+    admin: "ایڈمن لاگ ان",
+    hero: {
+      roleTag: "عربی زبان کے استاد · قرآن · قواعد کی رہنمائی",
+      heading: "عربی زبان کی تدریس میری بنیادی خدمت اور میرے تمام کام کا مرکز ہے۔",
+      description:
+        "میں تمام عمر کے طلبہ و طالبات کو بول چال کی خلیجی عربی، عصری فصحی عربی، عربی گرائمر، تجوید کے ساتھ ناظرہ اور حفظِ قرآن، عربی شاعری اور عربی تحریر سکھاتا ہوں۔",
+      buttons: {
+        portfolio: "پورٹ فولیو دیکھیں",
+        blogs: "مقالات پڑھیں",
+        contact: "رابطہ کریں",
+      },
+    },
+    featured: {
+      sectionLabel: "اہم شعبۂ تعلم",
+      cards: [
+        {
+          title: "بول چال کی خلیجی عربی",
+          description: "روزمرہ بات چیت میں اعتماد اور روانی کے لیے عملی اسباق۔",
+        },
+        {
+          title: "عصری فصحی عربی",
+          description: "قرأت، مکالمہ، قواعد اور واضح اظہار کی تربیت۔",
+        },
+      ],
+      whyTitle: "سیکھنے والے میری رہنمائی کیوں پسند کرتے ہیں",
+      whyDescription:
+        "میں تمام عمر کے طلبہ کے لیے عربی تعلیم کو عملی اور متاثرکن تجربے کے طور پر پیش کرتا ہوں۔ اس میں قرآن پڑھنا، حفظ کرنا، قواعد، شاعری اور عربی تحریر شامل ہیں۔",
+    },
+    about: {
+      label: "تعارف",
+      heading: "عربی زبان، قرآن، قواعد اور ادبی اظہار کا استاد",
+      description:
+        "سالہا سال کے تدریسی تجربے کی مدد سے میں طلبہ کو بول چال کی عربی، فصحی عربی، قواعد، قرآن کی تجوید، شاعری اور عربی تحریر میں واضح انداز سے ترقی میں مدد دیتا ہوں۔",
+      cards: [
+        {
+          title: "بول چال کی خلیجی عربی",
+          description: "روزمرہ مکالمہ، صحیح تلفظ اور روانی کے لیے عملی اسباق۔",
+        },
+        {
+          title: "عصری فصحی عربی اور قواعد",
+          description: "قرأت، تحریر اور بنیادی قواعد کو سمجھنے کے لیے منظم تعلیم۔",
+        },
+        {
+          title: "قرآن، شاعری اور تحریر",
+          description: "قاعدہ، ناظرہ، حفظ، عربی شاعری اور ہر عمر کے سیکھنے والوں کے لیے تحریری رہنمائی۔",
+        },
+      ],
+    },
+    services: {
+      label: "خدمات",
+      heading: "میں کیا فراہم کرتا ہوں",
+      description:
+        "میرا بنیادی کام ہر عمر کے طلبہ کے لیے عربی تدریس، قرآن کی تعلیم، قواعد، شاعری اور عربی تحریر ہے۔",
+    },
+    portfolio: {
+      label: "منتخب پورٹ فولیو",
+      heading: "منتخب شعبۂ تعلم",
+      button: "پورٹ فولیو دیکھیں",
+      featuredTag: "نمایاں",
+      details: "تفصیلات دیکھیں",
+    },
+    blogs: {
+      label: "تازہ ترین مقالات",
+      heading: "حالیہ مضامین",
+      button: "مقالات دیکھیں",
+      readMore: "مزید پڑھیں",
+    },
+    contact: {
+      label: "رابطہ",
+      heading: "اعتماد کے ساتھ عربی سیکھنے کا آغاز کریں",
+      description:
+        "ذاتی نصابی منصوبے کے لیے ای میل یا سوشل چینلز کے ذریعے رابطہ کریں۔",
+      emailLabel: "ای میل",
+      socialLabel: "سوشل میڈیا",
+      connectTitle: "آئیے رابطے میں رہیں",
+      connectDescription:
+        "عربی اسباق، قرآن کی تعلیم، قواعد کی مدد، شاعری یا تحریری رہنمائی کے لیے پیغام بھیجیں۔ تفصیلی جواب ایک کاروباری دن کے اندر دیا جائے گا۔",
+      messageButton: "پیغام بھیجیں",
+    },
+    footer: {
+      copyright: "© 2026 احسان اللہ فرید۔ جملہ حقوق محفوظ ہیں۔",
+      links: ["صفحۂ اول", "پورٹ فولیو", "مقالات", "تعارف", "رابطہ"],
+    },
+    languageButton: "English",
+  },
 };
 
 const services = [
@@ -227,10 +342,12 @@ const services = [
     title: {
       en: "Spoken Gulf Arabic",
       ar: "العربية الخليجية المنطوقة",
+      ur: "بول چال کی خلیجی عربی",
     },
     description: {
       en: "Everyday speaking practice for confidence, fluency, and real communication.",
       ar: "تمارين يومية في المحادثة لبناء الثقة والطلاقة والتواصل الواقعي.",
+      ur: "اعتماد، روانی اور حقیقی بات چیت کے لیے روزمرہ مکالمے کی مشق۔",
     },
     icon: BookOpen,
   },
@@ -238,10 +355,12 @@ const services = [
     title: {
       en: "Modern Standard Arabic",
       ar: "العربية الفصحى الحديثة",
+      ur: "عصری فصحی عربی",
     },
     description: {
       en: "Reading, writing, speaking, and grammar skills for clear expression.",
       ar: "مهارات القراءة والكتابة والتحدث والقواعد للتعبير الواضح.",
+      ur: "واضح اظہار کے لیے قرأت، تحریر، گفتگو اور قواعد کی مہارت۔",
     },
     icon: Sparkles,
   },
@@ -249,10 +368,12 @@ const services = [
     title: {
       en: "Arabic Grammar",
       ar: "القواعد العربية",
+      ur: "عربی قواعد",
     },
     description: {
       en: "Step-by-step guidance in sentence structure, rules, and accuracy.",
       ar: "شرح تدريجي في تركيب الجمل والقواعد والدقة اللغوية.",
+      ur: "جملوں کی ساخت، قواعد اور درستگی کے لیے مرحلہ وار رہنمائی۔",
     },
     icon: Sparkles,
   },
@@ -260,10 +381,12 @@ const services = [
     title: {
       en: "Qaida & Quran",
       ar: "القيادة والقرآن",
+      ur: "قاعدہ اور قرآن",
     },
     description: {
       en: "Qaida, Nazra, and Hifz for confident Quran reading and memorization.",
       ar: "القيادة، الناظر، والحفظ لتعلم القرآن بثقة ومعرفة.",
+      ur: "اعتماد کے ساتھ قرآن کی قرأت اور حفظ کے لیے قاعدہ، ناظرہ اور حفظ۔",
     },
     icon: BookOpen,
   },
@@ -271,10 +394,12 @@ const services = [
     title: {
       en: "Arabic Poetry",
       ar: "الشعر العربي",
+      ur: "عربی شاعری",
     },
     description: {
       en: "Creative guidance in Arabic poetry and literary expression.",
       ar: "إرشاد إبداعي في الشعر العربي والتعبير الأدبي.",
+      ur: "عربی شاعری اور ادبی اظہار کے لیے تخلیقی رہنمائی۔",
     },
     icon: Feather,
   },
@@ -282,10 +407,12 @@ const services = [
     title: {
       en: "Arabic Content Writing",
       ar: "كتابة المحتوى العربي",
+      ur: "عربی مواد نویسی",
     },
     description: {
       en: "Writing for students of all ages, from simple paragraphs to meaningful Arabic content.",
       ar: "كتابة مناسبة للطلاب من جميع الأعمار، من الفقرات البسيطة إلى المحتوى العربي المعني.",
+      ur: "ہر عمر کے طلبہ کے لیے سادہ پیراگراف سے لے کر بامعنی عربی مواد کی تحریر۔",
     },
     icon: Sparkles,
   },
@@ -296,30 +423,36 @@ const portfolioItems = [
     title: {
       en: "Arabic Language Foundation",
       ar: "أساسيات اللغة العربية",
+      ur: "عربی زبان کی بنیاد",
     },
     description: {
       en: "A complete path for spoken Gulf Arabic, Modern Standard Arabic, and grammar development.",
       ar: "مسار كامل للعربية الخليجية المنطوقة، العربية الفصحى الحديثة، وتطوير القواعد.",
+      ur: "بول چال کی خلیجی عربی، عصری فصحی عربی اور قواعد کی ترقی کا مکمل راستہ۔",
     },
   },
   {
     title: {
       en: "Quran Learning Path",
       ar: "مسار تعلم القرآن",
+      ur: "قرآن کے سیکھنے کا راستہ",
     },
     description: {
       en: "Focused learning for Qaida, Nazra, and Hifz with clear understanding and consistency.",
       ar: "تعليم موجه للقيادة، الناظر، والحفظ مع فهم واضح وثبات في الأداء.",
+      ur: "واضح فہم اور مسلسل مشق کے ساتھ قاعدہ، ناظرہ اور حفظ کی مرکزیت۔",
     },
   },
   {
     title: {
       en: "Poetry & Writing Mentorship",
       ar: "إرشاد الشعر والكتابة",
+      ur: "شاعری اور تحریری رہنمائی",
     },
     description: {
       en: "Creative guidance for Arabic poetry, writing, and expressive content creation.",
       ar: "إرشاد إبداعي للشعر العربي، الكتابة، وصياغة المحتوى التعبيري.",
+      ur: "عربی شاعری، تحریر اور مؤثر مواد کی تخلیق کے لیے تخلیقی رہنمائی۔",
     },
   },
 ];
@@ -329,20 +462,24 @@ const blogPreviews = [
     title: {
       en: "How to Learn Spoken Gulf Arabic",
       ar: "كيف تتعلم العربية الخليجية المنطوقة",
+      ur: "بول چال کی خلیجی عربی کیسے سیکھیں",
     },
     excerpt: {
       en: "A practical path to speaking clearly, confidently, and naturally in everyday Arabic.",
       ar: "مسار عملي للتحدث بوضوح وثقة وطبيعية في العربية اليومية.",
+      ur: "روزمرہ عربی میں صاف، اعتماد کے ساتھ اور فطری انداز میں بولنے کا عملی راستہ۔",
     },
   },
   {
     title: {
       en: "Building Strong Arabic Grammar",
       ar: "بناء قواعد عربية قوية",
+      ur: "قوی عربی قواعد کی تعمیر",
     },
     excerpt: {
       en: "A guide to understanding grammar patterns and developing confident sentence-building skills.",
       ar: "دليل لفهم أنماط القواعد وتطوير مهارات بناء الجمل بثقة.",
+      ur: "گرامری نمونوں کو سمجھنے اور اعتماد کے ساتھ جملے بنانے کی ہدایت۔",
     },
   },
 ];
@@ -352,6 +489,7 @@ const socialLinks = [
     label: {
       en: "Facebook",
       ar: "فيسبوك",
+      ur: "فیس بک",
     },
     icon: Facebook,
     href: "https://www.facebook.com/share/1AvHw9W3MG/",
@@ -360,6 +498,7 @@ const socialLinks = [
     label: {
       en: "LinkedIn",
       ar: "لينكدإن",
+      ur: "لنکڈ ان",
     },
     icon: Linkedin,
     href: "https://www.linkedin.com/in/عبيدالرحمن-يوسف-زئي-2a893b296?utm_source=share_via&utm_content=profile&utm_medium=member_android",
@@ -368,20 +507,23 @@ const socialLinks = [
 
 const Home = () => {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [isArabic, setIsArabic] = useState(false);
-  const lang = isArabic ? "ar" : "en";
+  const [language, setLanguage] = useState("en");
+  const isArabic = language === "ar";
+  const isUrdu = language === "ur";
+  const isRtl = isArabic || isUrdu;
+  const lang = language;
   const t = translations[lang];
 
   const footerLinkPath = (link) => {
-    if (link === "Home" || link === "الصفحة الرئيسية" || link === "الرئيسية") return "/";
-    if (link === "Portfolio" || link === "السیرة الذاتیة" || link === "المحفظة") return "/portfolio";
-    if (link === "Blogs" || link === "المدونات") return "/blogs";
-    if (link === "About" || link === "من أنا") return "/about";
+    if (["Home", "الصفحة الرئيسية", "الرئيسية", "صفحۂ اول"].includes(link)) return "/";
+    if (["Portfolio", "السیرة الذاتیة", "المحفظة", "پورٹ فولیو"].includes(link)) return "/portfolio";
+    if (["Blogs", "المدونات", "مقالات"].includes(link)) return "/blogs";
+    if (["About", "من أنا", "تعارف"].includes(link)) return "/about";
     return "/contact";
   };
 
   return (
-    <div dir={isArabic ? "rtl" : "ltr"} className="min-h-screen bg-zinc-950 text-zinc-100">
+    <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen bg-zinc-950 text-zinc-100 ${isUrdu ? "urdu-content" : ""}`}>
       <header className="sticky top-0 z-40 border-b border-zinc-800/60 bg-zinc-950/90 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-6 py-5 md:px-10">
           <Link to="/" className="inline-flex items-center gap-3 text-xl font-semibold tracking-tight text-white">
@@ -392,13 +534,16 @@ const Home = () => {
           </Link>
 
           <div className="flex items-center gap-3">
-            <button
-              type="button"
-              onClick={() => setIsArabic((prev) => !prev)}
-              className="rounded-full border border-zinc-700 bg-white/5 px-4 py-2 text-sm text-zinc-200 transition hover:border-amber-300 hover:text-amber-300"
+            <select
+              value={language}
+              onChange={(event) => setLanguage(event.target.value)}
+              aria-label="Website language"
+              className="rounded-full border border-zinc-700 bg-zinc-950 px-3 py-2 text-sm text-zinc-200 transition hover:border-amber-300"
             >
-              {t.languageButton}
-            </button>
+              <option value="en">English</option>
+              <option value="ar">العربية</option>
+              <option value="ur">اردو</option>
+            </select>
             <div className="hidden items-center gap-3 md:flex">
               <Link
                 to="/admin/login"
@@ -452,16 +597,19 @@ const Home = () => {
                 {t.admin}
               </Link>
               <ThemeToggle className="w-full rounded-2xl border border-zinc-800 bg-zinc-900/80 px-4 py-3 text-left text-sm text-zinc-200 transition hover:border-amber-400 hover:text-amber-300" />
-              <button
-                type="button"
-                onClick={() => {
-                  setIsArabic((prev) => !prev);
+              <select
+                value={language}
+                onChange={(event) => {
+                  setLanguage(event.target.value);
                   setMenuOpen(false);
                 }}
-                className="w-full rounded-2xl border border-zinc-800 bg-zinc-900/80 px-4 py-3 text-left text-sm text-zinc-200 transition hover:border-amber-400 hover:text-amber-300"
+                aria-label="Website language"
+                className="w-full rounded-2xl border border-zinc-800 bg-zinc-900/80 px-4 py-3 text-left text-sm text-zinc-200 transition hover:border-amber-400"
               >
-                {t.languageButton}
-              </button>
+                <option value="en">English</option>
+                <option value="ar">العربية</option>
+                <option value="ur">اردو</option>
+              </select>
             </nav>
           </div>
         )}
@@ -475,7 +623,7 @@ const Home = () => {
               <img
                 src="/WhatsApp%20Image%202026-02-01%20at%209.09.28%20AM.jpeg"
                 alt="Ihsan Ullah Fareed"
-                className={`mb-6 h-28 w-28 rounded-full border border-amber-400/20 object-cover shadow-xl shadow-black/20 sm:h-32 sm:w-32 ${isArabic ? "ml-auto" : ""}`}
+                className={`mb-6 h-28 w-28 rounded-full border border-amber-400/20 object-cover shadow-xl shadow-black/20 sm:h-32 sm:w-32 ${isRtl ? "ml-auto" : ""}`}
               />
               <span className="inline-flex items-center gap-2 rounded-full border border-amber-400/20 bg-amber-400/10 px-4 py-2 text-sm text-amber-200 shadow-sm shadow-amber-400/10">
                 {t.hero.roleTag}
@@ -589,7 +737,7 @@ const Home = () => {
         <section className="border-t border-zinc-800/70 px-6 py-16 md:px-10 lg:px-12">
           <div className="mx-auto max-w-7xl">
             <h2 className="text-3xl font-semibold text-zinc-100 sm:text-4xl">
-              {isArabic ? "الدورات التعليمية" : "Explore Course Areas"}
+              {isUrdu ? "تعلیمی کورسز" : isArabic ? "الدورات التعليمية" : "Explore Course Areas"}
             </h2>
             <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
               {courseHubs.map((course) => (
@@ -599,10 +747,18 @@ const Home = () => {
                   className="group rounded-3xl border border-zinc-800 bg-zinc-900/80 p-6 transition hover:border-amber-300/60 hover:bg-zinc-900"
                 >
                   <h3 className="text-lg font-semibold text-zinc-100 group-hover:text-amber-300">
-                    {isArabic ? course.titleAr : course.title}
+                    {isUrdu
+                      ? urduCourseLabels[course.path].title
+                      : isArabic
+                        ? course.titleAr
+                        : course.title}
                   </h3>
                   <p className="mt-3 text-sm leading-6 text-zinc-400">
-                    {isArabic ? course.descriptionAr : course.description}
+                    {isUrdu
+                      ? urduCourseLabels[course.path].description
+                      : isArabic
+                        ? course.descriptionAr
+                        : course.description}
                   </p>
                 </Link>
               ))}
@@ -685,7 +841,7 @@ const Home = () => {
                 <div className="mt-10 space-y-5">
                   <div className="rounded-3xl border border-zinc-800 bg-zinc-950/90 p-6">
                     <p className="text-sm text-amber-300/90">{t.contact.emailLabel}</p>
-                    <a href="mailto:ubaidyousufzai9@gmail.com" className="mt-2 block text-lg font-semibold text-zinc-100 hover:text-amber-300">
+                    <a href="mailto:ihsandanish096@gmail.com" className="mt-2 block text-lg font-semibold text-zinc-100 hover:text-amber-300">
                       ihsandanish096@gmail.com
                     </a>
                   </div>

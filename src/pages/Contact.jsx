@@ -1,9 +1,14 @@
 import { Link } from "react-router-dom";
+import { useState } from "react";
 import { ChevronRight } from "lucide-react";
 
 const Contact = () => {
+  const [language, setLanguage] = useState("en");
+  const isUrdu = language === "ur";
+  const isRtl = language === "ar" || isUrdu;
+
   return (
-    <div className="min-h-screen bg-zinc-950 text-zinc-100">
+    <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen bg-zinc-950 text-zinc-100 ${isUrdu ? "urdu-content" : ""}`}>
       {/* Header */}
       <header className="sticky top-0 z-40 border-b border-zinc-800/60 bg-zinc-950/90 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 md:px-10">
@@ -14,11 +19,21 @@ const Contact = () => {
           </Link>
 
           <nav className="hidden items-center gap-8 md:flex">
-            <Link to="/" className="text-sm text-zinc-300 transition hover:text-white">Home</Link>
-            <Link to="/portfolio" className="text-sm text-zinc-300 transition hover:text-white">Portfolio</Link>
-            <Link to="/blogs" className="text-sm text-zinc-300 transition hover:text-white">Blogs</Link>
-            <Link to="/about" className="text-sm text-zinc-300 transition hover:text-white">About</Link>
+            <Link to="/" className="text-sm text-zinc-300 transition hover:text-white">{language === "ur" ? "صفحۂ اول" : language === "ar" ? "الرئيسية" : "Home"}</Link>
+            <Link to="/portfolio" className="text-sm text-zinc-300 transition hover:text-white">{language === "ur" ? "پورٹ فولیو" : language === "ar" ? "السيرة الذاتية" : "Portfolio"}</Link>
+            <Link to="/blogs" className="text-sm text-zinc-300 transition hover:text-white">{language === "ur" ? "مقالات" : language === "ar" ? "المدونات" : "Blogs"}</Link>
+            <Link to="/about" className="text-sm text-zinc-300 transition hover:text-white">{language === "ur" ? "تعارف" : language === "ar" ? "من أنا" : "About"}</Link>
           </nav>
+          <select
+            value={language}
+            onChange={(event) => setLanguage(event.target.value)}
+            aria-label="Website language"
+            className="rounded-full border border-zinc-700 bg-zinc-900/80 px-3 py-2 text-sm font-semibold text-zinc-100"
+          >
+            <option value="en">English</option>
+            <option value="ar">العربية</option>
+            <option value="ur">اردو</option>
+          </select>
         </div>
       </header>
 
@@ -26,9 +41,13 @@ const Contact = () => {
         <div className="px-6 md:px-10 py-16 lg:px-12">
           <div className="mx-auto max-w-5xl">
             <div className="mb-10 rounded-4xl border border-zinc-800 bg-zinc-900/80 p-10 shadow-2xl shadow-black/20">
-              <h1 className="text-4xl font-semibold text-zinc-100 sm:text-5xl">Contact</h1>
+              <h1 className="text-4xl font-semibold text-zinc-100 sm:text-5xl">{language === "ur" ? "رابطہ" : language === "ar" ? "تواصل" : "Contact"}</h1>
               <p className="mt-4 max-w-2xl text-base leading-8 text-zinc-400">
-                Reach out to start Arabic lessons, Quran study, grammar classes, poetry sessions, and Arabic content writing for students of all ages.
+                {language === "ur"
+                  ? "ہر عمر کے طلبہ کے لیے عربی اسباق، قرآن کی تعلیم، قواعد، شاعری اور عربی مواد نویسی کی شروع کے لیے رابطہ کریں۔"
+                  : language === "ar"
+                    ? "تواصل لبدء دروس العربية وقراءة القرآن والقواعد والشعر وكتابة المحتوى العربي للطلاب من جميع الأعمار."
+                    : "Reach out to start Arabic lessons, Quran study, grammar classes, poetry sessions, and Arabic content writing for students of all ages."}
               </p>
             </div>
 
