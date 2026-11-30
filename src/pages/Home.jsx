@@ -686,7 +686,7 @@ const Home = () => {
                   <div className="rounded-3xl border border-zinc-800 bg-zinc-950/90 p-6">
                     <p className="text-sm text-amber-300/90">{t.contact.emailLabel}</p>
                     <a href="mailto:ubaidyousufzai9@gmail.com" className="mt-2 block text-lg font-semibold text-zinc-100 hover:text-amber-300">
-                      ubaidyousufzai9@gmail.com
+                      ihsandanish096@gmail.com
                     </a>
                   </div>
 

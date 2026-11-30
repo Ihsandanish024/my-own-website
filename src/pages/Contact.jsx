@@ -44,7 +44,7 @@ const Contact = () => {
                 <div className="grid gap-6 sm:grid-cols-2">
                   <div className="rounded-3xl border wrap-break-word border-zinc-800 bg-zinc-950/90 p-6 transition hover:-translate-y-1">
                     <p className="text-sm text-amber-300/90">Email</p>
-                    <a href="mailto:ubaidyousufzai9@gmail.com" className="mt-3 block text-lg font-semibold text-zinc-100 hover:text-amber-300 transition">
+                    <a href="mailto:ihsandanish096@gmail.com" className="mt-3 block text-lg font-semibold text-zinc-100 hover:text-amber-300 transition">
                     ihsandanish096@gmail.com
                     </a>
                   </div>
