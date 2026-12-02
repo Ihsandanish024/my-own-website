@@ -13,7 +13,7 @@ import {
 import ThemeToggle from "../components/ThemeToggle";
 import { courses } from "./CoursePage";
 
-const courseHubs = ["arabic", "quran", "islamicStudies", "english", "urdu"].map((key) => courses[key]);
+const courseHubs = ["arabic", "quran", "islamicStudies", "english", "urdu", "pashto"].map((key) => courses[key]);
 const urduCourseLabels = {
   "/arabic-courses": {
     title: "عربی زبان کے کورسز",
@@ -35,6 +35,19 @@ const urduCourseLabels = {
     title: "اردو کورسز",
     description: "اردو زبان، قواعد اور شاعری کے آسان اور منظم اسباق۔",
   },
+  "/pashto-courses": {
+    title: "پښتو کورسونه",
+    description: "د پښتو ژبې، لوستلو، خبرې کولو، قواعدو او شاعري منظم درسونه.",
+  },
+};
+
+const pashtoCourseLabels = {
+  "/arabic-courses": { title: "د عربي ژبې کورسونه", description: "د خلیجي عربي، معیاري عربي، قواعدو، شعر او لیکلو منظم درسونه." },
+  "/quran-reading-memorization-course": { title: "د قرآن تعلیم", description: "د قواعدې، ناظرې، تجوید او حفظ منظم لارښوونه." },
+  "/islamic-studies": { title: "اسلامي زده کړې", description: "د حدیث، فقې او اساسي اسلامي علومو مطالعه." },
+  "/english-courses": { title: "د انګلیسي ژبې کورسونه", description: "د خبرو کولو، قواعدو او مؤثر انګلیسي لیکنې منظم آموزش." },
+  "/urdu-courses": { title: "د اردو ژبې کورسونه", description: "د اردو ژبې، قواعدو او شعر آسان او منظم درسونه." },
+  "/pashto-courses": { title: "د پښتو ژبې کورسونه", description: "د پښتو ژبې، لوستلو، خبرو کولو، شعر او لیکنې منظم درسونه." },
 };
 
 const translations = {
@@ -335,6 +348,81 @@ const translations = {
     },
     languageButton: "English",
   },
+  ps: {
+    navItems: [
+      { label: "کور", to: "/" },
+      { label: "پورټ فولیو", to: "/portfolio" },
+      { label: "بلاګونه", to: "/blogs" },
+      { label: "زموږ په اړه", to: "/about" },
+      { label: "اړیکه", to: "/contact" },
+    ],
+    admin: "د مدیر ننوتل",
+    hero: {
+      roleTag: "د عربي ژبې استاد · قرآن · د ژبپوهنې لارښود",
+      heading: "د عربي ژبې تدریس زما اصلی خدمت او زما د ټول کار قلب دی.",
+      description:
+        "زه د ټولو عمرونو زده کوونکو ته د خلیجي عربي ژبې خبرې، عصري معیاري عربي، عربي قواعد، د تجوید سره قرائت او حفظ، عربي شعر او عربي متن لیکل ښووم.",
+      buttons: {
+        portfolio: "پورټ فولیو وګورئ",
+        blogs: "بلاګونه ولولئ",
+        contact: "اړیکه ونیسئ",
+      },
+    },
+    featured: {
+      sectionLabel: "مهمې زده کړې",
+      cards: [
+        { title: "د خلیجي عربي ژبې خبرې", description: "د لوړ اعتماد او رواني لپاره ورځني مکالمې." },
+        { title: "عصري معیاري عربي", description: "لوستل، خبرې کول، قواعد او روښانه بیان." },
+      ],
+      whyTitle: "ولې زده کوونکي زه انتخاب کوم",
+      whyDescription:
+        "زه د ټولو عمرونو زده کوونکو لپاره عملي او الهامي زده کړې وړاندې کوم، چې پکې قرائت، حفظ، قواعد، شعر او لیکنه شامل دي.",
+    },
+    about: {
+      label: "زموږ په اړه",
+      heading: "د عربي ژبې، قرآن، قواعد او ادبي بیان ښوونکی",
+      description:
+        "د کلونو زده کړې تجربه سره، زه زده کوونکو ته په عربي ژبې، قرائت، حفظ، قواعد، شعر او لیکنه کې واضح او بااعتماد پرمختګ کې مرسته کوم.",
+      cards: [
+        { title: "د خلیجي عربي ژبې خبرې", description: "د ورځنیو مکالمو، تلفظ او رواني عملي درسونه." },
+        { title: "معیاري عربي او قواعد", description: "د لوستلو، لیکلو او قواعدو منظم زده کړه." },
+        { title: "قرآن، شعر او لیکنه", description: "د قواعدې، ناظرې، حفظ، شعر او متن لیکلو لارښوونه." },
+      ],
+    },
+    services: {
+      label: "خدمات",
+      heading: "زه څه وړاندې کوم",
+      description: "زما اصلي کار د ټولو عمرونو زده کوونکو لپاره عربي تدریس، قرآن، قواعد، شعر او عربي متن لیکنه دی.",
+    },
+    portfolio: {
+      label: "منتخب پورټ فولیو",
+      heading: "منتخبې زده کړې",
+      button: "پورټ فولیو وګورئ",
+      featuredTag: "مهم",
+      details: "تفصیل وګورئ",
+    },
+    blogs: {
+      label: "وروستي بلاګونه",
+      heading: "وروستي مقالې",
+      button: "بلاګونه وګورئ",
+      readMore: "نور ولولئ",
+    },
+    contact: {
+      label: "اړیکه",
+      heading: "عربي ژبې زده کړه په اعتماد سره پیل کړئ",
+      description: "د شخصي زده کړو پلان لپاره زما سره ایمیل یا ټولنیزو شبکه ګانو له لارې اړیکه ونیسئ.",
+      emailLabel: "ایمیل",
+      socialLabel: "ټولنیزې شبکې",
+      connectTitle: "راځئ چې اړیکه ونهیسو",
+      connectDescription: "د عربي درسونو، قرآن، قواعدو، شعر یا متن لیکلو په اړه پیغام واستوئ.",
+      messageButton: "پیغام واستوئ",
+    },
+    footer: {
+      copyright: "© 2026 احسان الله فرید. ټول حقونه خوندي دي.",
+      links: ["کور", "پورټ فولیو", "بلاګونه", "زموږ په اړه", "اړیکه"],
+    },
+    languageButton: "English",
+  },
 };
 
 const services = [
@@ -343,11 +431,13 @@ const services = [
       en: "Spoken Gulf Arabic",
       ar: "العربية الخليجية المنطوقة",
       ur: "بول چال کی خلیجی عربی",
+      ps: "د خلیجي عربي ژبې خبرې",
     },
     description: {
       en: "Everyday speaking practice for confidence, fluency, and real communication.",
       ar: "تمارين يومية في المحادثة لبناء الثقة والطلاقة والتواصل الواقعي.",
       ur: "اعتماد، روانی اور حقیقی بات چیت کے لیے روزمرہ مکالمے کی مشق۔",
+      ps: "د اعتماد، روانۍ او واقعې خبرې لپاره ورځني مکالمې.",
     },
     icon: BookOpen,
   },
@@ -356,11 +446,13 @@ const services = [
       en: "Modern Standard Arabic",
       ar: "العربية الفصحى الحديثة",
       ur: "عصری فصحی عربی",
+      ps: "عصري معیاري عربي",
     },
     description: {
       en: "Reading, writing, speaking, and grammar skills for clear expression.",
       ar: "مهارات القراءة والكتابة والتحدث والقواعد للتعبير الواضح.",
       ur: "واضح اظہار کے لیے قرأت، تحریر، گفتگو اور قواعد کی مہارت۔",
+      ps: "د روښانه بیان لپاره لوستل، لیکنه، خبرې او قواعد.",
     },
     icon: Sparkles,
   },
@@ -369,11 +461,13 @@ const services = [
       en: "Arabic Grammar",
       ar: "القواعد العربية",
       ur: "عربی قواعد",
+      ps: "عربي قواعد",
     },
     description: {
       en: "Step-by-step guidance in sentence structure, rules, and accuracy.",
       ar: "شرح تدريجي في تركيب الجمل والقواعد والدقة اللغوية.",
       ur: "جملوں کی ساخت، قواعد اور درستگی کے لیے مرحلہ وار رہنمائی۔",
+      ps: "د جملو جوړښت، قواعدو او دقیقې لپاره مرحله وار لارښوونه.",
     },
     icon: Sparkles,
   },
@@ -382,11 +476,13 @@ const services = [
       en: "Qaida & Quran",
       ar: "القيادة والقرآن",
       ur: "قاعدہ اور قرآن",
+      ps: "قاعده او قرآن",
     },
     description: {
       en: "Qaida, Nazra, and Hifz for confident Quran reading and memorization.",
       ar: "القيادة، الناظر، والحفظ لتعلم القرآن بثقة ومعرفة.",
       ur: "اعتماد کے ساتھ قرآن کی قرأت اور حفظ کے لیے قاعدہ، ناظرہ اور حفظ۔",
+      ps: "د اعتماد سره د قرآن لوستل او حفظ لپاره قاعده، ناظره او حفظ.",
     },
     icon: BookOpen,
   },
@@ -395,11 +491,13 @@ const services = [
       en: "Arabic Poetry",
       ar: "الشعر العربي",
       ur: "عربی شاعری",
+      ps: "عربي شعر",
     },
     description: {
       en: "Creative guidance in Arabic poetry and literary expression.",
       ar: "إرشاد إبداعي في الشعر العربي والتعبير الأدبي.",
       ur: "عربی شاعری اور ادبی اظہار کے لیے تخلیقی رہنمائی۔",
+      ps: "د عربي شعر او ادبي بیان تخلیقي لارښوونه.",
     },
     icon: Feather,
   },
@@ -408,11 +506,13 @@ const services = [
       en: "Arabic Content Writing",
       ar: "كتابة المحتوى العربي",
       ur: "عربی مواد نویسی",
+      ps: "د عربي متن لیکنه",
     },
     description: {
       en: "Writing for students of all ages, from simple paragraphs to meaningful Arabic content.",
       ar: "كتابة مناسبة للطلاب من جميع الأعمار، من الفقرات البسيطة إلى المحتوى العربي المعني.",
       ur: "ہر عمر کے طلبہ کے لیے سادہ پیراگراف سے لے کر بامعنی عربی مواد کی تحریر۔",
+      ps: "د ټولو عمرونو زده کوونکو لپاره ساده پراګرافو څخه تر معنی دار عربي متن پورې.",
     },
     icon: Sparkles,
   },
@@ -424,11 +524,13 @@ const portfolioItems = [
       en: "Arabic Language Foundation",
       ar: "أساسيات اللغة العربية",
       ur: "عربی زبان کی بنیاد",
+      ps: "د عربي ژبې بنسټ",
     },
     description: {
       en: "A complete path for spoken Gulf Arabic, Modern Standard Arabic, and grammar development.",
       ar: "مسار كامل للعربية الخليجية المنطوقة، العربية الفصحى الحديثة، وتطوير القواعد.",
       ur: "بول چال کی خلیجی عربی، عصری فصحی عربی اور قواعد کی ترقی کا مکمل راستہ۔",
+      ps: "د خلیجي عربي، معیاري عربي او قواعدو لپاره بشپړ زده کړې لار.",
     },
   },
   {
@@ -436,11 +538,13 @@ const portfolioItems = [
       en: "Quran Learning Path",
       ar: "مسار تعلم القرآن",
       ur: "قرآن کے سیکھنے کا راستہ",
+      ps: "د قرآن زده کړې لار",
     },
     description: {
       en: "Focused learning for Qaida, Nazra, and Hifz with clear understanding and consistency.",
       ar: "تعليم موجه للقيادة، الناظر، والحفظ مع فهم واضح وثبات في الأداء.",
       ur: "واضح فہم اور مسلسل مشق کے ساتھ قاعدہ، ناظرہ اور حفظ کی مرکزیت۔",
+      ps: "د روښانه فهم او دوامداره تمرین سره د قاعدې، ناظرې او حفظ تمرکز.",
     },
   },
   {
@@ -448,11 +552,13 @@ const portfolioItems = [
       en: "Poetry & Writing Mentorship",
       ar: "إرشاد الشعر والكتابة",
       ur: "شاعری اور تحریری رہنمائی",
+      ps: "د شعر او لیکنې لارښوونه",
     },
     description: {
       en: "Creative guidance for Arabic poetry, writing, and expressive content creation.",
       ar: "إرشاد إبداعي للشعر العربي، الكتابة، وصياغة المحتوى التعبيري.",
       ur: "عربی شاعری، تحریر اور مؤثر مواد کی تخلیق کے لیے تخلیقی رہنمائی۔",
+      ps: "د عربي شعر، لیکنې او مؤثر متن تخلیق لپاره تخلیقي لارښوونه.",
     },
   },
 ];
@@ -463,11 +569,13 @@ const blogPreviews = [
       en: "How to Learn Spoken Gulf Arabic",
       ar: "كيف تتعلم العربية الخليجية المنطوقة",
       ur: "بول چال کی خلیجی عربی کیسے سیکھیں",
+      ps: "د خلیجي عربي ژبې خبرې څنګه زده کړو",
     },
     excerpt: {
       en: "A practical path to speaking clearly, confidently, and naturally in everyday Arabic.",
       ar: "مسار عملي للتحدث بوضوح وثقة وطبيعية في العربية اليومية.",
       ur: "روزمرہ عربی میں صاف، اعتماد کے ساتھ اور فطری انداز میں بولنے کا عملی راستہ۔",
+      ps: "د ورځنیو عربي مکالمو لپاره عملي لار چې په واضح او بااعتماد ډول خبرې وکړئ.",
     },
   },
   {
@@ -475,11 +583,13 @@ const blogPreviews = [
       en: "Building Strong Arabic Grammar",
       ar: "بناء قواعد عربية قوية",
       ur: "قوی عربی قواعد کی تعمیر",
+      ps: "پیاوړي عربي قواعد جوړول",
     },
     excerpt: {
       en: "A guide to understanding grammar patterns and developing confident sentence-building skills.",
       ar: "دليل لفهم أنماط القواعد وتطوير مهارات بناء الجمل بثقة.",
       ur: "گرامری نمونوں کو سمجھنے اور اعتماد کے ساتھ جملے بنانے کی ہدایت۔",
+      ps: "د قواعدو نمونو فهم او د بااعتماد جملو جوړولو لارښود.",
     },
   },
 ];
@@ -490,6 +600,7 @@ const socialLinks = [
       en: "Facebook",
       ar: "فيسبوك",
       ur: "فیس بک",
+      ps: "فیسبوک",
     },
     icon: Facebook,
     href: "https://www.facebook.com/share/1AvHw9W3MG/",
@@ -499,9 +610,10 @@ const socialLinks = [
       en: "LinkedIn",
       ar: "لينكدإن",
       ur: "لنکڈ ان",
+      ps: "لينکډان",
     },
     icon: Linkedin,
-    href: "https://www.linkedin.com/in/عبيدالرحمن-يوسف-زئي-2a893b296?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    href: "href=https://www.linkedin.com/in/ihsan-danish-213749321",
   },
 ];
 
@@ -510,20 +622,21 @@ const Home = () => {
   const [language, setLanguage] = useState("en");
   const isArabic = language === "ar";
   const isUrdu = language === "ur";
-  const isRtl = isArabic || isUrdu;
+  const isPashto = language === "ps";
+  const isRtl = isArabic || isUrdu || isPashto;
   const lang = language;
   const t = translations[lang];
 
   const footerLinkPath = (link) => {
-    if (["Home", "الصفحة الرئيسية", "الرئيسية", "صفحۂ اول"].includes(link)) return "/";
-    if (["Portfolio", "السیرة الذاتیة", "المحفظة", "پورٹ فولیو"].includes(link)) return "/portfolio";
-    if (["Blogs", "المدونات", "مقالات"].includes(link)) return "/blogs";
-    if (["About", "من أنا", "تعارف"].includes(link)) return "/about";
+    if (["Home", "الصفحة الرئيسية", "الرئيسية", "صفحۂ اول", "کور"].includes(link)) return "/";
+    if (["Portfolio", "السیرة الذاتیة", "المحفظة", "پورٹ فولیو", "پورټ فولیو"].includes(link)) return "/portfolio";
+    if (["Blogs", "المدونات", "مقالات", "بلاګونه"].includes(link)) return "/blogs";
+    if (["About", "من أنا", "تعارف", "زموږ په اړه"].includes(link)) return "/about";
     return "/contact";
   };
 
   return (
-    <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen bg-zinc-950 text-zinc-100 ${isUrdu ? "urdu-content" : ""}`}>
+    <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen bg-zinc-950 text-zinc-100 ${isUrdu || isPashto ? "urdu-content" : ""}`}>
       <header className="sticky top-0 z-40 border-b border-zinc-800/60 bg-zinc-950/90 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-6 py-5 md:px-10">
           <Link to="/" className="inline-flex items-center gap-3 text-xl font-semibold tracking-tight text-white">
@@ -543,6 +656,7 @@ const Home = () => {
               <option value="en">English</option>
               <option value="ar">العربية</option>
               <option value="ur">اردو</option>
+              <option value="ps">پښتو</option>
             </select>
             <div className="hidden items-center gap-3 md:flex">
               <Link
@@ -609,6 +723,7 @@ const Home = () => {
                 <option value="en">English</option>
                 <option value="ar">العربية</option>
                 <option value="ur">اردو</option>
+                <option value="ps">پښتو</option>
               </select>
             </nav>
           </div>
@@ -737,7 +852,7 @@ const Home = () => {
         <section className="border-t border-zinc-800/70 px-6 py-16 md:px-10 lg:px-12">
           <div className="mx-auto max-w-7xl">
             <h2 className="text-3xl font-semibold text-zinc-100 sm:text-4xl">
-              {isUrdu ? "تعلیمی کورسز" : isArabic ? "الدورات التعليمية" : "Explore Course Areas"}
+              {isPashto ? "د زده کړې برخې" : isUrdu ? "تعلیمی کورسز" : isArabic ? "الدورات التعليمية" : "Explore Course Areas"}
             </h2>
             <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
               {courseHubs.map((course) => (
@@ -747,18 +862,22 @@ const Home = () => {
                   className="group rounded-3xl border border-zinc-800 bg-zinc-900/80 p-6 transition hover:border-amber-300/60 hover:bg-zinc-900"
                 >
                   <h3 className="text-lg font-semibold text-zinc-100 group-hover:text-amber-300">
-                    {isUrdu
-                      ? urduCourseLabels[course.path].title
-                      : isArabic
-                        ? course.titleAr
-                        : course.title}
+                    {isPashto
+                      ? pashtoCourseLabels[course.path]?.title
+                      : isUrdu
+                        ? urduCourseLabels[course.path]?.title
+                        : isArabic
+                          ? course.titleAr
+                          : course.title}
                   </h3>
                   <p className="mt-3 text-sm leading-6 text-zinc-400">
-                    {isUrdu
-                      ? urduCourseLabels[course.path].description
-                      : isArabic
-                        ? course.descriptionAr
-                        : course.description}
+                    {isPashto
+                      ? pashtoCourseLabels[course.path]?.description
+                      : isUrdu
+                        ? urduCourseLabels[course.path]?.description
+                        : isArabic
+                          ? course.descriptionAr
+                          : course.description}
                   </p>
                 </Link>
               ))}

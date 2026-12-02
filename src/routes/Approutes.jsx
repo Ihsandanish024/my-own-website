@@ -30,6 +30,8 @@ import EnglishGrammarPage from "../pages/english-courses/grammar/page";
 import EnglishConversationPage from "../pages/english-courses/conversation/page";
 import UrduCoursesPage from "../pages/urdu-courses/page";
 import UrduPoetryPage from "../pages/urdu-courses/urdu-poetry/page";
+import PashtoCoursesPage from "../pages/pashto-courses/page";
+import PashtoPoetryPage from "../pages/pashto-courses/pashto-poetry/page";
 
 function Approutes() {
   return (
@@ -59,6 +61,8 @@ function Approutes() {
       <Route path="/spoken-english-course" element={<EnglishConversationPage />} />
       <Route path="/urdu-courses" element={<UrduCoursesPage />} />
       <Route path="/urdu-poetry-course" element={<UrduPoetryPage />} />
+      <Route path="/pashto-courses" element={<PashtoCoursesPage />} />
+      <Route path="/pashto-poetry-course" element={<PashtoPoetryPage />} />
       <Route path="/arabic-courses/gulf-arabic" element={<Navigate to="/spoken-gulf-arabic-course" replace />} />
       <Route path="/arabic-courses/fusha-arabic" element={<Navigate to="/standard-arabic-course" replace />} />
       <Route path="/arabic-courses/standard-arabic" element={<Navigate to="/standard-arabic-course" replace />} />
@@ -70,6 +74,7 @@ function Approutes() {
       <Route path="/islamic-studies/nikah-guidance" element={<Navigate to="/nikah-guidance-course" replace />} />
       <Route path="/english-courses/conversation" element={<Navigate to="/spoken-english-course" replace />} />
       <Route path="/urdu-courses/urdu-poetry" element={<Navigate to="/urdu-poetry-course" replace />} />
+      <Route path="/pashto-courses/pashto-poetry" element={<Navigate to="/pashto-poetry-course" replace />} />
       <Route path="/admin/login" element={<AdminLogin />} />
       <Route
         path="/admin"

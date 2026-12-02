@@ -247,6 +247,30 @@ export const courses = {
       { question: "What is the difference between Ghazal and Nazm in Urdu literature?", answer: "A Ghazal consists of independent rhyming couplets connected through form, theme, and refrain, while a Nazm is a more continuous poetic composition with a unified theme." },
     ],
   },
+  pashto: {
+    path: "/pashto-courses",
+    group: "Pashto Courses",
+    title: "Pashto Language and Poetry Courses",
+    description: "Learn Pashto through structured reading, vocabulary, conversation, poetry, literary appreciation, and writing practice.",
+    intro: "Choose a structured Pashto learning path for language study or literary expression. Lessons build reading, speaking, vocabulary, poetry, and writing skills.",
+    curriculum: ["Pashto reading and vocabulary foundations", "Everyday conversation and pronunciation", "Poetry and literary expression", "Writing and creative practice"],
+    outcomes: ["Read and speak Pashto with greater confidence", "Understand Pashto poetic language and imagery", "Express ideas clearly through Pashto writing"],
+    audience: "Learners interested in Pashto language, literature, poetry, and creative expression.",
+    related: ["pashtoPoetry"],
+  },
+  pashtoPoetry: {
+    path: "/pashto-poetry-course",
+    group: "Pashto Courses",
+    metaTitle: "Pashto Poetry Learning Course | Ghazal, Tappa & Nazam",
+    title: "Pashto Poetry Learning Course",
+    description: "Learn Pashto poetry through Ghazals, Tappay, Nazams, rhythm, imagery, recitation, and guided composition.",
+    intro: "Explore the beauty of Pashto poetry through classical and modern forms, with step-by-step guidance in recitation, literary meaning, rhythm, and creative writing.",
+    curriculum: ["Ghazal, Tappa, and Nazam reading", "Rhythm and poetic imagery", "Recitation and interpretation", "Guided Pashto poetry writing"],
+    outcomes: ["Understand major Pashto poetic forms", "Recognize rhythm, imagery, and literary style", "Write original Pashto verse with growing confidence"],
+    audience: "Beginners and aspiring poets interested in Pashto literature and creative writing.",
+    parentPath: "/pashto-courses",
+    related: ["pashto"],
+  },
   englishGrammar: {
     path: "/english-courses/grammar",
     group: "English Courses",
@@ -467,19 +491,24 @@ const arabicCourseContent = {
 
 const interfaceText = {
   en: {
-    home: "Home", arabic: "Arabic", quran: "Quran", islamic: "Islamic Studies", english: "English", urdu: "Urdu", contact: "Contact",
+    home: "Home", arabic: "Arabic", quran: "Quran", islamic: "Islamic Studies", english: "English", urdu: "Urdu", pashto: "Pashto", contact: "Contact",
     ask: "Ask about lessons", study: "What you will study", outcomes: "Learning outcomes", audience: "Who this course is for",
     related: "Explore related courses", footer: "All rights reserved.", contactCourse: "Contact about this course", toggle: "العربية", languageLabel: "Switch to Arabic",
   },
   ar: {
-    home: "الرئيسية", arabic: "العربية", quran: "القرآن", islamic: "الدراسات الإسلامية", english: "الإنجليزية", urdu: "الأردية", contact: "تواصل",
+    home: "الرئيسية", arabic: "العربية", quran: "القرآن", islamic: "الدراسات الإسلامية", english: "الإنجليزية", urdu: "الأردية", pashto: "البشتونية", contact: "تواصل",
     ask: "استفسر عن الدروس", study: "ماذا ستتعلم", outcomes: "مخرجات التعلم", audience: "لمن هذه الدورة؟",
     related: "اكتشف الدورات ذات الصلة", footer: "جميع الحقوق محفوظة.", contactCourse: "تواصل للاستفسار عن الدورة", toggle: "English", languageLabel: "التبديل إلى الإنجليزية",
   },
   ur: {
-    home: "صفحۂ اول", arabic: "عربی", quran: "قرآن", islamic: "اسلامی علوم", english: "انگریزی", urdu: "اردو", contact: "رابطہ",
+    home: "صفحۂ اول", arabic: "عربی", quran: "قرآن", islamic: "اسلامی علوم", english: "انگریزی", urdu: "اردو", pashto: "پشتو", contact: "رابطہ",
     ask: "اس سبق کے بارے میں پوچھیں", study: "آپ کیا سیکھیں گے", outcomes: "تعلیمی نتائج", audience: "یہ کورس کس کے لیے ہے",
     related: "متعلقہ کورسز دیکھیں", footer: "جملہ حقوق محفوظ ہیں۔", contactCourse: "کورس کے بارے میں رابطہ کریں", toggle: "English", languageLabel: "Website language",
+  },
+  ps: {
+    home: "کور پاڼه", arabic: "عربي", quran: "قرآن", islamic: "اسلامي زده کړې", english: "انګلیسي", urdu: "اردو", pashto: "پښتو", contact: "اړیکه",
+    ask: "د درسونو په اړه پوښتنه وکړئ", study: "تاسو څه به زده کړئ", outcomes: "د زده کړې پایلې", audience: "دا کورس د چا لپاره دی",
+    related: "اړوند کورسونه وګورئ", footer: "ټول حقونه خوندي دي.", contactCourse: "د کورس په اړه اړیکه ونیسئ", toggle: "English", languageLabel: "د ویب پاڼې ژبه",
   },
 };
 
@@ -487,7 +516,8 @@ const CoursePage = ({ course }) => {
   const [language, setLanguage] = useState("en");
   const isArabic = language === "ar";
   const isUrdu = language === "ur";
-  const isRtl = isArabic || isUrdu;
+  const isPashto = language === "ps";
+  const isRtl = isArabic || isUrdu || isPashto;
   const content = isArabic ? arabicCourseContent[Object.keys(courses).find((key) => courses[key] === course)] : course;
   const labels = interfaceText[language];
 
@@ -591,7 +621,7 @@ const CoursePage = ({ course }) => {
   const relatedCourses = course.related.map((key) => courses[key]);
 
   return (
-    <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen bg-zinc-950 text-zinc-100 ${isUrdu ? "urdu-content" : ""}`}>
+    <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen bg-zinc-950 text-zinc-100 ${isUrdu || isPashto ? "urdu-content" : ""}`}>
       <header className="border-b border-zinc-800/70 px-6 py-5 md:px-10">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4">
           <nav aria-label="Main navigation" className="flex flex-wrap items-center gap-x-7 gap-y-3 text-sm text-zinc-300">
@@ -601,6 +631,7 @@ const CoursePage = ({ course }) => {
             <Link to="/islamic-studies" className="hover:text-amber-300">{labels.islamic}</Link>
             <Link to="/english-courses" className="hover:text-amber-300">{labels.english}</Link>
             <Link to="/urdu-courses" className="hover:text-amber-300">{labels.urdu}</Link>
+            <Link to="/pashto-courses" className="hover:text-amber-300">{labels.pashto}</Link>
             <Link to="/contact" className="hover:text-amber-300">{labels.contact}</Link>
           </nav>
           <select
@@ -612,6 +643,7 @@ const CoursePage = ({ course }) => {
             <option value="en">English</option>
             <option value="ar">العربية</option>
             <option value="ur">اردو</option>
+            <option value="ps">پښتو</option>
           </select>
         </div>
       </header>
