@@ -603,7 +603,7 @@ const socialLinks = [
       ps: "فیسبوک",
     },
     icon: Facebook,
-    href: "https://www.facebook.com/share/1AvHw9W3MG/",
+    href: "https://web.facebook.com/ihsan.ullah.fareed",
   },
   {
     label: {
@@ -613,7 +613,7 @@ const socialLinks = [
       ps: "لينکډان",
     },
     icon: Linkedin,
-    href: "href=https://www.linkedin.com/in/ihsan-danish-213749321",
+    href: "https://www.linkedin.com/in/ihsan-danish-213749321",
   },
 ];
 
@@ -974,6 +974,8 @@ const Home = () => {
                           <a
                             key={social.label.en}
                             href={social.href}
+                            target="_blank"
+                            rel="noreferrer"
                             className="inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-900/80 px-4 py-3 text-sm text-zinc-200 transition hover:border-amber-300 hover:text-amber-300"
                           >
                             <Icon className="h-4 w-4" />
