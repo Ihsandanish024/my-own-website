@@ -1,5 +1,5 @@
-﻿import { useState } from "react";
 import { Link } from "react-router-dom";
+import { useLanguage } from "../context/LanguageContext";
 import {
   BookOpen,
   Feather,
@@ -260,25 +260,100 @@ const translations = {
       contact: "رابطہ",
     },
   },
+  ps: {
+    pageTitle: "پورټ فولیو",
+    pageShortcut: "تعلیمي پورټ فولیو · د زده کړې نوې تجربه",
+    heroTitle: "د عربي ژبې د تدریس او تعلیمي خدمتونو پېژندنه",
+    heroText:
+      "دا پورټ فولیو د هر عمر زده کوونکو لپاره د عربي ژبې تدریس، د قرآن زده کړه، قواعد، شاعري او د عربي منځپانګې لیکلو خدمتونه وړاندې کوي.",
+    bookButton: "زده کړه پیل کړئ",
+    blogButton: "بلاګونه ولولئ",
+    highlightLabel: "ځانګړنه",
+    highlightTitle: "روښانه او اغېزمنه زده کړه",
+    highlightText:
+      "د زده کړې ټول مطالب په منظم ډول، له عملي تمرینونو او د زده کوونکو د کچې سره سمې لارښوونې سره وړاندې کېږي.",
+    featuresLabel: "د زده کړې ځانګړنې",
+    features: [
+      "د ټولو کچو زده کوونکو لپاره د عربي ژبې روښانه لارې.",
+      "د مکالمې، قواعدو او قرآن منظم درسونه.",
+      "د شعر، لیکنې او منځپانګې د جوړولو لارښوونه.",
+    ],
+    servicesLabel: "خدمتونه",
+    servicesHeading: "زه څه وړاندې کوم",
+    servicesText:
+      "دا خدمتونه د هر عمر زده کوونکو لپاره د عربي ژبې، قرآن، قواعدو، شعر او لیکنې زده کړه رانغاړي.",
+    services: [
+      {
+        title: "د خلیجي عربي مکالمه",
+        description:
+          "د ورځنیو خبرو، ډاډمنې مکالمې او عملي اړیکو لپاره درسونه.",
+      },
+      {
+        title: "عصري معیاري عربي",
+        description: "په عصري عربي کې د لوستلو، خبرو او پوهېدو منظم زده کړه.",
+      },
+      {
+        title: "عربي قواعد",
+        description: "د جملو جوړولو او سمې ژبې لپاره روښانه تشریح او تمرین.",
+      },
+      {
+        title: "قاعده او قرآن",
+        description: "د قرآن د سم لوستلو، ناظرې او حفظ لپاره منظم پروګرامونه.",
+      },
+    ],
+    portfolioLabel: "پورټ فولیو",
+    portfolioHeading: "غوره خدمتونه",
+    portfolioItems: [
+      {
+        title: "د عربي ژبې بنسټ",
+        description: "د خلیجي عربي، معیاري عربي او قواعدو منظمې زده کړې.",
+      },
+      {
+        title: "د قرآن د زده کړې لاره",
+        description: "د قاعدې، ناظرې او حفظ لپاره منظم ملاتړ او لارښوونه.",
+      },
+      {
+        title: "د شعر او لیکنې لارښوونه",
+        description: "د عربي شعر، منځپانګې لیکلو او اغېزمن بیان لپاره لارښوونه.",
+      },
+    ],
+    caseStudyDetails: "د بېلګې جزیات وګورئ",
+    ctaLabel: "راځئ په ګډه کار وکړو",
+    ctaHeading: "خپل تعلیمي سفر په ډاډه زړه پیل کړئ",
+    ctaText:
+      "د عربي ژبې، قرآن، قواعدو، شعر او لیکنې په برخه کې لارښوونه ترلاسه کړئ.",
+    contactButton: "اړیکه ونیسئ",
+    blogArticleButton: "د بلاګ مقالې وګورئ",
+    footerText: "© 2026 نور القلم. ټول حقونه خوندي دي.",
+    languageToggle: "English",
+    languageLabel: "د وېبپاڼې ژبه",
+    nav: {
+      home: "کور",
+      blogs: "بلاګونه",
+      about: "زما په اړه",
+      contact: "اړیکه",
+    },
+  },
 };
 
 const Portfolio = () => {
-  const [language, setLanguage] = useState("en");
+  const { language, setLanguage } = useLanguage();
   const isArabic = language === "ar";
   const isUrdu = language === "ur";
-  const isRtl = isArabic || isUrdu;
+  const isPashto = language === "ps";
+  const isRtl = isArabic || isUrdu || isPashto;
   const t = translations[language];
   const sectionAlign = isRtl ? "text-right" : "text-left";
   const layoutDirection = isRtl ? "lg:flex-row-reverse" : "lg:flex-row";
   const tileTextAlign = isRtl ? "text-right" : "text-left";
 
   return (
-    <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen bg-zinc-950 text-zinc-100 ${isUrdu ? "urdu-content" : ""}`}>
+    <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen bg-zinc-950 text-zinc-100 ${isUrdu || isPashto ? "urdu-content" : ""}`}>
       <header className="sticky top-0 z-40 border-b border-zinc-800/60 bg-zinc-950/90 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 md:px-10">
           <Link to="/" className="inline-flex items-center gap-3 text-xl font-semibold tracking-tight text-white">
             <span className="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-amber-400/10 text-amber-300 shadow-sm shadow-amber-400/10">
-              Home
+              {isPashto ? "کور" : "Home"}
             </span>
             {/* {t.pageTitle} */}
           </Link>
@@ -300,6 +375,7 @@ const Portfolio = () => {
               <option value="en">English</option>
               <option value="ar">العربية</option>
               <option value="ur">اردو</option>
+              <option value="ps">پښتو</option>
             </select>
           </div>
         </div>
@@ -313,7 +389,7 @@ const Portfolio = () => {
               <img
                 src="/WhatsApp%20Image%202026-02-01%20at%209.09.28%20AM.jpeg"
                 alt="Ihsan Ullah Fareed"
-                className={`mb-6 h-28 w-28 rounded-full border border-amber-400/20 object-cover shadow-xl shadow-black/20 sm:h-32 sm:w-32 ${isArabic ? "ml-auto" : ""}`}
+                className={`mb-6 h-28 w-28 rounded-full border border-amber-400/20 object-cover shadow-xl shadow-black/20 sm:h-32 sm:w-32 ${isRtl ? "ml-auto" : ""}`}
               />
               <span className="inline-flex items-center gap-2 rounded-full border border-amber-400/20 bg-amber-400/10 px-4 py-2 text-sm text-amber-200 shadow-sm shadow-amber-400/10">
                 {t.pageShortcut}
@@ -327,13 +403,13 @@ const Portfolio = () => {
                 {t.heroText}
               </p>
 
-              <div className={`mt-10 flex flex-col gap-4 sm:flex-row sm:flex-wrap ${isArabic ? "justify-end" : "justify-start"}`}>
+              <div className={`mt-10 flex flex-col gap-4 sm:flex-row sm:flex-wrap ${isRtl ? "justify-end" : "justify-start"}`}>
                 <Link
                   to="/contact"
                   className="inline-flex items-center justify-center rounded-full bg-amber-400 px-6 py-3 text-sm font-semibold text-zinc-950 transition hover:bg-amber-300"
                 >
                   {t.bookButton}
-                  <ChevronRight className={`${isArabic ? "mr-2" : "ml-2"} h-4 w-4`} />
+                  <ChevronRight className={`${isRtl ? "mr-2" : "ml-2"} h-4 w-4`} />
                 </Link>
                 <Link
                   to="/blogs"
@@ -414,7 +490,7 @@ const Portfolio = () => {
                     <p className="mt-4 text-zinc-400">{work.description}</p>
                     <div className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-amber-300">
                       <ChevronRight className="h-4 w-4" />
-                      {isArabic ? "تفاصيل الحالة" : "Case study details"}
+                      {language === "ps" ? t.caseStudyDetails : isArabic ? "تفاصيل الحالة" : "Case study details"}
                     </div>
                   </div>
                 );

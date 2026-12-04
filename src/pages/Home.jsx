@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { useLanguage } from "../context/LanguageContext";
 import {
   Menu,
   X,
@@ -619,7 +620,7 @@ const socialLinks = [
 
 const Home = () => {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [language, setLanguage] = useState("en");
+  const { language, setLanguage } = useLanguage();
   const isArabic = language === "ar";
   const isUrdu = language === "ur";
   const isPashto = language === "ps";

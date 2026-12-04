@@ -1,6 +1,6 @@
-import { useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
+import { useLanguage } from "../context/LanguageContext";
 
 const translations = {
   en: {
@@ -88,6 +88,36 @@ const translations = {
     contactText: "اپنا نام، مقام اور ترسیل کا پسندیدہ طریقہ لکھ کر ای میل یا واٹس ایپ کریں۔",
     backLabel: "صفحۂ اول",
   },
+  ps: {
+    languageToggle: "English",
+    languageLabel: "د وېبپاڼې ژبه",
+    headerTitle: "د عربي، انګلیسي او پښتو متلونو درې‌ژبی لارښود",
+    introTitle: "د کتاب پېژندنه",
+    introText:
+      "دا ځانګړې ټولګه په عربي، انګلیسي او پښتو ژبو کې متلونه وړاندې کوي. لوستونکي په درې واړو ژبو کې ورته متلونه موندلی شي؛ له همدې امله دا د زده کوونکو، ښوونکو، ژباړونکو، څېړونکو او د ژبو مینه‌والو لپاره ګټور کتاب دی.",
+    sideTitle: "د کلتورونو ترمنځ د ژبې مطالعه",
+    sideText:
+      "د کلاسیکې او معاصرې شاعرۍ او تاریخي ادبي اثارو بېلګې د متلونو معنا روښانوي.",
+    whyTitle: "دا کتاب ولې مهم دی",
+    whyText:
+      "دا کتاب په درې ژبو کې د متلونو ګډې او بېلابېلې ځانګړنې څرګندوي او د شعر او ادب په مرسته یې معنا او کارونه روښانوي.",
+    audienceTitle: "د لوستونکو لپاره",
+    audienceText: "زده کوونکي، ښوونکي، ژباړونکي، څېړونکي او د ژبو مینه‌وال.",
+    evidenceTitle: "د بېلګو پر بنسټ",
+    evidenceText:
+      "د ډېرو متلونو لپاره له کلاسیکې او معاصرې شاعرۍ او ادبي اثارو څخه بېلګې وړاندې شوې دي.",
+    organizedTitle: "د کتاب جوړښت",
+    entriesTitle: "درې‌ژبيز مطالب",
+    entriesText:
+      "هره برخه د اسانه پرتله کولو لپاره په عربي، انګلیسي او پښتو ژبو کې ورته متلونه لري.",
+    notesTitle: "د سیاق یادښتونه",
+    notesText: "یادښتونه د هر متل معنا، لهجه او د کارولو مناسب وخت بیانوي.",
+    bookImagesLabel: "د کتاب انځورونه",
+    contactTitle: "د فرمایش لپاره اړیکه",
+    contactText:
+      "د خپل نوم، ځای او د لېږد د خوښې طریقې په لیکلو سره ایمیل یا واټس‌اپ وکړئ.",
+    backLabel: "کور ته ستنېدل",
+  },
 };
 
 const bookImages = [
@@ -136,14 +166,15 @@ const bookImages = [
 ];
 
 const Book = () => {
-  const [language, setLanguage] = useState("en");
+  const { language, setLanguage } = useLanguage();
   const isArabic = language === "ar";
   const isUrdu = language === "ur";
-  const isRtl = isArabic || isUrdu;
+  const isPashto = language === "ps";
+  const isRtl = isArabic || isUrdu || isPashto;
   const t = translations[language];
 
   return (
-    <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen bg-zinc-950 text-zinc-100 ${isUrdu ? "urdu-content" : ""}`}>
+    <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen bg-zinc-950 text-zinc-100 ${isUrdu || isPashto ? "urdu-content" : ""}`}>
       <div className="mx-auto max-w-6xl px-6 py-16 md:px-10 lg:px-12">
         <div className="mb-10 flex items-center justify-between gap-4 rounded-4xl border border-zinc-800 bg-zinc-900/80 p-6 shadow-2xl shadow-black/20">
           <div>
@@ -160,6 +191,7 @@ const Book = () => {
             <option value="en">English</option>
             <option value="ar">العربية</option>
             <option value="ur">اردو</option>
+            <option value="ps">پښتو</option>
           </select>
         </div>
 

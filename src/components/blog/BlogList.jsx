@@ -3,7 +3,7 @@ import BlogCard from "./BlogCard";
 import { getPublishedBlogs } from "../../services/blogApi";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
-const BlogList = () => {
+const BlogList = ({ language = "en" }) => {
   const [blogs, setBlogs] = useState([]);
   const [page, setPage] = useState(1);
   const [totalPages, setTotalPages] = useState(1);
@@ -45,7 +45,7 @@ const BlogList = () => {
     <div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
         {blogs.map((blog) => (
-          <BlogCard key={blog._id} blog={blog} />
+          <BlogCard key={blog._id} blog={blog} language={language} />
         ))}
       </div>
 
@@ -55,6 +55,7 @@ const BlogList = () => {
           <button
             onClick={() => setPage((p) => Math.max(1, p - 1))}
             disabled={page === 1}
+            aria-label={language === "ps" ? "مخکینۍ پاڼه" : "Previous page"}
             className="inline-flex h-10 w-10 items-center justify-center rounded-2xl border border-zinc-800 bg-zinc-900 text-zinc-300 transition hover:border-amber-300 hover:text-amber-300 disabled:opacity-50 disabled:cursor-not-allowed"
           >
             <ChevronLeft className="h-4 w-4" />
@@ -77,6 +78,7 @@ const BlogList = () => {
           <button
             onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
             disabled={page === totalPages}
+            aria-label={language === "ps" ? "بله پاڼه" : "Next page"}
             className="inline-flex h-10 w-10 items-center justify-center rounded-2xl border border-zinc-800 bg-zinc-900 text-zinc-300 transition hover:border-amber-300 hover:text-amber-300 disabled:opacity-50 disabled:cursor-not-allowed"
           >
             <ChevronRight className="h-4 w-4" />

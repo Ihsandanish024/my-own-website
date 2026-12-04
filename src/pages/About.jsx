@@ -1,6 +1,6 @@
-import { useState } from "react";
 import { Link } from "react-router-dom";
 import { ChevronRight } from "lucide-react";
+import { useLanguage } from "../context/LanguageContext";
 import VideosActivitiesSection from "../components/VideosActivitiesSection";
 
 const translations = {
@@ -302,20 +302,130 @@ Knowledge becomes meaningful when it is understood, practiced, and shared. My go
     languageToggle: "English",
     languageLabel: "Website language",
   },
+  ps: {
+    nav: {
+      home: "کور",
+      portfolio: "پورټ فولیو",
+      blogs: "بلاګونه",
+      contact: "اړیکه",
+    },
+    HomepageLink: "کور",
+    headerTitle: "زما په اړه",
+    headerSubtitle:
+      "د عربي ژبې د تدریس، قرآن زده کړې، قواعدو او ادبي بیان په برخه کې زما د علمي سفر، مهارتونو او مسلکي تجربې لنډه کتنه.",
+    back: "← بېرته کور ته",
+    introLabel: "پېژندنه",
+    introHeading: "زه څوک یم",
+    introText: `زما په اړه
+
+ښوونکی او اسلامي عالم
+
+زه **احسان الله فرید** یم، یو ژمن ښوونکی او اسلامي عالم چې د عربي ژبې او اسلامي زده کړو په تدریس کې له **پنځو کلونو ډېرې تجربې** لرم. زما موخه دا ده چې عربي او اسلامي پوهه د ټولو کچو زده کوونکو ته اسانه، عملي او الهام‌بښونکې کړم.
+
+زده کړې
+
+- د عربي ژبې او اسلامي زده کړو ماسټري
+- په عربي خبرو او لیکلو بشپړ برلاسی
+- په کراچۍ کې له جامعة الرشید سره علمي اړیکه
+
+د تدریس تجربه
+
+- د عربي ژبې له څلورو کلونو ډېره تدریسي تجربه
+- د اسلامي زده کړو له شپږو کلونو ډېره تدریسي تجربه
+- په اتقان اکاډمۍ کې استاد او علمي لارښود
+- د بېلابېلو تعلیمي شالیدونو لرونکو زده کوونکو د تدریس تجربه
+
+د عربي ژبې او قرآن زده کړه
+
+زه زده کوونکو سره د خلیجي عربي مکالمې، عصري معیاري عربي، عربي قواعدو، د قرآن لوستلو، ناظرې او حفظ په زده کړه کې په منظم او هڅوونکي چاپېریال کې مرسته کوم.
+
+مهمې برخې
+
+- د خلیجي عربي مکالمه
+- عصري معیاري عربي
+- عربي قواعد
+- قاعده او د قرآن ناظره
+- د قرآن حفظ
+- عربي شاعري
+- په عربي ژبه د منځپانګې لیکل
+
+ادبي او علمي فعالیتونه
+
+- په ملي علمي سیمینارونو کې د شعر وړاندې کول
+- په ادبي غونډو او پوهنتوني کنفرانسونو کې ګډون
+- په تعلیمي او کلتوري نوښتونو کې ونډه
+
+غوره پروګرامونه
+
+- د پنجاب پوهنتون ادبي پروګرام (۲۰۲۴)
+
+د تعلیمي منځپانګې لړۍ
+
+زه په منظم ډول تعلیمي منځپانګه چمتو کوم، لکه:
+
+- د ورځې حدیث
+- د ورځې حکمت
+- د ورځې وینا
+- د ورځې متل
+- د ورځې تاریخي پېښه
+
+د تخصص برخې
+
+- د عربي ژبې تدریس
+- اسلامي زده کړې
+- د قرآن تدریس او حفظ
+- عربي قواعد
+- عربي شاعري
+- په عربي ژبه د منځپانګې لیکل
+- علمي لیکنه
+
+د تدریس فلسفه
+
+پوهه هغه وخت ارزښتمنه کېږي چې درک، عملي او له نورو سره شریکه شي. زما موخه د کره علم او اغېزمنو تدریسي لارو یوځای کول دي، څو زده کوونکي علمي پرمختګ او شخصي وده ترلاسه کړي.`,
+    educationLabel: "زده کړې",
+    educationHeading: "علمي شالید",
+    education1Title: "اسلامي زده کړې",
+    education1Subtitle: "جامعة الرشید، کراچۍ",
+    education2Title: "عربي ژبه او ادبیات",
+    education2Subtitle: "جامعة الرشید، کراچۍ",
+    skillsLabel: "مهارتونه",
+    skillsHeading: "اصلي وړتیاوې",
+    skill1: "عربي شاعر",
+    skill2: "د عربي ژبې ښوونکی",
+    skill3: "د قرآن او قواعدو لارښود",
+    activitiesLabel: "فعالیتونه",
+    activitiesHeading: "مسلکي بوختیاوې",
+    activity1: "په علمي کنفرانسونو کې ګډون",
+    activity2: "څېړنیزې پروژې",
+    activity3: "ټولنیز او تعلیمي پروګرامونه",
+    videosLabel: "درسونه او فعالیتونه",
+    videosHeading: "درسونه، ویناوې او فعالیتونه",
+    videosIntro:
+      "د ویناوو، درسونو او ټولنیزو پروګرامونو غوره ټولګه چې د دیني زده کړو، ژبې ښوونې او وینا کولو بېلګې وړاندې کوي.",
+    ctaLabel: "زده کړې ته چمتو یاست؟",
+    ctaHeading: "د عربي ژبې زده کړه پیل کړئ",
+    ctaText:
+      "د عربي ژبې د شخصي درسونو، قرآن، قواعدو، شعر او لیکنې د لارښوونې لپاره راسره اړیکه ونیسئ.",
+    ctaButton: "اړیکه ونیسئ",
+    footerCopyright: "© 2026 احسان الله فرید. ټول حقونه خوندي دي.",
+    languageToggle: "English",
+    languageLabel: "د وېبپاڼې ژبه",
+  },
 };
 
 const About = () => {
-  const [language, setLanguage] = useState("en");
+  const { language, setLanguage } = useLanguage();
   const isArabic = language === "ar";
   const isUrdu = language === "ur";
-  const isRtl = isArabic || isUrdu;
+  const isPashto = language === "ps";
+  const isRtl = isArabic || isUrdu || isPashto;
   const t = translations[language];
   const sectionAlign = isRtl ? "text-right" : "text-left";
   const layoutDirection = isRtl ? "sm:flex-row-reverse" : "sm:flex-row";
   const tileTextAlign = isRtl ? "text-right" : "text-left";
 
   return (
-    <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen overflow-x-hidden bg-zinc-950 text-zinc-100 ${isUrdu ? "urdu-content" : ""}`}>
+    <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen overflow-x-hidden bg-zinc-950 text-zinc-100 ${isUrdu || isPashto ? "urdu-content" : ""}`}>
       <header className="sticky top-0 z-40 border-b border-zinc-800/60 bg-zinc-950/95 backdrop-blur-none md:bg-zinc-950/90 md:backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 md:px-10">
           <Link to="/" className="inline-flex items-center gap-3 text-xl font-semibold tracking-tight text-white">
@@ -341,6 +451,7 @@ const About = () => {
               <option value="en">English</option>
               <option value="ar">العربية</option>
               <option value="ur">اردو</option>
+              <option value="ps">پښتو</option>
             </select>
           </div>
         </div>
@@ -443,7 +554,7 @@ const About = () => {
           </div>
         </section>
 
-        <VideosActivitiesSection isArabic={isArabic} t={t} />
+        <VideosActivitiesSection isArabic={isRtl} t={t} />
 
         <section className="border-t border-zinc-800/70 px-6 py-16 md:px-10 lg:px-12">
           <div className="mx-auto max-w-7xl rounded-4xl border border-zinc-800 bg-linear-to-br from-zinc-900/80 via-zinc-900/50 to-zinc-900/80 p-12 shadow-2xl shadow-black/20">
@@ -455,10 +566,10 @@ const About = () => {
               </p>
               <Link
                 to="/contact"
-                className={`mt-8 inline-flex items-center rounded-full bg-amber-400 px-6 py-3 text-sm font-semibold text-zinc-950 transition hover:bg-amber-300 ${isArabic ? "flex-row-reverse" : ""}`}
+                className={`mt-8 inline-flex items-center rounded-full bg-amber-400 px-6 py-3 text-sm font-semibold text-zinc-950 transition hover:bg-amber-300 ${isRtl ? "flex-row-reverse" : ""}`}
               >
                 {t.ctaButton}
-                <ChevronRight className={`${isArabic ? "mr-2" : "ml-2"} h-4 w-4`} />
+                <ChevronRight className={`${isRtl ? "mr-2" : "ml-2"} h-4 w-4`} />
               </Link>
             </div>
           </div>

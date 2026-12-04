@@ -1,6 +1,7 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { ChevronRight } from "lucide-react";
+import { useLanguage } from "../context/LanguageContext";
 
 export const courses = {
   arabic: {
@@ -513,7 +514,7 @@ const interfaceText = {
 };
 
 const CoursePage = ({ course }) => {
-  const [language, setLanguage] = useState("en");
+  const { language, setLanguage } = useLanguage();
   const isArabic = language === "ar";
   const isUrdu = language === "ur";
   const isPashto = language === "ps";
