@@ -18,6 +18,8 @@ const courseRoutes = [
   '/spoken-english-course',
   '/urdu-courses',
   '/urdu-poetry-course',
+  '/pashto-courses',
+  '/pashto-poetry-course',
 ]
 
 // https://vite.dev/config/

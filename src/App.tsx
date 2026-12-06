@@ -1,4 +1,3 @@
-import { useNavigate } from "react-router-dom";
 import Approutes from "./routes/Approutes"
 import { LanguageProvider, useLanguage } from "./context/LanguageContext";
 
@@ -11,7 +10,6 @@ const languages = [
 
 function AppContent() {
   const { isLanguageSelected, chooseLanguage } = useLanguage();
-  const navigate = useNavigate();
 
   if (!isLanguageSelected) {
     return (
@@ -35,7 +33,7 @@ function AppContent() {
             Choose your language
           </h1>
           <p className="mt-3 text-zinc-400">
-            Select a language to continue to the homepage.
+            Select a language to continue to this page.
           </p>
 
           <div className="mt-8 grid gap-3 sm:grid-cols-2">
@@ -47,7 +45,6 @@ function AppContent() {
                 lang={code}
                 onClick={() => {
                   chooseLanguage(code);
-                  navigate("/", { replace: true });
                 }}
                 type="button"
               >
