@@ -1,7 +1,7 @@
-import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { ChevronRight } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
+import Seo, { absoluteUrl } from "../components/Seo";
 
 export const courses = {
   arabic: {
@@ -15,7 +15,7 @@ export const courses = {
     curriculum: ["Spoken and written Arabic foundations", "Vocabulary, pronunciation, and sentence building", "Guided reading, writing, and conversation practice"],
     outcomes: ["Communicate with greater confidence", "Read and understand Arabic at your level", "Continue into a focused Arabic course"],
     audience: "Beginners and continuing learners of all ages who want a clear, supportive path to learning Arabic.",
-    related: ["gulfArabic", "fushaArabic", "standardArabic", "arabicGrammar", "arabicPoetry"],
+    related: ["gulfArabic", "standardArabic", "arabicGrammar", "arabicPoetry"],
   },
   gulfArabic: {
     path: "/spoken-gulf-arabic-course",
@@ -159,7 +159,7 @@ export const courses = {
     curriculum: ["Recognizing Arabic letters and their forms", "Correct letter sounds and articulation", "Joining letters and reading words", "Short vowels and foundational reading rules"],
     outcomes: ["Recognize and pronounce Arabic letters", "Read connected Arabic words", "Prepare to begin Quran Nazra"],
     audience: "Beginners of any age who are learning Arabic reading or starting Quran study from the beginning.",
-    parentPath: "/quran-studies",
+    parentPath: "/quran-reading-memorization-course",
     related: ["quran", "nazra", "hifz"],
   },
   nazra: {
@@ -171,7 +171,7 @@ export const courses = {
     curriculum: ["Reading selected Quran passages", "Fluency and consistent reading practice", "Core Tajweed rules and their application", "Correction of common pronunciation errors"],
     outcomes: ["Read Quran passages more fluently", "Apply essential Tajweed rules during recitation", "Build confidence through consistent practice"],
     audience: "Learners who know the Arabic reading basics and want to improve Quran recitation and Tajweed.",
-    parentPath: "/quran-studies",
+    parentPath: "/quran-reading-memorization-course",
     related: ["quran", "qaida", "hifz"],
   },
   hifz: {
@@ -183,7 +183,7 @@ export const courses = {
     curriculum: ["Setting an achievable memorization schedule", "New lesson preparation and recitation", "Daily and cumulative revision", "Progress review and retention strategies"],
     outcomes: ["Follow a consistent Hifz routine", "Strengthen retention through planned revision", "Recite memorized passages with growing confidence"],
     audience: "Students who can read Quran and are ready to begin or continue a guided memorization plan.",
-    parentPath: "/quran-studies",
+    parentPath: "/quran-reading-memorization-course",
     related: ["quran", "qaida", "nazra"],
   },
   hadith: {
@@ -522,113 +522,49 @@ const CoursePage = ({ course }) => {
   const content = isArabic ? arabicCourseContent[Object.keys(courses).find((key) => courses[key] === course)] : course;
   const labels = interfaceText[language];
 
-  useEffect(() => {
-    const previousTitle = document.title;
-    const descriptionTag = document.querySelector('meta[name="description"]');
-    const previousDescription = descriptionTag?.content;
-    const metaDescription = descriptionTag ?? document.createElement("meta");
-    if (!descriptionTag) {
-      metaDescription.name = "description";
-      document.head.append(metaDescription);
-    }
-    metaDescription.content = content.description;
-
-    const canonicalTag = document.querySelector('link[rel="canonical"]');
-    const previousCanonical = canonicalTag?.href;
-    const canonical = canonicalTag ?? document.createElement("link");
-    if (!canonicalTag) {
-      canonical.rel = "canonical";
-      document.head.append(canonical);
-    }
-    const pageUrl = `${window.location.origin}${course.path}`;
-    canonical.href = pageUrl;
-    const pageTitle = content.metaTitle ?? `${content.title} | Ihsan Ullah Fareed`;
-    document.title = pageTitle;
-
-    const setMeta = (attribute, key, value) => {
-      let tag = document.head.querySelector(`meta[${attribute}="${key}"]`);
-      const previousValue = tag?.getAttribute("content");
-      if (!tag) {
-        tag = document.createElement("meta");
-        tag.setAttribute(attribute, key);
-        document.head.append(tag);
-      }
-      tag.setAttribute("content", value);
-      return { tag, previousValue };
-    };
-
-    const ogTitle = setMeta("property", "og:title", pageTitle);
-    const ogDescription = setMeta("property", "og:description", content.description);
-    const ogUrl = setMeta("property", "og:url", pageUrl);
-    const ogType = setMeta("property", "og:type", "website");
-    const twitterCard = setMeta("name", "twitter:card", "summary");
-    const twitterTitle = setMeta("name", "twitter:title", pageTitle);
-    const twitterDescription = setMeta("name", "twitter:description", content.description);
-
-    const structuredData = document.createElement("script");
-    structuredData.type = "application/ld+json";
-    structuredData.text = JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "Course",
-      name: content.title,
-      description: content.description,
-      url: pageUrl,
-      provider: {
-        "@type": "Organization",
-        name: "Ihsan Ullah Fareed",
-        url: window.location.origin,
-      },
-    });
-    document.head.append(structuredData);
-
-    const faqData = content.faqs?.length
-      ? (() => {
-          const faqStructuredData = document.createElement("script");
-          faqStructuredData.type = "application/ld+json";
-          faqStructuredData.dataset.courseFaq = "true";
-          faqStructuredData.text = JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: content.faqs.map((faq) => ({
-              "@type": "Question",
-              name: faq.question,
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: faq.answer,
-              },
-            })),
-          });
-          document.head.append(faqStructuredData);
-          return faqStructuredData;
-        })()
-      : null;
-
-    return () => {
-      document.title = previousTitle;
-      if (previousDescription === undefined) metaDescription.remove();
-      else metaDescription.content = previousDescription;
-      if (previousCanonical === undefined) canonical.remove();
-      else canonical.href = previousCanonical;
-      structuredData.remove();
-      faqData?.remove();
-
-      [ogTitle, ogDescription, ogUrl, ogType, twitterCard, twitterTitle, twitterDescription].forEach(({ tag, previousValue }) => {
-        if (previousValue === undefined) tag.remove();
-        else tag.setAttribute("content", previousValue);
-      });
-    };
-  }, [content, course]);
-
   const relatedCourses = course.related.map((key) => courses[key]);
+  const pageTitle = content.metaTitle ?? `${content.title} | Ihsan Ullah Fareed`;
+  const courseStructuredData = {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    name: content.title,
+    description: content.intro,
+    url: absoluteUrl(course.path),
+    provider: {
+      "@type": "Person",
+      name: "Ihsan Ullah Fareed",
+      url: absoluteUrl("/about"),
+    },
+  };
+  const faqStructuredData = content.faqs?.length
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: content.faqs.map((faq) => ({
+          "@type": "Question",
+          name: faq.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: faq.answer,
+          },
+        })),
+      }
+    : null;
 
   return (
     <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen bg-zinc-950 text-zinc-100 ${isUrdu || isPashto ? "urdu-content" : ""}`}>
+      <Seo
+        title={pageTitle}
+        description={content.intro}
+        path={course.path}
+        structuredData={[courseStructuredData, faqStructuredData]}
+      />
       <header className="border-b border-zinc-800/70 px-6 py-5 md:px-10">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4">
           <nav aria-label="Main navigation" className="flex flex-wrap items-center gap-x-7 gap-y-3 text-sm text-zinc-300">
             <Link to="/" className="font-semibold text-white hover:text-amber-300">{labels.home}</Link>
             <Link to="/arabic-courses" className="hover:text-amber-300">{labels.arabic}</Link>
-            <Link to="/quran-studies" className="hover:text-amber-300">{labels.quran}</Link>
+            <Link to="/quran-reading-memorization-course" className="hover:text-amber-300">{labels.quran}</Link>
             <Link to="/islamic-studies" className="hover:text-amber-300">{labels.islamic}</Link>
             <Link to="/english-courses" className="hover:text-amber-300">{labels.english}</Link>
             <Link to="/urdu-courses" className="hover:text-amber-300">{labels.urdu}</Link>

@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { loginAdmin } from "../../services/adminApi";
 import { Lock, Mail, Eye, EyeOff } from "lucide-react";
+import Seo from "../../components/Seo";
 
 const AdminLogin = () => {
   const [email, setEmail] = useState("");
@@ -40,6 +41,11 @@ const AdminLogin = () => {
 
   return (
     <div className="min-h-screen bg-zinc-950 text-zinc-100">
+      <Seo
+        title="Admin Login | Ihsan Ullah Fareed"
+        description="Sign in to the administration area."
+        robots="noindex,nofollow"
+      />
       {/* Header */}
       <header className="sticky top-0 z-40 border-b border-zinc-800/60 bg-zinc-950/90 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 md:px-10">

@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { ChevronRight } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
 import VideosActivitiesSection from "../components/VideosActivitiesSection";
+import Seo from "../components/Seo";
 
 const translations = {
   en: {
@@ -426,6 +427,11 @@ const About = () => {
 
   return (
     <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen overflow-x-hidden bg-zinc-950 text-zinc-100 ${isUrdu || isPashto ? "urdu-content" : ""}`}>
+      <Seo
+        title="About Ihsan Ullah Fareed | Arabic and Quran Teacher"
+        description="Learn about Ihsan Ullah Fareed's teaching experience, education, and work in Arabic language, Quran learning, grammar, and literary expression."
+        path="/about"
+      />
       <header className="sticky top-0 z-40 border-b border-zinc-800/60 bg-zinc-950/95 backdrop-blur-none md:bg-zinc-950/90 md:backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 md:px-10">
           <Link to="/" className="inline-flex items-center gap-3 text-xl font-semibold tracking-tight text-white">
@@ -471,7 +477,11 @@ const About = () => {
             <div className={`mt-8 flex flex-col items-start gap-6 ${layoutDirection} sm:items-center`}>
               <img
                 src="/WhatsApp%20Image%202026-02-01%20at%209.09.28%20AM.jpeg"
-                alt={t.headerTitle}
+                alt="Ihsan Ullah Fareed"
+                width="128"
+                height="128"
+                loading="lazy"
+                decoding="async"
                 className="h-28 w-28 rounded-full border border-amber-400/20 object-cover shadow-xl shadow-black/20 sm:h-32 sm:w-32"
               />
               <h1 className={`text-5xl md:text-6xl font-semibold tracking-tight text-zinc-100 ${sectionAlign}`}>

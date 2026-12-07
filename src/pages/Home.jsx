@@ -12,6 +12,7 @@ import {
   ChevronRight,
 } from "lucide-react";
 import ThemeToggle from "../components/ThemeToggle";
+import Seo from "../components/Seo";
 import { courses } from "./CoursePage";
 
 const courseHubs = ["arabic", "quran", "islamicStudies", "english", "urdu", "pashto"].map((key) => courses[key]);
@@ -122,13 +123,13 @@ const translations = {
       heading: "Selected learning areas",
       button: "View Portfolio",
       featuredTag: "Featured",
-      details: "View details",
+      details: "View project",
     },
     blogs: {
       label: "Latest Blogs",
       heading: "Recent articles",
       button: "Explore blogs",
-      readMore: "Read more",
+      readMore: "Read article",
     },
     testimonials: {
       label: "Testimonials",
@@ -224,13 +225,13 @@ const translations = {
       heading: "مجالات التعلم المختارة",
       button: "عرض المحفظة",
       featuredTag: "مميز",
-      details: "عرض التفاصيل",
+      details: "عرض العمل",
     },
     blogs: {
       label: "أحدث المقالات",
       heading: "مقالات حديثة",
       button: "استكشف المدونات",
-      readMore: "اقرأ المزيد",
+      readMore: "اقرأ المقال",
     },
     testimonials: {
       label: "آراء العملاء",
@@ -323,13 +324,13 @@ const translations = {
       heading: "منتخب شعبۂ تعلم",
       button: "پورٹ فولیو دیکھیں",
       featuredTag: "نمایاں",
-      details: "تفصیلات دیکھیں",
+      details: "کام دیکھیں",
     },
     blogs: {
       label: "تازہ ترین مقالات",
       heading: "حالیہ مضامین",
       button: "مقالات دیکھیں",
-      readMore: "مزید پڑھیں",
+      readMore: "مضمون پڑھیں",
     },
     contact: {
       label: "رابطہ",
@@ -400,13 +401,13 @@ const translations = {
       heading: "منتخبې زده کړې",
       button: "پورټ فولیو وګورئ",
       featuredTag: "مهم",
-      details: "تفصیل وګورئ",
+      details: "د کار بېلګه وګورئ",
     },
     blogs: {
       label: "وروستي بلاګونه",
       heading: "وروستي مقالې",
       button: "بلاګونه وګورئ",
-      readMore: "نور ولولئ",
+      readMore: "مقاله ولولئ",
     },
     contact: {
       label: "اړیکه",
@@ -638,6 +639,20 @@ const Home = () => {
 
   return (
     <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen bg-zinc-950 text-zinc-100 ${isUrdu || isPashto ? "urdu-content" : ""}`}>
+      <Seo
+        title="Arabic, Quran and Language Courses | Ihsan Ullah Fareed"
+        description="Learn Arabic, Quran recitation, grammar, poetry, and English with Ihsan Ullah Fareed through guided lessons for learners of all ages."
+        path="/"
+        structuredData={{
+          "@context": "https://schema.org",
+          "@type": "Person",
+          name: "Ihsan Ullah Fareed",
+          url: "https://my-own-website-seven-eta.vercel.app/",
+          image: "https://my-own-website-seven-eta.vercel.app/WhatsApp%20Image%202026-02-01%20at%209.09.28%20AM.jpeg",
+          jobTitle: "Arabic Teacher",
+          description: "Arabic teaching is my core service and the heart of everything I do.",
+        }}
+      />
       <header className="sticky top-0 z-40 border-b border-zinc-800/60 bg-zinc-950/90 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-6 py-5 md:px-10">
           <Link to="/" className="inline-flex items-center gap-3 text-xl font-semibold tracking-tight text-white">
@@ -739,6 +754,10 @@ const Home = () => {
               <img
                 src="/WhatsApp%20Image%202026-02-01%20at%209.09.28%20AM.jpeg"
                 alt="Ihsan Ullah Fareed"
+                width="128"
+                height="128"
+                fetchPriority="high"
+                decoding="async"
                 className={`mb-6 h-28 w-28 rounded-full border border-amber-400/20 object-cover shadow-xl shadow-black/20 sm:h-32 sm:w-32 ${isRtl ? "ml-auto" : ""}`}
               />
               <span className="inline-flex items-center gap-2 rounded-full border border-amber-400/20 bg-amber-400/10 px-4 py-2 text-sm text-amber-200 shadow-sm shadow-amber-400/10">

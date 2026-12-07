@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { ChevronRight } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
+import Seo from "../components/Seo";
 
 const Contact = () => {
   const { language, setLanguage } = useLanguage();
@@ -11,6 +12,11 @@ const Contact = () => {
 
   return (
     <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen bg-zinc-950 text-zinc-100 ${isUrdu || isPashto ? "urdu-content" : ""}`}>
+      <Seo
+        title="Contact Ihsan Ullah Fareed | Arabic and Quran Lessons"
+        description="Contact Ihsan Ullah Fareed about Arabic lessons, Quran study, grammar classes, poetry sessions, and Arabic content writing."
+        path="/contact"
+      />
       {/* Header */}
       <header className="sticky top-0 z-40 border-b border-zinc-800/60 bg-zinc-950/90 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 md:px-10">

@@ -4,8 +4,6 @@ import type { Dispatch, ReactNode, SetStateAction } from "react";
 interface LanguageContextValue {
   language: string;
   setLanguage: Dispatch<SetStateAction<string>>;
-  isLanguageSelected: boolean;
-  chooseLanguage: (selectedLanguage: string) => void;
 }
 
 const LanguageContext = createContext<LanguageContextValue | null>(null);
@@ -16,16 +14,10 @@ interface LanguageProviderProps {
 
 export const LanguageProvider = ({ children }: LanguageProviderProps) => {
   const [language, setLanguage] = useState("en");
-  const [isLanguageSelected, setIsLanguageSelected] = useState(false);
-
-  const chooseLanguage = (selectedLanguage: string) => {
-    setLanguage(selectedLanguage);
-    setIsLanguageSelected(true);
-  };
 
   return (
     <LanguageContext.Provider
-      value={{ language, setLanguage, isLanguageSelected, chooseLanguage }}
+      value={{ language, setLanguage }}
     >
       {children}
     </LanguageContext.Provider>

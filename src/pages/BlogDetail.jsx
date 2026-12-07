@@ -2,13 +2,30 @@ import { useParams, Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { getSingleBlog } from "../services/blogApi";
 import { ChevronLeft } from "lucide-react";
+import Seo, { absoluteUrl } from "../components/Seo";
+import NotFound from "./NotFound";
 
 const BlogDetail = () => {
   const { id } = useParams();
   const [blog, setBlog] = useState(null);
+  const [loadError, setLoadError] = useState(false);
 
   useEffect(() => {
-    getSingleBlog(id).then(setBlog);
+    let active = true;
+    setBlog(null);
+    setLoadError(false);
+    getSingleBlog(id)
+      .then((result) => {
+        if (active) setBlog(result);
+      })
+      .catch((error) => {
+        console.error("Failed to load blog article:", error);
+        if (active) setLoadError(true);
+      });
+
+    return () => {
+      active = false;
+    };
   }, [id]);
 
   const isUrdu = blog?.language === "ur";
@@ -18,16 +35,44 @@ const BlogDetail = () => {
     (blog.language === "ar" || (!isUrdu && !isPashto && /[\u0600-\u06FF]/.test(blog.title + blog.content)));
   const isRtl = isUrdu || isPashto || isArabic;
 
+  if (loadError) {
+    return <NotFound />;
+  }
+
   if (!blog) {
     return (
       <div className="min-h-screen bg-zinc-950 flex items-center justify-center">
+        <Seo
+          title="Article | Ihsan Ullah Fareed"
+          description="Read articles about Arabic language, Quran study, grammar, and poetry."
+          path={`/blogs/${encodeURIComponent(id ?? "")}`}
+        />
         <p className="text-zinc-400 text-sm">Loading article...</p>
       </div>
     );
   }
 
+  const articlePath = `/blogs/${encodeURIComponent(id ?? "")}`;
+  const articleDescription = blog.content.slice(0, 160);
+  const articleStructuredData = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: blog.title,
+    description: articleDescription,
+    articleBody: blog.content,
+    mainEntityOfPage: absoluteUrl(articlePath),
+    url: absoluteUrl(articlePath),
+  };
+
   return (
     <div dir={isRtl ? "rtl" : "ltr"} lang={isPashto ? "ps" : isUrdu ? "ur" : isArabic ? "ar" : "en"} className={`min-h-screen bg-zinc-950 text-zinc-100 ${isUrdu || isPashto ? "urdu-content" : ""}`}>
+      <Seo
+        title={`${blog.title} | Ihsan Ullah Fareed`}
+        description={articleDescription}
+        path={articlePath}
+        type="article"
+        structuredData={articleStructuredData}
+      />
       {/* Header */}
       <header className="sticky top-0 z-40 border-b border-zinc-800/60 bg-zinc-950/90 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 md:px-10">

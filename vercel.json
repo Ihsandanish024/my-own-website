@@ -1,8 +1,50 @@
 {
+  "redirects": [
+    { "source": "/modern-standard-arabic-course", "destination": "/standard-arabic-course", "permanent": true },
+    { "source": "/arabic-courses/gulf-arabic", "destination": "/spoken-gulf-arabic-course", "permanent": true },
+    { "source": "/arabic-courses/fusha-arabic", "destination": "/standard-arabic-course", "permanent": true },
+    { "source": "/arabic-courses/standard-arabic", "destination": "/standard-arabic-course", "permanent": true },
+    { "source": "/arabic-courses/arabic-grammar", "destination": "/arabic-grammar-course", "permanent": true },
+    { "source": "/arabic-courses/arabic-poetry", "destination": "/arabic-poetry-course", "permanent": true },
+    { "source": "/quran-studies", "destination": "/quran-reading-memorization-course", "permanent": true },
+    { "source": "/islamic-studies/hadith", "destination": "/hadith-studies-course", "permanent": true },
+    { "source": "/islamic-studies/fiqh", "destination": "/islamic-fiqh-course", "permanent": true },
+    { "source": "/islamic-studies/nikah-guidance", "destination": "/nikah-guidance-course", "permanent": true },
+    { "source": "/english-courses/conversation", "destination": "/spoken-english-course", "permanent": true },
+    { "source": "/urdu-courses/urdu-poetry", "destination": "/urdu-poetry-course", "permanent": true },
+    { "source": "/pashto-courses/pashto-poetry", "destination": "/pashto-poetry-course", "permanent": true }
+  ],
   "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/"
-    }
+    { "source": "/about", "destination": "/about/index.html" },
+    { "source": "/contact", "destination": "/contact/index.html" },
+    { "source": "/blogs", "destination": "/blogs/index.html" },
+    { "source": "/blogs/:id", "destination": "/" },
+    { "source": "/portfolio", "destination": "/portfolio/index.html" },
+    { "source": "/arabic-courses", "destination": "/arabic-courses/index.html" },
+    { "source": "/spoken-gulf-arabic-course", "destination": "/spoken-gulf-arabic-course/index.html" },
+    { "source": "/standard-arabic-course", "destination": "/standard-arabic-course/index.html" },
+    { "source": "/arabic-grammar-course", "destination": "/arabic-grammar-course/index.html" },
+    { "source": "/arabic-poetry-course", "destination": "/arabic-poetry-course/index.html" },
+    { "source": "/quran-reading-memorization-course", "destination": "/quran-reading-memorization-course/index.html" },
+    { "source": "/quran-studies/qaida", "destination": "/quran-studies/qaida/index.html" },
+    { "source": "/quran-studies/nazra", "destination": "/quran-studies/nazra/index.html" },
+    { "source": "/quran-studies/hifz", "destination": "/quran-studies/hifz/index.html" },
+    { "source": "/islamic-studies", "destination": "/islamic-studies/index.html" },
+    { "source": "/hadith-studies-course", "destination": "/hadith-studies-course/index.html" },
+    { "source": "/islamic-fiqh-course", "destination": "/islamic-fiqh-course/index.html" },
+    { "source": "/nikah-guidance-course", "destination": "/nikah-guidance-course/index.html" },
+    { "source": "/english-courses", "destination": "/english-courses/index.html" },
+    { "source": "/english-courses/grammar", "destination": "/english-courses/grammar/index.html" },
+    { "source": "/spoken-english-course", "destination": "/spoken-english-course/index.html" },
+    { "source": "/urdu-courses", "destination": "/urdu-courses/index.html" },
+    { "source": "/urdu-poetry-course", "destination": "/urdu-poetry-course/index.html" },
+    { "source": "/pashto-courses", "destination": "/pashto-courses/index.html" },
+    { "source": "/pashto-poetry-course", "destination": "/pashto-poetry-course/index.html" },
+    { "source": "/admin/login", "destination": "/" },
+    { "source": "/admin", "destination": "/" },
+    { "source": "/admin/posts", "destination": "/" },
+    { "source": "/admin/create", "destination": "/" },
+    { "source": "/admin/edit/:id", "destination": "/" },
+    { "source": "/admin/dashboard", "destination": "/" }
   ]
 }

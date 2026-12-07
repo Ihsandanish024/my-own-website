@@ -13,18 +13,21 @@ const ThemeContext = createContext<ContextValue>({
 });
 
 export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [theme, setTheme] = useState<Theme>(() => {
+  const [theme, setTheme] = useState<Theme>("light");
+
+  useEffect(() => {
     try {
       const saved = localStorage.getItem("theme");
-      if (saved === "light" || saved === "dark") return saved;
+      if (saved === "light" || saved === "dark") {
+        setTheme(saved);
+        return;
+      }
     } catch (e) {
-      // ignore
     }
-    if (typeof window !== "undefined" && window.matchMedia?.("(prefers-color-scheme: dark)").matches) {
-      return "dark";
+    if (window.matchMedia?.("(prefers-color-scheme: dark)").matches) {
+      setTheme("dark");
     }
-    return "light";
-  });
+  }, []);
 
   useEffect(() => {
     try {

@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { useLanguage } from "../context/LanguageContext";
+import Seo from "../components/Seo";
 import {
   BookOpen,
   Feather,
@@ -349,6 +350,11 @@ const Portfolio = () => {
 
   return (
     <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen bg-zinc-950 text-zinc-100 ${isUrdu || isPashto ? "urdu-content" : ""}`}>
+      <Seo
+        title="Portfolio | Ihsan Ullah Fareed"
+        description="Explore Ihsan Ullah Fareed's work in Arabic teaching, Quran instruction, grammar coaching, poetry guidance, and Arabic content writing."
+        path="/portfolio"
+      />
       <header className="sticky top-0 z-40 border-b border-zinc-800/60 bg-zinc-950/90 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 md:px-10">
           <Link to="/" className="inline-flex items-center gap-3 text-xl font-semibold tracking-tight text-white">
@@ -389,6 +395,10 @@ const Portfolio = () => {
               <img
                 src="/WhatsApp%20Image%202026-02-01%20at%209.09.28%20AM.jpeg"
                 alt="Ihsan Ullah Fareed"
+                width="128"
+                height="128"
+                loading="lazy"
+                decoding="async"
                 className={`mb-6 h-28 w-28 rounded-full border border-amber-400/20 object-cover shadow-xl shadow-black/20 sm:h-32 sm:w-32 ${isRtl ? "ml-auto" : ""}`}
               />
               <span className="inline-flex items-center gap-2 rounded-full border border-amber-400/20 bg-amber-400/10 px-4 py-2 text-sm text-amber-200 shadow-sm shadow-amber-400/10">
