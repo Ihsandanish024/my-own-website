@@ -14,34 +14,40 @@ const ThemeContext = createContext<ContextValue>({
 
 export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [theme, setTheme] = useState<Theme>("light");
+  const [themeLoaded, setThemeLoaded] = useState(false);
 
   useEffect(() => {
     try {
       const saved = localStorage.getItem("theme");
       if (saved === "light" || saved === "dark") {
         setTheme(saved);
+        setThemeLoaded(true);
         return;
       }
     } catch (e) {
+      // Storage may be unavailable in the browser.
     }
     if (window.matchMedia?.("(prefers-color-scheme: dark)").matches) {
       setTheme("dark");
     }
+    setThemeLoaded(true);
   }, []);
 
   useEffect(() => {
-    try {
-      localStorage.setItem("theme", theme);
-    } catch (e) {
-      // ignore
-    }
     const root = document.documentElement;
     if (theme === "dark") {
       root.classList.add("dark");
     } else {
       root.classList.remove("dark");
     }
-  }, [theme]);
+    if (themeLoaded) {
+      try {
+        localStorage.setItem("theme", theme);
+      } catch (e) {
+        // Storage may be unavailable in the browser.
+      }
+    }
+  }, [theme, themeLoaded]);
 
   const toggleTheme = () => setTheme((t) => (t === "dark" ? "light" : "dark"));
 
