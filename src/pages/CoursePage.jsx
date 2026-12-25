@@ -3,7 +3,7 @@ import { ChevronRight } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
 import Seo, { absoluteUrl } from "../components/Seo";
 
-export const courses = {
+const coursesFirst = {
   arabic: {
     path: "/arabic-courses",
     group: "Arabic Courses",
@@ -32,23 +32,6 @@ export const courses = {
     faqs: [
       { question: "What is the difference between Gulf Arabic and Modern Standard Arabic?", answer: "Modern Standard Arabic is used across formal, written, and educational contexts. Gulf Arabic is a spoken regional dialect used in everyday conversation across the GCC." },
       { question: "How fast can I speak conversational Khaleeji Arabic?", answer: "Progress depends on your starting level and practice time. Regular guided speaking practice helps beginners start using useful phrases and everyday sentences at a steady pace." },
-    ],
-  },
-  fushaArabic: {
-    path: "/modern-standard-arabic-course",
-    group: "Arabic Courses",
-    metaTitle: "Modern Standard Arabic (Fusha) Course | Online Arabic Classes",
-    title: "Modern Standard Arabic (Al-Fusha) Course",
-    description: "Study Modern Standard Arabic (Fusha) online with Ihsan Ullah Fareed. Build strong reading, writing, listening, and formal speaking skills from scratch.",
-    intro: "Build a solid foundation in Modern Standard Arabic (Al-Fusha) to read books, understand news and classical texts, and communicate clearly across the Arab world.",
-    curriculum: ["Arabic letters, sounds, and vocabulary development", "Sentence structure and useful grammar", "Reading comprehension and guided writing", "Listening and formal speaking practice"],
-    outcomes: ["Read and understand level-appropriate Arabic texts", "Form accurate sentences", "Express ideas in clear Modern Standard Arabic"],
-    audience: "Complete beginners and continuing students who want formal Arabic for education, reading, work, or further study.",
-    parentPath: "/arabic-courses",
-    related: ["standardArabic", "gulfArabic", "arabicGrammar"],
-    faqs: [
-      { question: "Should I learn Modern Standard Arabic or a spoken dialect first?", answer: "It depends on your goal. Fusha supports reading, formal communication, and study across the Arab world, while a dialect is more directly useful for regional everyday conversation." },
-      { question: "Can complete beginners join this Fusha course?", answer: "Yes. Complete beginners can start with foundational Arabic letters, sounds, vocabulary, and guided sentence practice." },
     ],
   },
   standardArabic: {
@@ -174,6 +157,9 @@ export const courses = {
     parentPath: "/quran-reading-memorization-course",
     related: ["quran", "qaida", "hifz"],
   },
+};
+
+const coursesExtended = {
   hifz: {
     path: "/quran-studies/hifz",
     group: "Quran Studies",
@@ -316,6 +302,322 @@ export const courses = {
   },
 };
 
+export const courses = {
+  ...coursesFirst,
+  ...coursesExtended,
+};
+
+const courseDetailsExtended = {
+  hifz: {
+    modules: [
+      "Preparation and accuracy: review the new passage, identify difficult words, and recite it correctly before memorization begins.",
+      "New lesson routine: divide a passage into manageable units, connect them in sequence, and recite the complete lesson from memory with controlled support.",
+      "Revision system: schedule recent, weekly, and cumulative review, then use recitation checks to identify which portions need another cycle.",
+    ],
+    notFor: "This course is not for learners who cannot yet read Quran passages reliably. A learner who needs foundational reading support should begin with Qaida or Nazra.",
+    format: "A lesson combines passage preparation, repeated recitation, memory checking, and revision. The teacher records the next review target and adjusts the plan after each session.",
+    pacing: "The new-lesson amount is set by the learner's age, reading ability, and available practice time. Revision receives a fixed place in the plan so that progress does not weaken earlier memorization.",
+    faqs: [
+      { question: "How much new Hifz should a learner take each day?", answer: "The amount should be small enough to recite accurately and review consistently. A placement discussion considers age, reading ability, schedule, and retention." },
+      { question: "What happens when a memorized portion is forgotten?", answer: "The learner repeats the affected unit with controlled support, then adds it to a shorter review cycle until it can be recited accurately without prompting." },
+      { question: "How is revision scheduled?", answer: "Revision includes recent lessons, weekly portions, and cumulative review. The schedule varies by the learner's volume, but no new lesson should replace all earlier review." },
+    ],
+  },
+  hadith: {
+    modules: [
+      "Text foundations: learn the terminology used for narrations, chains, reports, and the basic structure of a selected Hadith collection.",
+      "Context and meaning: read a selected narration, identify its situation, vocabulary, and key message, and distinguish the text from later explanation.",
+      "Practical lessons: discuss authentic scholarly explanations, responsible application, and how to connect the narration to worship, character, and daily conduct.",
+    ],
+    notFor: "This course is not a shortcut to issuing legal rulings, a survey of every Hadith collection, or a substitute for advanced Hadith methodology and scholarly training.",
+    format: "Lessons use a selected text, a vocabulary and context review, a guided explanation, and a discussion of practical lessons. Learners are encouraged to ask questions rather than memorize isolated translations.",
+    pacing: "A learner begins with a small number of accessible narrations and progresses to more complex terminology and context only after demonstrating careful reading and understanding.",
+    faqs: [
+      { question: "Which books are covered?", answer: "The course may use major authentic collections or foundational texts, with selections adapted to the learner's level, language, and study goals." },
+      { question: "Does the course teach chains of narration?", answer: "Yes. Learners are introduced to basic chain terminology and the purpose of transmission, but advanced isnad analysis requires deeper specialized study." },
+      { question: "How are practical applications handled?", answer: "Applications are discussed through authentic explanations and the text's context. Personal legal questions are referred to a qualified scholar." },
+    ],
+  },
+  fiqh: {
+    modules: [
+      "Foundations: learn essential Fiqh terminology, the purpose of a ruling, and the difference between a general principle and a particular case.",
+      "Worship: study purification, prayer, fasting, and Zakat through the sequence of an act, its conditions, and common practical questions.",
+      "Daily dealings: examine transactions, family-related topics, and everyday choices, with attention to evidence, context, and the limits of general instruction.",
+    ],
+    notFor: "This course is not an individualized fatwa service, a complete madhhab encyclopedia, or a replacement for qualified scholarly advice in personal legal cases.",
+    format: "Each topic begins with a clear principle, continues through examples and common mistakes, and ends with guided questions that reveal whether the learner can apply the rule correctly.",
+    pacing: "The course moves from foundational worship topics to more detailed transactions and family questions. New rulings are introduced only after the learner can explain the basic principle.",
+    faqs: [
+      { question: "Which topics are covered first?", answer: "The course usually begins with purification and prayer, then moves to fasting, Zakat, and selected daily dealings according to the learner's needs." },
+      { question: "Does the course teach differences of scholarly opinion?", answer: "Where relevant, major differences are explained at a level appropriate to the learner, with emphasis on the reason for the difference rather than a list of labels." },
+      { question: "Can I ask about my personal case?", answer: "General examples can be discussed, but personal rulings require a qualified scholar who knows the complete circumstances, evidence, and local context." },
+    ],
+  },
+  urdu: {
+    modules: [
+      "Script and reading: recognize Urdu letters, forms, vowel marks, and common word patterns, then practice short passages at a controlled pace.",
+      "Language and expression: build everyday vocabulary, sentence patterns, idioms, and the grammar needed for clear speaking and writing.",
+      "Literary pathway: read selected poetry and prose, discuss imagery and tone, and choose a deeper route into Ghazal, Nazm, or creative writing.",
+    ],
+    notFor: "This overview is not a full Urdu language course or a substitute for a dedicated poetry program. It is intended to explain pathways and help learners choose a focused direction.",
+    format: "The overview compares language foundations, literary reading, and writing practice, then identifies the level and study plan needed for the learner's goal.",
+    pacing: "A learner can complete the overview in one session, then begin with script and reading support or move to a poetry pathway if they already have adequate Urdu reading ability.",
+    faqs: [
+      { question: "Should I start with Urdu script or poetry?", answer: "A learner who cannot read Urdu comfortably should start with script and vocabulary. Poetry becomes useful after the learner can follow short lines and basic word patterns." },
+      { question: "How is Urdu writing practice organized?", answer: "Writing begins with short sentences and controlled vocabulary, then expands to paragraphs, poetic forms, and creative expression as accuracy improves." },
+      { question: "Is Urdu poetry suitable for beginners?", answer: "Yes, if the selected poems are accessible and vocabulary is explained. Advanced meter and classical forms should follow a basic reading foundation." },
+    ],
+  },
+  urduPoetry: {
+    modules: [
+      "Ghazal reading: examine couplets, refrain, rhyme, and the relationship between a poem's independent lines and its recurring theme.",
+      "Nazm and expression: study continuous poetic structure, imagery, metaphor, tone, and the way a unified theme develops across a poem.",
+      "Meter and composition: understand Behr, Qafiya, and Radif through selected examples, then write short couplets with guided correction.",
+    ],
+    notFor: "This course is not a beginner Urdu script course or a general survey of Urdu history. Learners should be able to read basic Urdu or receive separate reading support.",
+    format: "Lessons combine a model poem, vocabulary annotation, rhythm and rhyme analysis, recitation, and a short composition task with direct feedback.",
+    pacing: "The course begins with accessible couplets and clear imagery. More complex meter, classical diction, and complete Ghazals are introduced after the learner can identify basic patterns.",
+    faqs: [
+      { question: "What is the difference between Ghazal and Nazm?", answer: "A Ghazal uses independent rhyming couplets with a recurring refrain, while a Nazm develops a unified theme in a more continuous composition." },
+      { question: "Can beginners learn Behr?", answer: "Yes. Beginners start by hearing and counting simple patterns, then move to more complete meter rules after they can recognize rhythm in a selected couplet." },
+      { question: "How is creative writing assessed?", answer: "Feedback examines clarity, natural vocabulary, imagery, rhyme, meter, and the learner's ability to revise a line without losing its intended meaning." },
+    ],
+  },
+  pashto: {
+    modules: [
+      "Pashto script and orthography: recognize Pashto letters, letter forms, vowel marks, and the spelling choices that distinguish Pashto from Urdu and Arabic.",
+      "Language skills: build everyday vocabulary, sentence patterns, pronunciation, listening, and speaking through practical topics and guided dialogue.",
+      "Literary pathway: read selected Tappa, Ghazal, or Nazam examples, compare their forms, and choose a route toward poetry or creative writing.",
+    ],
+    notFor: "This overview is not a complete Pashto language or poetry course. It is for learners choosing a pathway and does not replace a focused script, conversation, or literature program.",
+    format: "The overview explains Pashto script, spoken language, and literary study, then helps the learner choose a sequence based on reading ability and communication goals.",
+    pacing: "A learner with no script knowledge begins with orthography and controlled reading. A learner with reading ability can move directly to conversation or a literary pathway.",
+    faqs: [
+      { question: "How is Pashto script different from Urdu?", answer: "Pashto has distinct letters and orthographic conventions, including sounds and spelling patterns that are not represented in the same way in Urdu." },
+      { question: "Which skill should a beginner study first?", answer: "A beginner should first establish script recognition and pronunciation, then move to vocabulary and conversation. Poetry should follow a stable reading foundation." },
+      { question: "Does this hub teach Pashto poetry?", answer: "It explains the poetry pathway but does not provide the complete literature course. The dedicated Pashto Poetry page gives the detailed syllabus and practice plan." },
+    ],
+  },
+  pashtoPoetry: {
+    modules: [
+      "Tappa and oral rhythm: hear short traditional forms, identify repetition and rhythm, and practice recitation with attention to Pashto pronunciation.",
+      "Ghazal and Nazam: compare rhyme, refrain, imagery, and the way a longer poem develops a theme across its lines.",
+      "Composition: use simple rhythm and imagery patterns to write original lines, then revise vocabulary, pronunciation, and the shape of the poem.",
+    ],
+    notFor: "This course is not a beginner Pashto script class or a general history of Pashto literature. Learners need basic reading ability or a separate foundation plan.",
+    format: "Lessons combine recitation, vocabulary explanation, rhythm analysis, and guided composition. Feedback addresses both literary choices and Pashto pronunciation.",
+    pacing: "The course begins with short Tappa and accessible Ghazal examples, then introduces longer Nazam and more complex imagery after the learner can read and recite steadily.",
+    faqs: [
+      { question: "What makes Pashto Tappa different from Ghazal?", answer: "Tappa is a short, highly rhythmic oral form, while Ghazal uses rhyming couplets and a recurring refrain. The course studies each form's pronunciation and structure." },
+      { question: "Do I need to know classical Pashto vocabulary?", answer: "No. The course begins with accessible language and explains unfamiliar literary terms, then introduces more classical diction only when it supports the selected poem." },
+      { question: "Can I compose in Pashto without advanced meter?", answer: "Yes. Beginners can start with clear imagery and short rhythm patterns, then add formal meter and more complex rhyme as their reading improves." },
+    ],
+  },
+  englishGrammar: {
+    modules: [
+      "Sentence structure: identify subjects, verbs, objects, clauses, and the relationships that make a sentence clear and complete.",
+      "Verb systems: practice present, past, future, perfect, and progressive forms, with attention to subject-verb agreement and time meaning.",
+      "Editing and application: correct common errors, improve punctuation and word choice, and apply grammar to short speaking and writing tasks.",
+    ],
+    notFor: "This course is not a beginner phonics program or a full spoken-conversation course. It is intended for learners who can read simple English and want stronger sentence accuracy.",
+    format: "Each lesson explains one rule, demonstrates it in a short example, and then uses controlled practice followed by an editing or speaking task.",
+    pacing: "Learners begin with a diagnostic review and move through a small number of rules per lesson. Review continues until the rule appears correctly in new sentences.",
+    faqs: [
+      { question: "How is grammar practice connected to speaking?", answer: "Learners use the same structures in short spoken responses, which shows whether they can produce a rule naturally rather than only recognize it in a worksheet." },
+      { question: "Which tenses are covered?", answer: "The course covers the main present, past, future, perfect, and progressive forms, with emphasis on when to use each tense and how to form it accurately." },
+      { question: "How do you check improvement?", answer: "Progress is checked through sentence construction, error correction, short writing, and the learner's ability to explain and reuse a rule in a new context." },
+    ],
+  },
+  english: {
+    modules: [
+      "Pathway review: compare grammar, spoken communication, and learner goals, then identify the starting level for reading, sentence accuracy, listening, or speaking.",
+      "Foundation skills: build essential vocabulary, sentence patterns, listening comprehension, and the grammar needed for clear everyday communication.",
+      "Focused next step: choose a grammar course for accuracy or a spoken English course for fluency, interviews, workplace communication, and real-time practice.",
+    ],
+    notFor: "This overview is not a complete English course or a test-preparation program. It helps learners choose a focused route and does not replace a detailed syllabus.",
+    format: "The hub explains the available pathways through short examples and a level-check discussion, then directs the learner to the course that matches the selected goal.",
+    pacing: "The overview can be completed in one session. A learner then begins a focused course at a pace based on prior English ability and the amount of weekly practice available.",
+    faqs: [
+      { question: "Should I choose grammar or spoken English?", answer: "Choose grammar when sentence accuracy and writing are the main need. Choose spoken English when the priority is real-time communication, fluency, and confidence." },
+      { question: "Can I study grammar and conversation together?", answer: "Yes. A focused plan can use grammar for accuracy and conversation for production, with practice tasks that connect the two skills." },
+      { question: "How is the starting level determined?", answer: "A short review of reading, sentence construction, listening, and speaking identifies which foundations need attention and which pathway is appropriate." },
+    ],
+  },
+  englishConversation: {
+    modules: [
+      "Everyday communication: practice introductions, requests, opinions, small talk, directions, appointments, and the phrases needed to keep a conversation moving.",
+      "Work and study: develop interview answers, workplace requests, presentations, follow-up questions, and clear explanations for professional or academic situations.",
+      "Pronunciation and fluency: use listening, stress, rhythm, and controlled repetition to reduce hesitation and improve the clarity of connected speech.",
+    ],
+    notFor: "This course is not a grammar-only textbook program, a pronunciation-only clinic, or a substitute for formal academic English and exam preparation.",
+    format: "Lessons use a short model, vocabulary review, guided speaking, role-play, and feedback on clarity, grammar, pronunciation, and natural phrasing.",
+    pacing: "Beginners begin with short phrases and predictable prompts. Learners with more experience move to longer exchanges, spontaneous questions, and timed speaking tasks.",
+    faqs: [
+      { question: "How do you help shy beginners speak?", answer: "The course begins with manageable phrases and rehearsed situations, then gradually adds spontaneous prompts and supportive correction as confidence increases." },
+      { question: "Can lessons focus on interviews or workplace English?", answer: "Yes. The learner's goals can shape the role-play, vocabulary, and feedback so that practice reflects real interviews, meetings, or professional requests." },
+      { question: "How is fluency measured?", answer: "Progress is checked through hesitation, sentence completion, response time, clarity, and the learner's ability to continue a conversation without relying on a script." },
+    ],
+  },
+};
+
+const courseDetailsFirst = {
+  arabic: {
+    modules: [
+      "Foundations module: identify the Arabic script, vowel marks, and basic word patterns, then practice accurate reading and simple sentence construction.",
+      "Skills module: develop useful vocabulary, listening comprehension, pronunciation, and guided speaking through everyday topics and short reading selections.",
+      "Pathway module: compare conversation, Modern Standard Arabic, grammar, poetry, and writing so learners can choose a focused next course.",
+    ],
+    notFor: "This overview is not a replacement for a complete language course or for advanced learners seeking a detailed syllabus in one specific Arabic skill.",
+    format: "The overview uses short explanations, learner-level questions, and a guided course-selection discussion. It is designed to clarify options before a learner begins a focused program.",
+    pacing: "A learner can complete the overview in one short session, then use the related-course links to choose a pathway that matches their current level and goals.",
+    faqs: [
+      { question: "How do I choose between Arabic conversation and Modern Standard Arabic?", answer: "Choose conversation for everyday Gulf communication, and Modern Standard Arabic for formal reading, writing, news, education, and cross-regional study." },
+      { question: "Can one learner study several Arabic pathways?", answer: "Yes. A learner can combine a foundation course with grammar, conversation, poetry, or writing, but the sequence should follow their current reading and speaking level." },
+      { question: "Is this hub page a complete course?", answer: "No. It explains the available pathways and helps learners select a focused course with a defined syllabus, practice plan, and progress checks." },
+    ],
+  },
+  gulfArabic: {
+    modules: [
+      "Daily-life language: greetings, introductions, shopping, travel, family, and workplace phrases, with attention to the expressions most often heard in Gulf conversation.",
+      "Pronunciation and listening: hear regional rhythm, reduced forms, and common vowel patterns, then repeat short dialogues at a controlled pace.",
+      "Real-world speaking: use role-play for appointments, restaurants, directions, phone calls, and professional requests, with correction focused on clarity.",
+    ],
+    notFor: "This course is not intended for learners seeking only formal written Arabic, classical literature, or a broad survey of every regional dialect.",
+    format: "Lessons combine a short model dialogue, vocabulary review, listening repetition, and guided speaking. Learners receive corrections on pronunciation, word choice, and natural phrasing.",
+    pacing: "New learners usually begin with short phrases and one or two topics per lesson. Faster learners can move to longer dialogues and spontaneous responses after demonstrated accuracy.",
+    faqs: [
+      { question: "Will this course teach all Gulf dialects?", answer: "The focus is practical Khaleeji communication, especially patterns widely useful across Saudi Arabia and the UAE. Regional pronunciation and vocabulary differences are explained when relevant." },
+      { question: "Do I need to know Modern Standard Arabic first?", answer: "No. Beginners can start with spoken patterns, while learners with formal Arabic knowledge can use that background to understand explanations more quickly." },
+      { question: "How is speaking practice assessed?", answer: "Progress is checked through role-play, listening response, pronunciation drills, and the learner's ability to complete realistic conversations without memorized scripts." },
+    ],
+  },
+  standardArabic: {
+    modules: [
+      "Reading foundations: Arabic letters, short vowels, word endings, and sentence boundaries, with short texts selected to build accuracy before speed.",
+      "Language structure: noun and verb patterns, agreement, case-sensitive endings, and the grammar needed to read and form clear Standard Arabic sentences.",
+      "Comprehension and expression: summarize passages, answer questions, write structured paragraphs, and use formal vocabulary in guided conversation.",
+    ],
+    notFor: "This course is not a casual dialect program, a rapid memorization plan, or a substitute for advanced literary criticism and classical philology.",
+    format: "Each lesson explains a focused rule, demonstrates it in a short text, and then applies it through reading, writing, listening, and speaking practice.",
+    pacing: "Beginners move from letter recognition to controlled texts, while continuing learners begin with a placement review and progress through increasingly independent reading.",
+    faqs: [
+      { question: "How is Standard Arabic different from the Quran overview?", answer: "The Standard Arabic course develops general reading, writing, vocabulary, grammar, and formal speaking. The Quran overview instead organizes recitation, Tajweed, and memorization pathways." },
+      { question: "Can I use this course for Quran or academic reading?", answer: "Yes. It builds the general language foundation needed for many texts, but Quran recitation and Hifz require separate, specialized practice." },
+      { question: "How do you check progress?", answer: "Progress is checked through reading accuracy, sentence construction, vocabulary recall, short written responses, and a learner's ability to explain a text in Standard Arabic." },
+    ],
+  },
+  arabicGrammar: {
+    modules: [
+      "Word categories: identify nouns, verbs, particles, and inflected forms, then connect each category to its role in a sentence.",
+      "Nahw in context: study subject-predicate patterns, prepositional phrases, verbal sentences, and the relationships that affect grammatical endings.",
+      "Sarf and analysis: examine root patterns, verb forms, derived nouns, and the changes that produce different meanings and grammatical functions.",
+    ],
+    notFor: "This course is not a beginner alphabet course or a general conversation class. Learners should have basic Arabic reading ability or be ready to add foundational reading support.",
+    format: "Lessons use a short rule explanation, annotated examples, and sentence-analysis drills. Learners then create and correct their own examples.",
+    pacing: "The sequence moves from recognition to application. A learner stays with each pattern until they can identify it correctly in a new sentence rather than only repeat a textbook example.",
+    faqs: [
+      { question: "What is the difference between Nahw and Sarf?", answer: "Nahw explains sentence structure and the relationships between words. Sarf studies how roots and patterns produce verbs, nouns, and changes in word form." },
+      { question: "Do I need to know every Arabic verb form?", answer: "No. The course introduces the most useful patterns first and expands them gradually, with enough review to support Quran, Hadith, and reading study." },
+      { question: "How do grammar lessons improve reading?", answer: "Learners practice identifying relationships, endings, and word functions in real sentences, which makes unfamiliar texts easier to parse and interpret." },
+    ],
+  },
+  arabicPoetry: {
+    modules: [
+      "Close reading: examine a poem's theme, imagery, vocabulary, and figurative language before discussing its historical or literary context.",
+      "Meter and rhyme: recognize Al-Arud patterns, rhyme, refrain, and the rhythm choices that shape classical and modern verse.",
+      "Creative practice: adapt selected structures for short compositions, then revise diction, imagery, and meter with guided feedback.",
+    ],
+    notFor: "This course is not a quick introduction to Arabic script or a general history of Arabic literature. It is intended for learners who can read at least short Arabic passages with support.",
+    format: "A lesson usually begins with a selected poem, followed by vocabulary annotation, line-by-line analysis, recitation, and a short writing or discussion task.",
+    pacing: "The course begins with accessible poems and shorter forms, then introduces more complex meter and classical examples only after the learner can identify basic patterns.",
+    faqs: [
+      { question: "Do I need advanced grammar before studying poetry?", answer: "A basic reading foundation is enough to begin. The teacher can explain key grammar and vocabulary within the selected poem rather than delay all study." },
+      { question: "Will I learn to write Arabic verse?", answer: "Yes. Learners practice short lines and then move toward complete structures, with attention to natural vocabulary, imagery, rhyme, and meter." },
+      { question: "Which poets are studied?", answer: "Selections vary by level and goal. The course may use major classical and modern traditions, but the primary emphasis is on understanding and applying poetic techniques." },
+    ],
+  },
+  quran: {
+    modules: [
+      "Foundation pathway: assess Arabic letter recognition and pronunciation, then choose a Qaida-based review or begin direct Quran reading practice.",
+      "Recitation pathway: apply Tajweed rules while reading selected passages, with repeated correction of articulation, vowels, elongation, and stopping.",
+      "Memorization pathway: set a manageable new-lesson target, recite it accurately, and schedule daily, weekly, and cumulative revision.",
+    ],
+    notFor: "This overview is not a substitute for the specialized Qaida, Nazra, or Hifz pages. It does not provide a complete memorization timetable or a full Tajweed curriculum.",
+    format: "The overview explains how reading, Tajweed, and memorization are connected, and helps a learner choose a starting point based on reading ability and goals.",
+    pacing: "A placement discussion determines whether the learner begins with letter foundations, guided recitation, or memorization. Each pathway has its own lesson rhythm and review schedule.",
+    faqs: [
+      { question: "Should I begin with Qaida or direct Quran reading?", answer: "A learner who cannot confidently recognize letters, vowels, or joined words should begin with Qaida. A learner who can read basic passages can start with guided Nazra." },
+      { question: "How are Hifz and revision separated?", answer: "Hifz lessons add a small new portion, while revision revisits earlier passages at daily, weekly, and cumulative intervals to protect retention." },
+      { question: "Can a learner work on Tajweed and memorization together?", answer: "Yes, but accuracy comes first. A memorization plan should include correction of articulation and recitation rules before the learner increases the volume of new text." },
+    ],
+  },
+  islamicStudies: {
+    modules: [
+      "Study orientation: identify the learner's current knowledge, preferred language, and goals, then choose a Hadith, Fiqh, or Nikah-guidance pathway.",
+      "Text-reading skills: practice foundational terminology, context, and careful reading so that a selected text is understood before it is discussed or applied.",
+      "Practical reflection: connect study to responsible everyday decisions, identify questions requiring qualified scholarly guidance, and build a review routine.",
+    ],
+    notFor: "This hub is not a complete Hadith, Fiqh, or marriage course and does not provide individualized legal rulings, fatwas, or emergency counseling.",
+    format: "The hub provides a short orientation to each subject and explains the level, language, and type of guided study available in a focused pathway.",
+    pacing: "Learners can review the pathways in one session, then begin a focused course at a pace based on prior study, reading ability, and the amount of weekly practice available.",
+    faqs: [
+      { question: "Which course should I choose first?", answer: "Choose Hadith for guided text study, Fiqh for practical worship and daily rulings, or Nikah guidance for structured marriage preparation and family questions." },
+      { question: "Are these courses a substitute for scholarly fatwa?", answer: "No. Study builds knowledge and useful questions, but personal legal matters should be discussed with a qualified scholar who can consider the full context." },
+      { question: "Can study be arranged in English, Urdu, or Arabic?", answer: "Instruction may be arranged in a learner's preferred language where the selected text and level support it. The exact language plan is confirmed before study begins." },
+    ],
+  },
+  nikahGuidance: {
+    modules: [
+      "Foundations: discuss the purpose of marriage, mutual respect, responsibilities, and the Sunnah principles that guide preparation for Nikah.",
+      "Communication and expectations: practice respectful conversations about family roles, finances, boundaries, conflict, and the responsibilities each partner brings.",
+      "Practical preparation: organize questions for families and scholars, clarify realistic expectations, and create a plan for healthy communication after marriage.",
+    ],
+    notFor: "This course is not crisis counseling, a substitute for qualified family therapy, or a source of individualized legal rulings for every marital situation.",
+    format: "Sessions combine a short teaching point, guided discussion, and practical questions. Individual or family arrangements can adapt the examples to the learner's stage.",
+    pacing: "The course moves from foundational principles to more specific preparation. Sensitive topics are discussed at a pace that allows questions and avoids rushed conclusions.",
+    faqs: [
+      { question: "Who should take this course?", answer: "Engaged individuals, newly married couples, and families seeking structured Islamic preparation can use the course to organize questions and expectations." },
+      { question: "Does the course provide legal rulings?", answer: "It explains general principles and preparation, but personal cases should be discussed with a qualified scholar who can consider the full circumstances." },
+      { question: "Can a couple discuss private concerns?", answer: "Private concerns can be addressed respectfully within a suitable arrangement, while urgent safety or therapy needs are referred to an appropriate professional." },
+    ],
+  },
+  qaida: {
+    modules: [
+      "Letter recognition: identify isolated and connected Arabic letter forms, distinguish similar shapes, and practice them in a consistent left-to-right reading sequence.",
+      "Sound and articulation: learn correct letter sounds, short vowels, sukun, tanween, and the basic differences between similar articulation points.",
+      "Joining and reading: combine letters into words, apply simple reading rules, and move from controlled syllables to short passages before Nazra study.",
+    ],
+    notFor: "This course is not intended for learners who already read Quran passages fluently, or for advanced Tajweed and memorization students who need a specialized recitation plan.",
+    format: "The lesson uses visual letter examples, repeated sound practice, reading drills, and immediate correction. Learners read aloud so that errors are noticed before they become habits.",
+    pacing: "A complete beginner may spend several lessons on letters and articulation. Learners with prior knowledge begin with a diagnostic review and move directly to the weak skill.",
+    faqs: [
+      { question: "How do I know when I am ready for Nazra?", answer: "You are ready when you can recognize joined letters, read short vowels and common combinations, and follow a short passage with reasonable accuracy." },
+      { question: "How often should a beginner practice?", answer: "Short daily reading practice is more useful than one long weekly session. Repetition should include both review of previous letters and new controlled reading." },
+      { question: "Does Qaida cover Tajweed?", answer: "It introduces the foundation needed for recitation, but detailed Tajweed application belongs in the Nazra course and should be practiced while reading full passages." },
+    ],
+  },
+  nazra: {
+    modules: [
+      "Reading accuracy: practice selected passages with careful attention to letter sounds, vowels, elongation, and the transitions between words.",
+      "Tajweed application: identify and apply key rules in context, including articulation points, madd, qalqalah, and stopping without disrupting meaning.",
+      "Fluency and correction: repeat passages at a controlled pace, reduce hesitation, and use a targeted error log to prevent repeated mistakes.",
+    ],
+    notFor: "This course is not for a learner who cannot yet recognize joined Arabic letters. Those learners should begin with Qaida before moving to continuous Quran reading.",
+    format: "A lesson includes a brief rule review, model recitation, learner reading, and correction. The learner then repeats the passage and explains the rule that affected the recitation.",
+    pacing: "The course begins with short passages and a small number of rules. Later lessons increase the passage length and combine several rules in one reading session.",
+    faqs: [
+      { question: "How is Nazra different from Qaida?", answer: "Qaida builds letter recognition and foundational reading. Nazra applies those skills to continuous Quran passages and develops fluency, Tajweed, and correction." },
+      { question: "How does the course handle Tajweed rules?", answer: "Rules are introduced only when they appear in a selected passage, then practiced through repeated recitation so the learner applies them rather than memorizes definitions." },
+      { question: "How is reading progress measured?", answer: "Progress is measured through accuracy, fluency, rule application, hesitation, and the learner's ability to read a new passage with fewer repeated corrections." },
+    ],
+  },
+};
+
+const courseDetails = {
+  ...courseDetailsFirst,
+  ...courseDetailsExtended,
+};
+
 const arabicCourseContent = {
   arabic: {
     group: "دورات اللغة العربية",
@@ -334,15 +636,6 @@ const arabicCourseContent = {
     curriculum: ["التحيات والتعبيرات اليومية المفيدة", "المفردات الشائعة وأنماط الجمل", "تدريبات النطق والاستماع", "تمثيل مواقف المحادثة الواقعية"],
     outcomes: ["إجراء المحادثات اليومية الشائعة", "فهم التعبيرات الخليجية المتداولة", "التحدث بنطق أوضح وثقة أكبر"],
     audience: "لمن يستعد للتواصل مع متحدثي اللهجات الخليجية، من المبتدئين ومن لديهم أساسيات في العربية.",
-  },
-  fushaArabic: {
-    group: "دورات اللغة العربية",
-    title: "دورة العربية الفصحى الحديثة",
-    description: "ادرس العربية الفصحى الحديثة من خلال دروس منظمة في القراءة والمفردات وتكوين الجمل والتحدث والفهم.",
-    intro: "تعلم العربية الفصحى الحديثة من خلال منهج متوازن للقراءة والتحدث والاستماع والكتابة. تنتقل الدروس من المفردات الأساسية وأنماط الجمل إلى الفهم والتعبير الواضح.",
-    curriculum: ["الحروف العربية والأصوات وتنمية المفردات", "تركيب الجمل والقواعد المفيدة", "فهم المقروء والكتابة الموجهة", "التدرب على التحدث بالفصحى الحديثة"],
-    outcomes: ["قراءة النصوص العربية المناسبة للمستوى وفهمها", "تكوين جمل صحيحة", "التعبير عن الأفكار بفصحى واضحة"],
-    audience: "للطلاب الراغبين في تأسيس قوي في العربية الفصحى للتعليم أو القراءة أو التواصل أو مواصلة الدراسة.",
   },
   standardArabic: {
     group: "دورات اللغة العربية",
@@ -461,6 +754,24 @@ const arabicCourseContent = {
     outcomes: ["فهم الشعر الأردية بعمق أكبر", "تمييز الصور والأشكال الشعرية الشائعة", "تلاوة وكتابة الشعر الأردية بثقة"],
     audience: "للمهتمين بالشعر والغزل والنظم والأدب والكتابة الإبداعية بالأردية.",
   },
+  pashto: {
+    group: "دورات اللغة البشتونية",
+    title: "دورات اللغة والأدب والشعر البشتوني",
+    description: "تعلم البشتونية من خلال القراءة والمفردات والمحادثة والشعر والتذوق الأدبي والكتابة.",
+    intro: "اختر مساراً منظماً لتعلم البشتونية أو التعبير الأدبي. تبني الدروس مهارات القراءة والتحدث والمفردات والشعر والكتابة.",
+    curriculum: ["أساسيات كتابة البشتونية وقراءة النصوص", "المحادثة اليومية والنطق والمفردات", "الشعر والتعبير الأدبي", "الكتابة والتدريب الإبداعي"],
+    outcomes: ["قراءة البشتونية والتحدث بها بثقة أكبر", "فهم لغة الشعر البشتوني والصور الأدبية", "التعبير بوضوح بالكتابة البشتونية"],
+    audience: "للمهتمين باللغة والأدب والشعر والكتابة الإبداعية بالبشتونية.",
+  },
+  pashtoPoetry: {
+    group: "دورات اللغة البشتونية",
+    title: "دورة تعلم الشعر البشتوني",
+    description: "تعلم الشعر البشتوني من خلال الغزل والتپا والنظم والإيقاع والصور والتلاوة والتكوين الموجه.",
+    intro: "اكتشف جمال الشعر البشتوني من خلال الأشكال الكلاسيكية والحديثة، مع إرشاد في التلاوة والمعنى والإيقاع والكتابة الإبداعية.",
+    curriculum: ["قراءة الغزل والتپا والنظم", "الإيقاع والصور الشعرية", "التلاوة والتفسير", "الكتابة الموجهة للشعر البشتوني"],
+    outcomes: ["فهم أشكال الشعر البشتوني الرئيسية", "تمييز الإيقاع والصور والأسلوب الأدبي", "كتابة أبيات بشتونية بثقة متزايدة"],
+    audience: "للمبتدئين والمهتمين بالأدب البشتوني والكتابة الإبداعية.",
+  },
   english: {
     group: "دورات اللغة الإنجليزية",
     title: "دورات اللغة الإنجليزية للقواعد والمحادثة",
@@ -519,11 +830,20 @@ const CoursePage = ({ course }) => {
   const isUrdu = language === "ur";
   const isPashto = language === "ps";
   const isRtl = isArabic || isUrdu || isPashto;
-  const content = isArabic ? arabicCourseContent[Object.keys(courses).find((key) => courses[key] === course)] : course;
+  const courseKey = Object.keys(courses).find((key) => courses[key] === course);
+  const content = isArabic ? arabicCourseContent[courseKey] : course;
+  const bodyDetails = courseDetails[courseKey];
+  const metaDescription = content.intro ?? content.description ?? course.descriptionAr;
   const labels = interfaceText[language];
 
   const relatedCourses = course.related.map((key) => courses[key]);
   const pageTitle = content.metaTitle ?? `${content.title} | Ihsan Ullah Fareed`;
+  const practicePlan = isArabic
+    ? `خطة الممارسة: تبدأ كل جلسة بمراجعة قصيرة، ثم تطبق ${content.curriculum[0]} من خلال مهمة موجهة. يعيد المتعلم التدريب على ${content.curriculum[1]} ويستخدم ${content.curriculum[2]} لتحويل المعرفة إلى استجابة مستقلة.`
+    : `Practice plan: Each lesson begins with a short review, then applies ${content.curriculum[0].toLowerCase()} through a guided task. The learner repeats ${content.curriculum[1].toLowerCase()} and uses ${content.curriculum[2].toLowerCase()} to turn knowledge into an independent response.`;
+  const progressPlan = isArabic
+    ? `مراجعة التقدم: ينفذ المتعلم مهمة قصيرة في القراءة أو الكتابة أو التحدث تثبت قدرته على ${content.outcomes[0]} و${content.outcomes[1]}. تعاد الخطوة الضعيفة قبل الانتقال إلى مثال أصعب.`
+    : `Progress check: The learner completes a short reading, writing, speaking, or recitation task that demonstrates ${content.outcomes[0].toLowerCase()} and ${content.outcomes[1].toLowerCase()}. Any weak step is reviewed before the learner moves to a harder example.`;
   const courseStructuredData = {
     "@context": "https://schema.org",
     "@type": "Course",
@@ -536,11 +856,11 @@ const CoursePage = ({ course }) => {
       url: absoluteUrl("/about"),
     },
   };
-  const faqStructuredData = content.faqs?.length
+  const faqStructuredData = bodyDetails.faqs?.length
     ? {
         "@context": "https://schema.org",
         "@type": "FAQPage",
-        mainEntity: content.faqs.map((faq) => ({
+        mainEntity: bodyDetails.faqs.map((faq) => ({
           "@type": "Question",
           name: faq.question,
           acceptedAnswer: {
@@ -555,7 +875,7 @@ const CoursePage = ({ course }) => {
     <div dir={isRtl ? "rtl" : "ltr"} lang={language} className={`min-h-screen bg-zinc-950 text-zinc-100 ${isUrdu || isPashto ? "urdu-content" : ""}`}>
       <Seo
         title={pageTitle}
-        description={content.intro}
+        description={metaDescription}
         path={course.path}
         structuredData={[courseStructuredData, faqStructuredData]}
       />
@@ -615,6 +935,12 @@ const CoursePage = ({ course }) => {
               <ul className="mt-6 space-y-4 text-zinc-300">
                 {content.curriculum.map((item) => <li key={item} className="border-b border-zinc-800 pb-4">{item}</li>)}
               </ul>
+              <h3 className="mt-10 text-xl font-semibold">Course modules</h3>
+              <div className="mt-5 space-y-5">
+                {bodyDetails.modules.map((module) => (
+                  <p key={module} className="leading-7 text-zinc-400">{module}</p>
+                ))}
+              </div>
             </article>
             <article>
               <h2 className="text-2xl font-semibold">{labels.outcomes}</h2>
@@ -623,16 +949,25 @@ const CoursePage = ({ course }) => {
               </ul>
               <h2 className="mt-10 text-2xl font-semibold">{labels.audience}</h2>
               <p className="mt-4 leading-7 text-zinc-400">{content.audience}</p>
+              <h2 className="mt-10 text-2xl font-semibold">Who this course is not for</h2>
+              <p className="mt-4 leading-7 text-zinc-400">{bodyDetails.notFor}</p>
+              <h2 className="mt-10 text-2xl font-semibold">Lesson format and pacing</h2>
+              <p className="mt-4 leading-7 text-zinc-400">{bodyDetails.format}</p>
+              <p className="mt-4 leading-7 text-zinc-400">{bodyDetails.pacing}</p>
+              <h2 className="mt-10 text-2xl font-semibold">Practice plan</h2>
+              <p className="mt-4 leading-7 text-zinc-400">{practicePlan}</p>
+              <h2 className="mt-10 text-2xl font-semibold">Progress checks</h2>
+              <p className="mt-4 leading-7 text-zinc-400">{progressPlan}</p>
             </article>
           </div>
         </section>
 
-        {content.faqs?.length ? (
+        {bodyDetails.faqs?.length ? (
           <section className="border-t border-zinc-800/70 px-6 py-14 md:px-10">
             <div className="mx-auto max-w-5xl">
               <h2 className="text-2xl font-semibold">Frequently Asked Questions</h2>
               <div className="mt-6 space-y-4">
-                {content.faqs.map((faq) => (
+                {bodyDetails.faqs.map((faq) => (
                   <article key={faq.question} className="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5">
                     <h3 className="font-semibold text-zinc-100">{faq.question}</h3>
                     <p className="mt-3 leading-7 text-zinc-400">{faq.answer}</p>
