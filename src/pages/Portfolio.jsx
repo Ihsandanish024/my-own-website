@@ -359,7 +359,7 @@ const Portfolio = () => {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 md:px-10">
           <Link to="/" className="inline-flex items-center gap-3 text-xl font-semibold tracking-tight text-white">
             <span className="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-amber-400/10 text-amber-300 shadow-sm shadow-amber-400/10">
-              {isPashto ? "کور" : "Home"}
+              {isPashto ? "کور" : isUrdu ? "صفحۂ اول" : isArabic ? "الرئيسية" : "Home"}
             </span>
             {/* {t.pageTitle} */}
           </Link>
@@ -500,7 +500,7 @@ const Portfolio = () => {
                     <p className="mt-4 text-zinc-400">{work.description}</p>
                     <div className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-amber-300">
                       <ChevronRight className="h-4 w-4" />
-                      {language === "ps" ? t.caseStudyDetails : isArabic ? "تفاصيل الحالة" : "Case study details"}
+                      {t.caseStudyDetails}
                     </div>
                   </div>
                 );

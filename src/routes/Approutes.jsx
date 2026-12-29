@@ -14,6 +14,8 @@ const AdminDashboard = lazy(() => import("../admin/pages/Dashboard"));
 const CreateBlog = lazy(() => import("../admin/pages/CreateBlog"));
 const EditBlog = lazy(() => import("../admin/pages/EditBlog"));
 const Portfolio = lazy(() => import("../pages/Portfolio"));
+const Book = lazy(() => import("../pages/book"));
+const BookImage = lazy(() => import("../pages/BookImage"));
 const ArabicCoursesPage = lazy(() => import("../pages/arabic-courses/page"));
 const GulfArabicPage = lazy(() => import("../pages/arabic-courses/gulf-arabic/page"));
 const ArabicGrammarPage = lazy(() => import("../pages/arabic-courses/arabic-grammar/page"));
@@ -45,6 +47,8 @@ function Approutes() {
       <Route path="/blogs" element={<Blogs />} />
       <Route path="/blogs/:id" element={<BlogDetail />} />
       <Route path="/portfolio" element={<Portfolio />} />
+      <Route path="/book" element={<Book />} />
+      <Route path="/book/image/:imageId" element={<BookImage />} />
       <Route path="/arabic-courses" element={<ArabicCoursesPage />} />
       <Route path="/spoken-gulf-arabic-course" element={<GulfArabicPage />} />
       <Route path="/modern-standard-arabic-course" element={<Navigate to="/standard-arabic-course" replace />} />

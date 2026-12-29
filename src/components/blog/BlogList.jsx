@@ -55,7 +55,7 @@ const BlogList = ({ language = "en" }) => {
           <button
             onClick={() => setPage((p) => Math.max(1, p - 1))}
             disabled={page === 1}
-            aria-label={language === "ps" ? "مخکینۍ پاڼه" : "Previous page"}
+            aria-label={language === "ps" ? "مخکینۍ پاڼه" : language === "ur" ? "پچھلا صفحہ" : language === "ar" ? "الصفحة السابقة" : "Previous page"}
             className="inline-flex h-10 w-10 items-center justify-center rounded-2xl border border-zinc-800 bg-zinc-900 text-zinc-300 transition hover:border-amber-300 hover:text-amber-300 disabled:opacity-50 disabled:cursor-not-allowed"
           >
             <ChevronLeft className="h-4 w-4" />
@@ -78,7 +78,7 @@ const BlogList = ({ language = "en" }) => {
           <button
             onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
             disabled={page === totalPages}
-            aria-label={language === "ps" ? "بله پاڼه" : "Next page"}
+            aria-label={language === "ps" ? "بله پاڼه" : language === "ur" ? "اگلا صفحہ" : language === "ar" ? "الصفحة التالية" : "Next page"}
             className="inline-flex h-10 w-10 items-center justify-center rounded-2xl border border-zinc-800 bg-zinc-900 text-zinc-300 transition hover:border-amber-300 hover:text-amber-300 disabled:opacity-50 disabled:cursor-not-allowed"
           >
             <ChevronRight className="h-4 w-4" />

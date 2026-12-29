@@ -256,10 +256,10 @@ const Book = () => {
               <div className="mt-6 rounded-4xl border border-zinc-800 bg-zinc-950/90 p-6">
                 <p className="text-sm uppercase tracking-[0.35em] text-amber-300/80">{t.contactTitle}</p>
                 <p className="mt-4 text-zinc-400 leading-7">
-                  WhatsApp: <a href="https://wa.me/923480281550" target="_blank" rel="noreferrer" className="text-amber-300 hover:text-amber-200">+92 348 0281550</a>
+                  {language === "ps" ? "واټس‌اپ:" : language === "ur" ? "واٹس ایپ:" : language === "ar" ? "واتساب:" : "WhatsApp:"} <a href="https://wa.me/923480281550" target="_blank" rel="noreferrer" className="text-amber-300 hover:text-amber-200">+92 348 0281550</a>
                 </p>
                 <p className="mt-4 text-zinc-400 leading-7">
-                  Email: <a href="mailto:ubaidyousufzai9@gmail.com" className="text-amber-300 hover:text-amber-200">ubaidyousufzai9@gmail.com</a>
+                  {language === "ps" ? "برېښنالیک:" : language === "ur" ? "ای میل:" : language === "ar" ? "البريد الإلكتروني:" : "Email:"} <a href="mailto:ubaidyousufzai9@gmail.com" className="text-amber-300 hover:text-amber-200">ubaidyousufzai9@gmail.com</a>
                 </p>
                 <p className="mt-4 text-sm text-zinc-500">{t.contactText}</p>
               </div>
