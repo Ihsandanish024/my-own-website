@@ -638,6 +638,259 @@ const courseDetails = {
   ...courseDetailsExtended,
 };
 
+const courseExtraSections = {
+  arabic: [
+    {
+      heading: "Choosing the Right Arabic Track",
+      items: [
+        "Gulf Arabic (Khaleeji): Best for living, working, and daily conversation in Saudi Arabia, UAE, Qatar, Kuwait, Bahrain, and Oman.",
+        "Modern Standard Arabic (Al-Fusha): Best for reading news, books, formal speeches, emails, and academic study.",
+        "Arabic Grammar (Nahw & Sarf): Best for understanding sentence structure, verb conjugation, and Quranic/classical texts.",
+        "Arabic Poetry: Best for exploring meter (Al-Arud), rhyme (Qafiyah), and classical literary expression.",
+      ],
+    },
+  ],
+  gulfArabic: [
+    {
+      heading: "10 Most Used Daily Gulf Arabic Sentences",
+      items: [
+        "1. شلونك؟ / شخبارك؟ (Shlonak? / Shakhbarak?) — How are you? / What's the news?",
+        "2. الحمد لله، زين. (Alhamdulillah, zain.) — Praise be to God, I am good.",
+        "3. وين رايح؟ (Wain rayeh?) — Where are you going?",
+        "4. بكم هذا؟ (Bikam hadha?) — How much is this?",
+        "5. أبي / أبغى هذا لو سمحت. (Abi / Abgha hadha law samaht.) — I want this, please.",
+        "6. ما في مشكلة. (Ma fi mushkilah.) — No problem.",
+        "7. إن شاء الله بكرة. (Inshallah bukrah.) — God willing, tomorrow.",
+        "8. أنا مشغول الحين. (Ana mashghool alheen.) — I am busy right now.",
+        "9. تفضل، حياك الله. (Tafaddal, hayyak Allah.) — Please come in / You're welcome.",
+        "10. يعطيك العافية. (Ya'teek al-'afiyah.) — May God give you strength / Thank you for your effort.",
+      ],
+    },
+  ],
+  standardArabic: [
+    {
+      heading: "10 Most Used Modern Standard Arabic (Fusha) Sentences",
+      items: [
+        "1. كيف حالك؟ (Kayfa haluk?) — How are you?",
+        "2. أنا بخير، شكراً لك. (Ana bikhayr, shukran lak.) — I am fine, thank you.",
+        "3. ما اسمك؟ (Ma ismuk?) — What is your name?",
+        "4. من أين أنت؟ (Min ayna ant?) — Where are you from?",
+        "5. هل يمكنك مساعدتي؟ (Hal yumkinuka musa'adati?) — Can you help me?",
+        "6. أريد أن أتعلم اللغة العربية. (Ureedu an ata'allama al-lughata al-'arabiyyah.) — I want to learn the Arabic language.",
+        "7. من فضلك، تحدث ببطء. (Min fadlik, tahaddath bibut'.) — Please speak slowly.",
+        "8. أين يقع هذا المكان؟ (Ayna yaqa'u hadha al-makan?) — Where is this place located?",
+        "9. سأتصل بك لاحقاً. (Sa-attasilu bika lahiqan.) — I will contact you later.",
+        "10. أتمنى لك يوماً سعيداً. (Atamanna laka yawman sa'eedan.) — I wish you a happy day.",
+      ],
+    },
+  ],
+  arabicGrammar: [
+    {
+      heading: "Core Pillars of Nahw & Sarf",
+      items: [
+        "Ism, Fi'l, Harf: Every Arabic word falls into one of three categories: Noun (Ism), Verb (Fi'l), or Particle (Harf).",
+        "Nominal vs. Verbal Sentences: Jumlah Ismiyyah starts with a noun (e.g., العلمُ نورٌ — Knowledge is light), while Jumlah Fi'liyyah starts with a verb (e.g., ذهبَ الطالبُ — The student went).",
+        "I'rab (Case Endings): The ending vowel changes (Raf', Nasb, Jarr) show whether a word is the subject, object, or possessive.",
+        "Root System (Sarf): Most Arabic words derive from a 3-letter root, such as ك ت ب (K-T-B): Kataba (he wrote), Kitab (book), Maktab (office/desk), Katib (writer).",
+      ],
+    },
+  ],
+  arabicPoetry: [
+    {
+      heading: "Famous Classical Arabic Verses",
+      items: [
+        "\"على قدرِ أهلِ العزمِ تأتي العزائمُ … وتأتي على قدرِ الكرامِ المكارمُ\" — Al-Mutanabbi (\"Great resolves come in proportion to the people of resolve, and noble deeds match the noble.\")",
+        "\"وإذا كانت النفوسُ كباراً … تعبتْ في مرادِها الأجسامُ\" — Al-Mutanabbi (\"When souls are great, bodies tire in pursuing their lofty goals.\")",
+        "\"ليسَ الجمالُ بأثوابٍ تزيِّنُنا … إنَّ الجمالَ جمالُ العقلِ والأدبِ\" — Attributed to Imam Ali (RA) (\"Beauty is not in garments that adorn us; true beauty is in intellect and character.\")",
+      ],
+    },
+  ],
+  quran: [
+    {
+      heading: "Learning Methods: Kids vs. Adults",
+      items: [
+        "Methods for Kids (Ages 5–12):",
+        "* Short, high-energy sessions (20–30 minutes): Prevents fatigue and keeps attention sharp.",
+        "* Visual & auditory repetition: Repeating letters and verses aloud with teacher-led melody (Tarteel).",
+        "* Positive reinforcement & small milestones: Celebrating each completed Takhti or Surah to build love for the Quran.",
+        "Methods for Adults (18+):",
+        "* Rule-based logic: Explaining why a letter sounds a certain way using tongue/throat articulation points (Makharij).",
+        "* Self-paced revision plans: Flexible morning or evening slots tailored around work and family schedules.",
+        "* Meaning-linked reading: Connecting common Quranic words to daily life to strengthen retention and khushu'.",
+      ],
+    },
+  ],
+  qaida: [
+    {
+      heading: "5-Step Noorani Qaida Progression",
+      items: [
+        "1. Individual Letters (Mufradat): Accurate pronunciation of all 29 Arabic letters from their exact Makharij.",
+        "2. Compound Letters (Murakkabat): Recognizing how letter shapes change at the beginning, middle, and end of a word.",
+        "3. Short Vowels (Harakat): Mastering Fatha (Zabar), Kasra (Zer), and Damma (Pesh).",
+        "4. Tanween & Sukoon (Jazm): Double vowels and silent letter stops.",
+        "5. Tashdeed & Madd: Emphasized double consonants and elongated vowel stretches before starting the Quran.",
+      ],
+    },
+  ],
+  nazra: [
+    {
+      heading: "4 Key Tajweed Focus Areas",
+      items: [
+        "Makharij al-Huruf: Differentiating heavy letters (Tafkheem) from light letters (Tarqeeq), especially tricky pairs like س/ص, ت/ط, and ح/ه.",
+        "Noon Sakinah & Tanween: Applying Izhar, Idgham, Iqlab, and Ikhfa naturally while reading.",
+        "Meem Sakinah Rules: Clear nasalization (Ghunnah) during Ikhfa Shafawi and Idgham Shafawi.",
+        "Waqf (Stopping Rules): Knowing where to pause safely and restart without breaking the verse's meaning.",
+      ],
+    },
+  ],
+  hifz: [
+    {
+      heading: "The 3-Part Daily Hifz Revision System",
+      items: [
+        "1. Sabaq (New Lesson): Memorizing 3 lines to 1 page of fresh verses with accurate recitation first.",
+        "2. Sabqi (Recent Revision): Reviewing the previous 7 days' memorized portion to lock it into short-term memory.",
+        "3. Manzil (Old Revision): Cycling through older Juz daily (typically 1/4 to 1 Juz) so nothing memorized is forgotten.",
+      ],
+    },
+  ],
+  islamicStudies: [
+    {
+      heading: "Core Pillars Covered in This Track",
+      items: [
+        "Aqeedah (Belief): Clear, authentic foundations of Tawheed, Prophethood, and the Hereafter.",
+        "Ibadah (Worship): Practical step-by-step mastery of Salah, Wudu, Zakah, and Sawm.",
+        "Akhlaq (Character): Honesty, patience, family respect, and ethical conduct in everyday life.",
+        "Seerah (Prophetic Biography): Timeless leadership and personal lessons from the life of the Prophet ﷺ.",
+      ],
+    },
+  ],
+  hadith: [
+    {
+      heading: "Foundational Hadith Concepts",
+      items: [
+        "Matn & Isnad: Understanding the difference between the text of the Hadith (Matn) and its chain of narrators (Isnad).",
+        "Authenticity Grades: How scholars classify reports into Sahih (authentic), Hasan (good), and Da'if (weak).",
+        "Practical Application: Moving beyond translation to understand context, fiqh implications, and everyday ethics.",
+      ],
+    },
+  ],
+  fiqh: [
+    {
+      heading: "Everyday Fiqh Modules",
+      items: [
+        "Taharah (Purification): Rules of Wudu, Ghusl, Tayammum, and wiping over socks (Masah).",
+        "Salah (Prayer): Conditions, pillars, Sunnah acts, and how to fix mistakes with Sajdah Sahw.",
+        "Mu'amalat (Transactions): Basic Islamic guidelines for honest trade, contracts, and avoiding Riba.",
+      ],
+    },
+  ],
+  nikahGuidance: [
+    {
+      heading: "4 Pillars of Pre-Marriage Preparation",
+      items: [
+        "Pillars of a Valid Nikah: Ijab-o-Qubool (offer and acceptance), witnesses, Wali considerations, and Mahr (dower).",
+        "Mutual Rights & Duties: Balancing financial responsibility, emotional care, privacy, and kindness.",
+        "Communication & Conflict Resolution: Healthy listening habits, anger management, and family boundaries before disagreements escalate.",
+        "Sunnah Etiquettes: Building a home anchored in gratitude, shared worship, and mutual consultation (Shura).",
+      ],
+    },
+  ],
+  english: [
+    {
+      heading: "Skill Roadmap",
+      items: [
+        "Reading: Understanding emails, articles, and instructions without translating every word.",
+        "Grammar: Building clean sentences with natural word order and accurate verb tenses.",
+        "Listening: Following everyday accents, workplace meetings, and conversational pace.",
+        "Speaking: Shifting from thinking in Urdu/Pashto to speaking clearly and confidently in English.",
+      ],
+    },
+  ],
+  englishGrammar: [
+    {
+      heading: "5 Common Mistakes Urdu/Pashto Speakers Fix",
+      items: [
+        "1. Using \"is/am/are\" with action verbs: Incorrect: \"I am go.\" → Correct: \"I go\" or \"I am going.\"",
+        "2. Preposition mix-ups: Using \"on\" instead of \"at\" or \"in\" for times and places (\"at 5 PM\", \"in Monday\" → \"on Monday\").",
+        "3. Dropping articles (a / an / the): \"I bought car\" → \"I bought a car.\"",
+        "4. Question word order: \"Where you are going?\" → \"Where are you going?\"",
+        "5. Tense consistency: Mixing past and present verbs inside the same story.",
+      ],
+    },
+  ],
+  englishConversation: [
+    {
+      heading: "10 Everyday Spoken English Expressions",
+      items: [
+        "1. \"Could you repeat that, please?\" — Polite way to ask someone to say something again.",
+        "2. \"I'm looking forward to it.\" — Showing excitement for an upcoming event or meeting.",
+        "3. \"That makes sense.\" — Confirming you understand someone's point.",
+        "4. \"Let me get back to you.\" — Buying time to check an answer before replying.",
+        "5. \"It's up to you.\" — Leaving the decision to the other person.",
+        "6. \"Take your time.\" — Telling someone there is no rush.",
+        "7. \"I appreciate your help.\" — Professional, warm way to say thank you.",
+        "8. \"By the way...\" — Smoothly shifting to a related topic.",
+        "9. \"Keep me posted.\" — Asking someone to send updates.",
+        "10. \"Have a great day ahead.\" — Friendly closing for calls and conversations.",
+      ],
+    },
+  ],
+  urdu: [
+    {
+      heading: "10 Most Used Daily Urdu Sentences",
+      items: [
+        "1. آپ کیسے ہیں؟ (Aap kaise hain?) — How are you?",
+        "2. میں ٹھیک ہوں، شکریہ۔ (Main theek hoon, shukriya.) — I am fine, thank you.",
+        "3. آپ کا نام کیا ہے؟ (Aap ka naam kya hai?) — What is your name?",
+        "4. میں اردو سیکھ رہا ہوں۔ (Main Urdu seekh raha hoon.) — I am learning Urdu.",
+        "5. براہِ کرم ذرا آہستہ بولیں۔ (Barah-e-karam zara aahista bolein.) — Please speak a little slowly.",
+        "6. اس کی قیمت کیا ہے؟ (Is ki qeemat kya hai?) — What is the price of this?",
+        "7. مجھے سمجھ نہیں آیا۔ (Mujhe samajh nahi aaya.) — I did not understand.",
+        "8. کیا آپ میری مدد کر سکتے ہیں؟ (Kya aap meri madad kar sakte hain?) — Can you help me?",
+        "9. کوئی بات نہیں۔ (Koi baat nahi.) — No problem / Never mind.",
+        "10. اللہ حافظ، پھر ملیں گے۔ (Allah Hafiz, phir milenge.) — Goodbye, see you again.",
+      ],
+    },
+  ],
+  urduPoetry: [
+    {
+      heading: "Famous Classical Urdu Verses (Ash'ar)",
+      items: [
+        "\"ہزاروں خواہشیں ایسی کہ ہر خواہش پہ دم نکلے / بہت نکلے مرے ارمان لیکن پھر بھی کم نکلے\" — Mirza Ghalib",
+        "\"خودی کو کر بلند اتنا کہ ہر تقدیر سے پہلے / خدا بندے سے خود پوچھے بتا تیری رضا کیا ہے\" — Allama Muhammad Iqbal",
+        "\"پتہ پتہ بوٹا بوٹا حال ہمارا جانے ہے / جانے نہ جانے گل ہی نہ جانے باغ تو سارا جانے ہے\" — Mir Taqi Mir",
+      ],
+    },
+  ],
+  pashto: [
+    {
+      heading: "10 Most Used Daily Pashto Sentences",
+      items: [
+        "1. تاسو څنګه یاست؟ (Taso tsanga yast?) — How are you?",
+        "2. زه ښه یم، مننه. (Za kha yam, manana.) — I am fine, thank you.",
+        "3. ستاسو نوم څه دی؟ (Staso nom tsa day?) — What is your name?",
+        "4. زه پښتو زده کوم. (Za Pashto zda kawam.) — I am learning Pashto.",
+        "5. مهرباني وکړئ، لږ کرار وغږیږئ. (Meharbani wokrai, lag karar waghazhegai.) — Please speak a little slowly.",
+        "6. د دې بیه څو ده؟ (Da de bayah tso da?) — What is the price of this?",
+        "7. زه پوه نه شوم. (Za poh na shwam.) — I did not understand.",
+        "8. ایا تاسو ما سره مرسته کولی شئ؟ (Aya taso ma sara marasta kawalay shai?) — Can you help me?",
+        "9. هېڅ خبره نه ده. (Hets khabara na da.) — No problem / It's nothing.",
+        "10. د خدای په امان. (Da Khudai pa aman.) — Goodbye (In God's protection).",
+      ],
+    },
+  ],
+  pashtoPoetry: [
+    {
+      heading: "Famous Pashto Poetry (Ghazal & Tappa)",
+      items: [
+        "\"چې ښکلی نه وي، ښکلا څه پیژني؟ / د زړه په سترګو کتل بل شانته دي\" — Traditional Pashto Ghazal theme (Beauty is perceived through the eyes of the heart.)",
+        "\"که غرونه لوړ دي، زما زړه ترې لوړ دی / زه پښتون یم، په غیرت ژوند کوم\" — Classical heroic Pashto couplet motif",
+        "\"په تورو سترګو کې دې جادو دی / چې زما زړه یې په یوه کتو وړی دی\" — Traditional Pashto Tappa style (The timeless 2-line Tappa meter of Pashto folk literature.)",
+      ],
+    },
+  ],
+};
+
 const arabicCourseContent = {
   arabic: {
     group: "دورات اللغة العربية",
@@ -1364,6 +1617,16 @@ const CoursePage = ({ course }) => {
               <p className="mt-4 leading-7 text-zinc-400">{content.audience}</p>
               <h2 className="mt-10 text-2xl font-semibold">Languages &amp; Learner Notes</h2>
               <p className="mt-4 leading-7 text-zinc-400">{bodyDetails.languageNotes}</p>
+              {courseExtraSections[courseKey]?.map((section) => (
+                <div key={section.heading} className="mt-10">
+                  <h2 className="text-2xl font-semibold">{section.heading}</h2>
+                  <ul className="mt-4 space-y-3 text-zinc-400">
+                    {section.items.map((item) => (
+                      <li key={item} className="leading-7">{item}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
               <h2 className="mt-10 text-2xl font-semibold">{labels.notFor}</h2>
               <p className="mt-4 leading-7 text-zinc-400">{bodyDetails.notFor}</p>
               <h2 className="mt-10 text-2xl font-semibold">{labels.format}</h2>
