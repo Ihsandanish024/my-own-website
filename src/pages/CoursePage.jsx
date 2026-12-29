@@ -317,6 +317,7 @@ const courseDetailsExtended = {
     notFor: "This course is not for learners who cannot yet read Quran passages reliably. A learner who needs foundational reading support should begin with Qaida or Nazra.",
     format: "A lesson combines passage preparation, repeated recitation, memory checking, and revision. The teacher records the next review target and adjusts the plan after each session.",
     pacing: "The new-lesson amount is set by the learner's age, reading ability, and available practice time. Revision receives a fixed place in the plan so that progress does not weaken earlier memorization.",
+    languageNotes: "The course follows a structured online Quran Hifz memorization and revision schedule, with quran hifz aur manzil dohrane ka asan tariqa for regular practice. Urdu learners can join آن لائن حفظِ قرآن اور منزل دہرانے کا کورس, while Arabic learners receive برنامج حفظ القرآن الكريم ومراجعته أونلاين. Pashto learners can use د قران کریم حفظ او دورې انلاین پروګرام.",
     faqs: [
       { question: "How much new Hifz should a learner take each day?", answer: "The amount should be small enough to recite accurately and review consistently. A placement discussion considers age, reading ability, schedule, and retention." },
       { question: "What happens when a memorized portion is forgotten?", answer: "The learner repeats the affected unit with controlled support, then adds it to a shorter review cycle until it can be recited accurately without prompting." },
@@ -332,6 +333,7 @@ const courseDetailsExtended = {
     notFor: "This course is not a shortcut to issuing legal rulings, a survey of every Hadith collection, or a substitute for advanced Hadith methodology and scholarly training.",
     format: "Lessons use a selected text, a vocabulary and context review, a guided explanation, and a discussion of practical lessons. Learners are encouraged to ask questions rather than memorize isolated translations.",
     pacing: "A learner begins with a small number of accessible narrations and progresses to more complex terminology and context only after demonstrating careful reading and understanding.",
+    languageNotes: "This online Hadith studies course authentic Prophetic traditions uses guided reading and hadees e nabvi samajhne aur parhne ka course explanations. Urdu learners can study آن لائن درسِ حدیث کورس (مستند احادیث کی سمجھ), while Arabic learners receive دورة دراسة الحديث النبوي الشريف وفهمه. Pashto learners can follow د حدیث شریف زده کړې او فهم انلاین کورس.",
     faqs: [
       { question: "Which books are covered?", answer: "The course may use major authentic collections or foundational texts, with selections adapted to the learner's level, language, and study goals." },
       { question: "Does the course teach chains of narration?", answer: "Yes. Learners are introduced to basic chain terminology and the purpose of transmission, but advanced isnad analysis requires deeper specialized study." },
@@ -347,6 +349,7 @@ const courseDetailsExtended = {
     notFor: "This course is not an individualized fatwa service, a complete madhhab encyclopedia, or a replacement for qualified scholarly advice in personal legal cases.",
     format: "Each topic begins with a clear principle, continues through examples and common mistakes, and ends with guided questions that reveal whether the learner can apply the rule correctly.",
     pacing: "The course moves from foundational worship topics to more detailed transactions and family questions. New rulings are introduced only after the learner can explain the basic principle.",
+    languageNotes: "The practical Islamic Fiqh course for daily worship and rules covers rozmarrah zindagi ke masail aur fiqh course topics. Urdu learners can join اسلامی فقہ کورس (عبادات اور روزمرہ کے مسائل), while Arabic learners receive دورة الفقه الإسلامي الميسر للعبادات والمعاملات. Pashto learners can use د اسلامي فقهې اسانه کورس د ورځنیو مسایلو لپاره.",
     faqs: [
       { question: "Which topics are covered first?", answer: "The course usually begins with purification and prayer, then moves to fasting, Zakat, and selected daily dealings according to the learner's needs." },
       { question: "Does the course teach differences of scholarly opinion?", answer: "Where relevant, major differences are explained at a level appropriate to the learner, with emphasis on the reason for the difference rather than a list of labels." },
@@ -362,6 +365,7 @@ const courseDetailsExtended = {
     notFor: "This overview is not a full Urdu language course or a substitute for a dedicated poetry program. It is intended to explain pathways and help learners choose a focused direction.",
     format: "The overview compares language foundations, literary reading, and writing practice, then identifies the level and study plan needed for the learner's goal.",
     pacing: "A learner can complete the overview in one session, then begin with script and reading support or move to a poetry pathway if they already have adequate Urdu reading ability.",
+    languageNotes: "The overview introduces an online Urdu reading writing and speaking course for beginners, including urdu likhna parhna aur bolna seekhne ka course. Urdu learners can follow اردو زبان لکھنا، پڑھنا اور بولنا سیکھنے کا کورس, while Arabic learners receive دورة تعلم اللغة الأردية قراءة وكتابة ومحادثة. Pashto learners can use د اردو ژبې لوستلو او لیکلو انلاین کورس.",
     faqs: [
       { question: "Should I start with Urdu script or poetry?", answer: "A learner who cannot read Urdu comfortably should start with script and vocabulary. Poetry becomes useful after the learner can follow short lines and basic word patterns." },
       { question: "How is Urdu writing practice organized?", answer: "Writing begins with short sentences and controlled vocabulary, then expands to paragraphs, poetic forms, and creative expression as accuracy improves." },
@@ -377,6 +381,7 @@ const courseDetailsExtended = {
     notFor: "This course is not a beginner Urdu script course or a general survey of Urdu history. Learners should be able to read basic Urdu or receive separate reading support.",
     format: "Lessons combine a model poem, vocabulary annotation, rhythm and rhyme analysis, recitation, and a short composition task with direct feedback.",
     pacing: "The course begins with accessible couplets and clear imagery. More complex meter, classical diction, and complete Ghazals are introduced after the learner can identify basic patterns.",
+    languageNotes: "Learners can learn Urdu poetry Ghazal Nazm and Behr meter rules through urdu shayari ghazal aur behr wazn seekhne ka course. Urdu support is اردو شاعری، غزل، نظم اور بحر و وزن کورس, while Arabic learners receive دورة تعلم الشعر الأردي والغزل والأوزان الشعرية. Pashto learners can follow د اردو شعر، غزل او بحر زده کړې کورس.",
     faqs: [
       { question: "What is the difference between Ghazal and Nazm?", answer: "A Ghazal uses independent rhyming couplets with a recurring refrain, while a Nazm develops a unified theme in a more continuous composition." },
       { question: "Can beginners learn Behr?", answer: "Yes. Beginners start by hearing and counting simple patterns, then move to more complete meter rules after they can recognize rhythm in a selected couplet." },
@@ -392,6 +397,7 @@ const courseDetailsExtended = {
     notFor: "This overview is not a complete Pashto language or poetry course. It is for learners choosing a pathway and does not replace a focused script, conversation, or literature program.",
     format: "The overview explains Pashto script, spoken language, and literary study, then helps the learner choose a sequence based on reading ability and communication goals.",
     pacing: "A learner with no script knowledge begins with orthography and controlled reading. A learner with reading ability can move directly to conversation or a literary pathway.",
+    languageNotes: "The program provides an online Pashto language course for reading writing and speaking, including pashto bolna aur likhna seekhne ki online classes. Urdu learners can join آن لائن پشتو زبان کورس (بول چال اور لکھائی), while Arabic learners receive دورة تعلم اللغة البشتوية للمبتدئين أونلاين. Pashto learners can use د پښتو ژبې لوستلو، لیکلو او خبرو انلاین کورس.",
     faqs: [
       { question: "How is Pashto script different from Urdu?", answer: "Pashto has distinct letters and orthographic conventions, including sounds and spelling patterns that are not represented in the same way in Urdu." },
       { question: "Which skill should a beginner study first?", answer: "A beginner should first establish script recognition and pronunciation, then move to vocabulary and conversation. Poetry should follow a stable reading foundation." },
@@ -407,6 +413,7 @@ const courseDetailsExtended = {
     notFor: "This course is not a beginner Pashto script class or a general history of Pashto literature. Learners need basic reading ability or a separate foundation plan.",
     format: "Lessons combine recitation, vocabulary explanation, rhythm analysis, and guided composition. Feedback addresses both literary choices and Pashto pronunciation.",
     pacing: "The course begins with short Tappa and accessible Ghazal examples, then introduces longer Nazam and more complex imagery after the learner can read and recite steadily.",
+    languageNotes: "The Pashto poetry course covering Ghazal Tappa and Nazam includes pashto shayari tappa aur ghazal seekhne ka course guidance. Urdu learners can study پشتو شاعری کورس (غزل، ٹپہ اور نظم کی تفہیم), while Arabic learners receive دورة الشعر البشتوي وفنون الغزل والتبا. Pashto learners can follow د پښتو شعر کورس (غزل، ټپه او نظم زده کړه).",
     faqs: [
       { question: "What makes Pashto Tappa different from Ghazal?", answer: "Tappa is a short, highly rhythmic oral form, while Ghazal uses rhyming couplets and a recurring refrain. The course studies each form's pronunciation and structure." },
       { question: "Do I need to know classical Pashto vocabulary?", answer: "No. The course begins with accessible language and explains unfamiliar literary terms, then introduces more classical diction only when it supports the selected poem." },
@@ -422,6 +429,7 @@ const courseDetailsExtended = {
     notFor: "This course is not a beginner phonics program or a full spoken-conversation course. It is intended for learners who can read simple English and want stronger sentence accuracy.",
     format: "Each lesson explains one rule, demonstrates it in a short example, and then uses controlled practice followed by an editing or speaking task.",
     pacing: "Learners begin with a diagnostic review and move through a small number of rules per lesson. Review continues until the rule appears correctly in new sentences.",
+    languageNotes: "The step-by-step English grammar course explained in Urdu uses clear examples and asan english grammar tenses course urdu mein practice. Urdu learners can follow آسان انگریزی گرائمر اور ٹینسز کورس اردو میں, while Arabic learners receive دورة قواعد اللغة الإنجليزية للمبتدئين خطوة بخطوة. Pashto learners can use د انګلیسي ګرامر اسانه کورس په پښتو او اردو کې.",
     faqs: [
       { question: "How is grammar practice connected to speaking?", answer: "Learners use the same structures in short spoken responses, which shows whether they can produce a rule naturally rather than only recognize it in a worksheet." },
       { question: "Which tenses are covered?", answer: "The course covers the main present, past, future, perfect, and progressive forms, with emphasis on when to use each tense and how to form it accurately." },
@@ -437,6 +445,7 @@ const courseDetailsExtended = {
     notFor: "This overview is not a complete English course or a test-preparation program. It helps learners choose a focused route and does not replace a detailed syllabus.",
     format: "The hub explains the available pathways through short examples and a level-check discussion, then directs the learner to the course that matches the selected goal.",
     pacing: "The overview can be completed in one session. A learner then begins a focused course at a pace based on prior English ability and the amount of weekly practice available.",
+    languageNotes: "The hub offers online English language courses for Urdu and Pashto speakers, including urdu aur pashto bolne walon ke liye english course. Urdu learners can choose اردو اور پشتو بولنے والوں کے لیے انگریزی کورس, while Arabic learners receive دورات تعلم اللغة الإنجليزية أونلاين للمبتدئين. Pashto learners can use د انګلیسي ژبې انلاین کورس د پښتنو لپاره.",
     faqs: [
       { question: "Should I choose grammar or spoken English?", answer: "Choose grammar when sentence accuracy and writing are the main need. Choose spoken English when the priority is real-time communication, fluency, and confidence." },
       { question: "Can I study grammar and conversation together?", answer: "Yes. A focused plan can use grammar for accuracy and conversation for production, with practice tasks that connect the two skills." },
@@ -452,6 +461,7 @@ const courseDetailsExtended = {
     notFor: "This course is not a grammar-only textbook program, a pronunciation-only clinic, or a substitute for formal academic English and exam preparation.",
     format: "Lessons use a short model, vocabulary review, guided speaking, role-play, and feedback on clarity, grammar, pronunciation, and natural phrasing.",
     pacing: "Beginners begin with short phrases and predictable prompts. Learners with more experience move to longer exchanges, spontaneous questions, and timed speaking tasks.",
+    languageNotes: "This spoken English fluency and daily conversation practice online pathway includes english bol chal aur rawani ke liye online classes. Urdu learners can join انگریزی بول چال اور روانی کا آن لائن کورس, while Arabic learners receive كورس المحادثة باللغة الإنجليزية والطلاقة اليومية. Pashto learners can use د انګلیسي خبرو اترو او روانۍ انلاین کورس.",
     faqs: [
       { question: "How do you help shy beginners speak?", answer: "The course begins with manageable phrases and rehearsed situations, then gradually adds spontaneous prompts and supportive correction as confidence increases." },
       { question: "Can lessons focus on interviews or workplace English?", answer: "Yes. The learner's goals can shape the role-play, vocabulary, and feedback so that practice reflects real interviews, meetings, or professional requests." },
@@ -470,6 +480,7 @@ const courseDetailsFirst = {
     notFor: "This overview is not a replacement for a complete language course or for advanced learners seeking a detailed syllabus in one specific Arabic skill.",
     format: "The overview uses short explanations, learner-level questions, and a guided course-selection discussion. It is designed to clarify options before a learner begins a focused program.",
     pacing: "A learner can complete the overview in one short session, then use the related-course links to choose a pathway that matches their current level and goals.",
+    languageNotes: "We welcome learners looking for online Arabic language courses for Urdu and Pashto speakers, including those who prefer ghar baithe online arbi seekhne ka course. The available pathway is described as آن لائن عربی زبان کورس برائے اردو بولنے والے, while Arabic learners may recognize it as دورات تعلم اللغة العربية أونلاين للمبتدئين. Pashto learners can use the course as an انلاین عربي ژبې کورس د پښتنو لپاره.",
     faqs: [
       { question: "How do I choose between Arabic conversation and Modern Standard Arabic?", answer: "Choose conversation for everyday Gulf communication, and Modern Standard Arabic for formal reading, writing, news, education, and cross-regional study." },
       { question: "Can one learner study several Arabic pathways?", answer: "Yes. A learner can combine a foundation course with grammar, conversation, poetry, or writing, but the sequence should follow their current reading and speaking level." },
@@ -485,6 +496,7 @@ const courseDetailsFirst = {
     notFor: "This course is not intended for learners seeking only formal written Arabic, classical literature, or a broad survey of every regional dialect.",
     format: "Lessons combine a short model dialogue, vocabulary review, listening repetition, and guided speaking. Learners receive corrections on pronunciation, word choice, and natural phrasing.",
     pacing: "New learners usually begin with short phrases and one or two topics per lesson. Faster learners can move to longer dialogues and spontaneous responses after demonstrated accuracy.",
+    languageNotes: "This pathway is designed for learners who want to learn spoken Khaleeji Arabic for Saudi Arabia and Gulf jobs, including saudi aur gulf job ke liye khaleeji arbi bol chal. The course is presented in Urdu as سعودی عرب میں کام کے لیے خلیجی عربی بول چال کورس and in Arabic as كورس اللهجة الخليجية للمقيمين والأجانب (تحدث بطلاقة). Pashto learners can find it under د سعودي عرب لپاره خلیجي عربي خبرې زده کول.",
     faqs: [
       { question: "Will this course teach all Gulf dialects?", answer: "The focus is practical Khaleeji communication, especially patterns widely useful across Saudi Arabia and the UAE. Regional pronunciation and vocabulary differences are explained when relevant." },
       { question: "Do I need to know Modern Standard Arabic first?", answer: "No. Beginners can start with spoken patterns, while learners with formal Arabic knowledge can use that background to understand explanations more quickly." },
@@ -500,6 +512,7 @@ const courseDetailsFirst = {
     notFor: "This course is not a casual dialect program, a rapid memorization plan, or a substitute for advanced literary criticism and classical philology.",
     format: "Each lesson explains a focused rule, demonstrates it in a short text, and then applies it through reading, writing, listening, and speaking practice.",
     pacing: "Beginners move from letter recognition to controlled texts, while continuing learners begin with a placement review and progress through increasingly independent reading.",
+    languageNotes: "The syllabus supports a Modern Standard Arabic Fusha course for reading and writing, with fusha arbi seekhne ki online classes beginners ke liye available through guided practice. Urdu learners can join to جدید معیاری عربی (الفصحیٰ) لکھنا اور پڑھنا سیکھیں, while Arabic study is described as دورة اللغة العربية الفصحى للمبتدئين (قراءة وكتابة ومحادثة). Pashto learners can select د فصیح عربي ژبې کورس (لوستل او لیکل).",
     faqs: [
       { question: "How is Standard Arabic different from the Quran overview?", answer: "The Standard Arabic course develops general reading, writing, vocabulary, grammar, and formal speaking. The Quran overview instead organizes recitation, Tajweed, and memorization pathways." },
       { question: "Can I use this course for Quran or academic reading?", answer: "Yes. It builds the general language foundation needed for many texts, but Quran recitation and Hifz require separate, specialized practice." },
@@ -515,6 +528,7 @@ const courseDetailsFirst = {
     notFor: "This course is not a beginner alphabet course or a general conversation class. Learners should have basic Arabic reading ability or be ready to add foundational reading support.",
     format: "Lessons use a short rule explanation, annotated examples, and sentence-analysis drills. Learners then create and correct their own examples.",
     pacing: "The sequence moves from recognition to application. A learner stays with each pattern until they can identify it correctly in a new sentence rather than only repeat a textbook example.",
+    languageNotes: "The Arabic grammar Nahw and Sarf course explained in Urdu uses clear examples and is also described as asan arabic grammar nahw aur sarf course. Urdu learners can study آسان عربی گرائمر کورس (نحو اور صرف) اردو میں, while Arabic learners are offered دورة قواعد اللغة العربية النحو والصرف للمبتدئين. Pashto and Urdu support is included through د عربي ګرامر کورس نحو او صرف په پښتو او اردو کې.",
     faqs: [
       { question: "What is the difference between Nahw and Sarf?", answer: "Nahw explains sentence structure and the relationships between words. Sarf studies how roots and patterns produce verbs, nouns, and changes in word form." },
       { question: "Do I need to know every Arabic verb form?", answer: "No. The course introduces the most useful patterns first and expands them gradually, with enough review to support Quran, Hadith, and reading study." },
@@ -530,6 +544,7 @@ const courseDetailsFirst = {
     notFor: "This course is not a quick introduction to Arabic script or a general history of Arabic literature. It is intended for learners who can read at least short Arabic passages with support.",
     format: "A lesson usually begins with a selected poem, followed by vocabulary annotation, line-by-line analysis, recitation, and a short writing or discussion task.",
     pacing: "The course begins with accessible poems and shorter forms, then introduces more complex meter and classical examples only after the learner can identify basic patterns.",
+    languageNotes: "This classical and modern Arabic poetry meter and rhyme course helps learners continue through arbi shayari aur arooz seekhne ka course. Urdu learners can study عربی شاعری اور علمِ عروض کا آن لائن کورس, while Arabic learners receive دورة تعلم الشعر العربي والعروض والقوافي. Pashto learners can follow د عربي شعر او عروضو زده کړې کورس.",
     faqs: [
       { question: "Do I need advanced grammar before studying poetry?", answer: "A basic reading foundation is enough to begin. The teacher can explain key grammar and vocabulary within the selected poem rather than delay all study." },
       { question: "Will I learn to write Arabic verse?", answer: "Yes. Learners practice short lines and then move toward complete structures, with attention to natural vocabulary, imagery, rhyme, and meter." },
@@ -545,6 +560,7 @@ const courseDetailsFirst = {
     notFor: "This overview is not a substitute for the specialized Qaida, Nazra, or Hifz pages. It does not provide a complete memorization timetable or a full Tajweed curriculum.",
     format: "The overview explains how reading, Tajweed, and memorization are connected, and helps a learner choose a starting point based on reading ability and goals.",
     pacing: "A placement discussion determines whether the learner begins with letter foundations, guided recitation, or memorization. Each pathway has its own lesson rhythm and review schedule.",
+    languageNotes: "Learners can arrange one-on-one online Quran classes with Tajweed and Hifz, including online quran classes urdu aur pashto teacher ke sath. The Urdu offering is آن لائن قرآن کلاسز تجوید اور حفظ کے ساتھ, while Arabic learners can join حلقات تحفيظ وتلاوة القرآن الكريم أونلاين. Pashto learners can choose انلاین قران کریم زده کړه د تجوید او حفظ سره.",
     faqs: [
       { question: "Should I begin with Qaida or direct Quran reading?", answer: "A learner who cannot confidently recognize letters, vowels, or joined words should begin with Qaida. A learner who can read basic passages can start with guided Nazra." },
       { question: "How are Hifz and revision separated?", answer: "Hifz lessons add a small new portion, while revision revisits earlier passages at daily, weekly, and cumulative intervals to protect retention." },
@@ -560,6 +576,7 @@ const courseDetailsFirst = {
     notFor: "This hub is not a complete Hadith, Fiqh, or marriage course and does not provide individualized legal rulings, fatwas, or emergency counseling.",
     format: "The hub provides a short orientation to each subject and explains the level, language, and type of guided study available in a focused pathway.",
     pacing: "Learners can review the pathways in one session, then begin a focused course at a pace based on prior study, reading ability, and the amount of weekly practice available.",
+    languageNotes: "These practical online Islamic studies courses for adults and youth include online islami taleem aur bunyadi deeni course options. Urdu learners can explore آن لائن اسلامی تعلیمات اور بنیادی دینی کورسز, while Arabic learners can use دورات العلوم الإسلامية والشرعية المبسطة أونلاين. Pashto learners can join د اسلامي علومو او دیني زده کړو انلاین کورسونه.",
     faqs: [
       { question: "Which course should I choose first?", answer: "Choose Hadith for guided text study, Fiqh for practical worship and daily rulings, or Nikah guidance for structured marriage preparation and family questions." },
       { question: "Are these courses a substitute for scholarly fatwa?", answer: "No. Study builds knowledge and useful questions, but personal legal matters should be discussed with a qualified scholar who can consider the full context." },
@@ -575,6 +592,7 @@ const courseDetailsFirst = {
     notFor: "This course is not crisis counseling, a substitute for qualified family therapy, or a source of individualized legal rulings for every marital situation.",
     format: "Sessions combine a short teaching point, guided discussion, and practical questions. Individual or family arrangements can adapt the examples to the learner's stage.",
     pacing: "The course moves from foundational principles to more specific preparation. Sensitive topics are discussed at a pace that allows questions and avoids rushed conclusions.",
+    languageNotes: "The Islamic pre-marriage preparation and Nikah guidance course includes shadi se pehle nikah aur huqooq ki islami rahnumai in Roman Urdu. The Urdu pathway is نکاح اور شادی سے پہلے کی اسلامی رہنمائی کورس, while Arabic learners can study دورة التأهيل للزواج وفقه النكاح والأسرة في الإسلام. Pashto learners can follow د نکاح او واده څخه مخکې اسلامي لارښوونې کورس.",
     faqs: [
       { question: "Who should take this course?", answer: "Engaged individuals, newly married couples, and families seeking structured Islamic preparation can use the course to organize questions and expectations." },
       { question: "Does the course provide legal rulings?", answer: "It explains general principles and preparation, but personal cases should be discussed with a qualified scholar who can consider the full circumstances." },
@@ -590,6 +608,7 @@ const courseDetailsFirst = {
     notFor: "This course is not intended for learners who already read Quran passages fluently, or for advanced Tajweed and memorization students who need a specialized recitation plan.",
     format: "The lesson uses visual letter examples, repeated sound practice, reading drills, and immediate correction. Learners read aloud so that errors are noticed before they become habits.",
     pacing: "A complete beginner may spend several lessons on letters and articulation. Learners with prior knowledge begin with a diagnostic review and move directly to the weak skill.",
+    languageNotes: "The foundation pathway offers online Noorani Qaida classes for kids and adults, including bachon aur baron ke liye noorani qaida course. Urdu learners can join آن لائن نورانی قاعدہ کورس برائے بچے اور بڑے, while Arabic learners receive دورة القاعدة النورانية لتأسيس قراءة القرآن. Pashto learners can use د نوراني قاعدې انلاین کورس د ماشومانو او لویانو لپاره.",
     faqs: [
       { question: "How do I know when I am ready for Nazra?", answer: "You are ready when you can recognize joined letters, read short vowels and common combinations, and follow a short passage with reasonable accuracy." },
       { question: "How often should a beginner practice?", answer: "Short daily reading practice is more useful than one long weekly session. Repetition should include both review of previous letters and new controlled reading." },
@@ -605,6 +624,7 @@ const courseDetailsFirst = {
     notFor: "This course is not for a learner who cannot yet recognize joined Arabic letters. Those learners should begin with Qaida before moving to continuous Quran reading.",
     format: "A lesson includes a brief rule review, model recitation, learner reading, and correction. The learner then repeats the passage and explains the rule that affected the recitation.",
     pacing: "The course begins with short passages and a small number of rules. Later lessons increase the passage length and combine several rules in one reading session.",
+    languageNotes: "Learners practice Quran Nazra reading with proper Makharij and Tajweed rules, using sahih tajweed ke sath quran nazra parhna seekhein as a practical guide. Urdu support is تجوید اور صحیح مخارج کے ساتھ ناظرہ قرآن کورس, while Arabic learners receive تعليم قراءة القرآن نظراً مع أحكام التجويد والمخارج. Pashto learners can join د تجوید او صحیح مخارجو سره ناظره قران کورس.",
     faqs: [
       { question: "How is Nazra different from Qaida?", answer: "Qaida builds letter recognition and foundational reading. Nazra applies those skills to continuous Quran passages and develops fluency, Tajweed, and correction." },
       { question: "How does the course handle Tajweed rules?", answer: "Rules are introduced only when they appear in a selected passage, then practiced through repeated recitation so the learner applies them rather than memorizes definitions." },
@@ -1342,6 +1362,8 @@ const CoursePage = ({ course }) => {
               </ul>
               <h2 className="mt-10 text-2xl font-semibold">{labels.audience}</h2>
               <p className="mt-4 leading-7 text-zinc-400">{content.audience}</p>
+              <h2 className="mt-10 text-2xl font-semibold">Languages &amp; Learner Notes</h2>
+              <p className="mt-4 leading-7 text-zinc-400">{bodyDetails.languageNotes}</p>
               <h2 className="mt-10 text-2xl font-semibold">{labels.notFor}</h2>
               <p className="mt-4 leading-7 text-zinc-400">{bodyDetails.notFor}</p>
               <h2 className="mt-10 text-2xl font-semibold">{labels.format}</h2>
